@@ -1,4 +1,4 @@
-# 001 — Introduction to React and Declarative UI
+# 001 - Introduction to React and Declarative UI
 
 > **Level:** Beginner · **Stage:** Foundations · **Prerequisites:** Basic HTML and JavaScript
 >
@@ -74,7 +74,7 @@ This is the central shift from imperative instructions (“change this text node
 
 JSX lets you write markup-like syntax inside JavaScript. It is not HTML that the browser understands directly; a build tool or framework transforms it into JavaScript calls that create React elements. JSX is optional, but it is the standard style used by most React projects.
 
-JSX keeps the description close to the JavaScript data it uses. JavaScript expressions go inside braces, and React-specific conventions such as className and htmlFor differ from HTML attributes in some cases. Topics 007–010 cover this syntax in detail.
+JSX keeps the description close to the JavaScript data it uses. JavaScript expressions go inside braces, and React-specific conventions such as className and htmlFor differ from HTML attributes in some cases. Topics 007-010 cover this syntax in detail.
 
 ### React, React DOM, and frameworks
 
@@ -174,7 +174,7 @@ The HTML page needs a mount point and a module script that loads main.jsx. A too
 4. React evaluates Greeting again with the new state. The paragraph description now contains the updated greeting.
 5. React commits the required DOM changes. The component does not manually find the paragraph or replace its text.
 
-The code describes the relationship between the current name and the greeting. React keeps the displayed result synchronized with that value. The detailed behavior of useState and render snapshots belongs to topics 037–039; controlled inputs are covered in topics 028–029.
+The code describes the relationship between the current name and the greeting. React keeps the displayed result synchronized with that value. The detailed behavior of useState and render snapshots belongs to topics 037-039; controlled inputs are covered in topics 028-029.
 
 ---
 
@@ -246,15 +246,15 @@ Before moving on, check that:
 
 ## Related topics
 
-- [002 — How React fits into the web platform](002-how-react-fits-into-the-web-platform.md)
-- [003 — React, React DOM, and the framework ecosystem](003-react-react-dom-and-frameworks.md)
-- [007 — JSX syntax and markup](007-jsx-syntax-and-markup.md)
-- [011 — Create a root and render a React application](011-create-a-root-and-render-an-application.md)
-- [013 — Function components and component naming](013-function-components-and-naming.md)
-- [023 — Thinking in React](023-thinking-in-react-and-component-trees.md)
-- [025 — Event handlers and user interactions](025-event-handlers-and-user-interactions.md)
-- [037 — State with useState](037-state-with-usestate.md)
-- [061 — Rendering, committing, and updating the UI](061-rendering-and-committing.md)
+- [002 - How React fits into the web platform](002-how-react-fits-into-the-web-platform.md)
+- [003 - React, React DOM, and the framework ecosystem](003-react-react-dom-and-frameworks.md)
+- [007 - JSX syntax and markup](007-jsx-syntax-and-markup.md)
+- [011 - Create a root and render a React application](011-create-a-root-and-render-an-application.md)
+- [013 - Function components and component naming](013-function-components-and-naming.md)
+- [023 - Thinking in React](023-thinking-in-react-and-component-trees.md)
+- [025 - Event handlers and user interactions](025-event-handlers-and-user-interactions.md)
+- [037 - State with useState](037-state-with-usestate.md)
+- [061 - Rendering, committing, and updating the UI](061-rendering-and-committing.md)
 
 ---
 

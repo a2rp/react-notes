@@ -1,8 +1,8 @@
 # ReactJS Learning Notes
 
-A structured, hands-on roadmap for learning React for the web-from components and state to the React DOM APIs, server rendering, testing, accessibility, and production delivery.
+A structured, hands-on roadmap for learning React for the web, from components and state to the React DOM APIs, server rendering, testing, accessibility, and production delivery.
 
-> **Content status:** The roadmap has 150 topics. Topic 001 is complete; topics 002–150 are empty placeholders to be written and reviewed one at a time.
+> **Content status:** The roadmap has 150 topics. Topic 001 is complete; topics 002-150 are empty placeholders to be written and reviewed one at a time.
 
 ## What you will learn
 
@@ -25,22 +25,7 @@ You do not need prior React experience. Basic JavaScript helps: functions, array
 3. As content is added, each file will keep the theory, a practical example, and review questions together.
 4. Use the official reference links below when an API or feature depends on a React version or framework.
 
-The first 120 topics form the learning path and practical reference. Topics 121–150 extend it with a more explicit reference to React and React DOM APIs, rendering entry points, compiler tooling, React rules, and integrations. The syllabus focuses on React for the web. It introduces React Native only to distinguish shared React concepts, and it does not attempt to document every third-party package.
-
-## Roadmap at a glance
-- [1. React and web foundations](#1-react-and-web-foundations) - topics 001–012
-- [2. Components and composition](#2-components-and-composition) - topics 013–024
-- [3. Events and forms](#3-events-and-forms) - topics 025–036
-- [4. State design](#4-state-design) - topics 037–048
-- [5. Hooks and synchronization](#5-hooks-and-synchronization) - topics 049–060
-- [6. Rendering and React DOM](#6-rendering-and-react-dom) - topics 061–072
-- [7. Async UI and server features](#7-async-ui-and-server-features) - topics 073–084
-- [8. Application architecture and user experience](#8-application-architecture-and-user-experience) - topics 085–099
-- [9. Testing, debugging, and performance](#9-testing-debugging-and-performance) - topics 100–111
-- [10. Security and production](#10-security-and-production) - topics 112–120
-- [11. React API reference](#11-react-api-reference) - topics 121–129
-- [12. React DOM API reference](#12-react-dom-api-reference) - topics 130–139
-- [13. Server, compiler, and integrations](#13-server-compiler-and-integrations) - topics 140–150
+The first 120 topics form the learning path and practical reference. Topics 121-150 extend it with a more explicit reference to React and React DOM APIs, rendering entry points, compiler tooling, React rules, and integrations. The syllabus focuses on React for the web. It introduces React Native only to distinguish shared React concepts, and it does not attempt to document every third-party package.
 
 ## Full topic catalog
 
