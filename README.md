@@ -1,6 +1,6 @@
 # ReactJS Learning Notes
 
-A structured, hands-on roadmap for learning React for the web—from components and state to the React DOM APIs, server rendering, testing, accessibility, and production delivery.
+A structured, hands-on roadmap for learning React for the web-from components and state to the React DOM APIs, server rendering, testing, accessibility, and production delivery.
 
 > **Content status:** The roadmap has 150 topics. Topic 001 is complete; topics 002–150 are empty placeholders to be written and reviewed one at a time.
 
@@ -28,19 +28,19 @@ You do not need prior React experience. Basic JavaScript helps: functions, array
 The first 120 topics form the learning path and practical reference. Topics 121–150 extend it with a more explicit reference to React and React DOM APIs, rendering entry points, compiler tooling, React rules, and integrations. The syllabus focuses on React for the web. It introduces React Native only to distinguish shared React concepts, and it does not attempt to document every third-party package.
 
 ## Roadmap at a glance
-- [1. React and web foundations](#1-react-and-web-foundations) — topics 001–012
-- [2. Components and composition](#2-components-and-composition) — topics 013–024
-- [3. Events and forms](#3-events-and-forms) — topics 025–036
-- [4. State design](#4-state-design) — topics 037–048
-- [5. Hooks and synchronization](#5-hooks-and-synchronization) — topics 049–060
-- [6. Rendering and React DOM](#6-rendering-and-react-dom) — topics 061–072
-- [7. Async UI and server features](#7-async-ui-and-server-features) — topics 073–084
-- [8. Application architecture and user experience](#8-application-architecture-and-user-experience) — topics 085–099
-- [9. Testing, debugging, and performance](#9-testing-debugging-and-performance) — topics 100–111
-- [10. Security and production](#10-security-and-production) — topics 112–120
-- [11. React API reference](#11-react-api-reference) — topics 121–129
-- [12. React DOM API reference](#12-react-dom-api-reference) — topics 130–139
-- [13. Server, compiler, and integrations](#13-server-compiler-and-integrations) — topics 140–150
+- [1. React and web foundations](#1-react-and-web-foundations) - topics 001–012
+- [2. Components and composition](#2-components-and-composition) - topics 013–024
+- [3. Events and forms](#3-events-and-forms) - topics 025–036
+- [4. State design](#4-state-design) - topics 037–048
+- [5. Hooks and synchronization](#5-hooks-and-synchronization) - topics 049–060
+- [6. Rendering and React DOM](#6-rendering-and-react-dom) - topics 061–072
+- [7. Async UI and server features](#7-async-ui-and-server-features) - topics 073–084
+- [8. Application architecture and user experience](#8-application-architecture-and-user-experience) - topics 085–099
+- [9. Testing, debugging, and performance](#9-testing-debugging-and-performance) - topics 100–111
+- [10. Security and production](#10-security-and-production) - topics 112–120
+- [11. React API reference](#11-react-api-reference) - topics 121–129
+- [12. React DOM API reference](#12-react-dom-api-reference) - topics 130–139
+- [13. Server, compiler, and integrations](#13-server-compiler-and-integrations) - topics 140–150
 
 ## Full topic catalog
 
@@ -289,10 +289,10 @@ Study Server Component boundaries, Server Functions, compiler tooling, React rul
 
 Each topic is designed to become one self-contained Markdown chapter in notes/:
 
-1. **Theory notes** — explain the idea, mental model, trade-offs, and version caveats.
-2. **Example walkthrough** — show a small, practical example and explain its behavior.
-3. **Q&A review** — check understanding with concise questions and answers.
-4. **Related topics and references** — link to prerequisites, follow-ups, and official documentation.
+1. **Theory notes** - explain the idea, mental model, trade-offs, and version caveats.
+2. **Example walkthrough** - show a small, practical example and explain its behavior.
+3. **Q&A review** - check understanding with concise questions and answers.
+4. **Related topics and references** - link to prerequisites, follow-ups, and official documentation.
 
 These sections will be completed as each topic is written and reviewed.
 
