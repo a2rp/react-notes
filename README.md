@@ -2,7 +2,7 @@
 
 A structured, hands-on roadmap for learning React for the web, from components and state to the React DOM APIs, server rendering, testing, accessibility, and production delivery.
 
-> **Content status:** The roadmap has 150 topics. Topics 001-022 are complete; topics 023-150 are empty placeholders to be written and reviewed one at a time.
+> **Content status:** The roadmap has 150 topics. Topics 001-023 are complete; topics 024-150 are empty placeholders to be written and reviewed one at a time.
 
 ## What you will learn
 
