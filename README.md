@@ -2,7 +2,7 @@
 
 A practical path through the React skills used to build and maintain web applications. These notes focus on common tasks, clear examples, and good everyday habits. They are a selective learning course, not a reference to every React API.
 
-> **Content status:** Chapters 001-003 are complete. Topics 004-021 are empty placeholders (3 of 21 chapters complete).
+> **Content status:** Chapters 001-004 are complete. Topics 005-021 are empty placeholders (4 of 21 chapters complete).
 
 ## Who this is for
 
