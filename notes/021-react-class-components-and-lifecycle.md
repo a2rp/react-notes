@@ -7,7 +7,7 @@
 <hr>
 
 <a href="020-react-components.md"><img align="left" src="nav/previous-react-class-components.svg" alt="&#8592; Previous: React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="022-passing-props-to-react-components.md"><img align="right" src="nav/next-react-props.svg" alt="Next: Passing props to React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -274,6 +274,6 @@ You can now trace the lifecycle of an existing class component and safely mainta
 <hr>
 
 <a href="020-react-components.md"><img align="left" src="nav/previous-react-class-components.svg" alt="&#8592; Previous: React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="022-passing-props-to-react-components.md"><img align="right" src="nav/next-react-props.svg" alt="Next: Passing props to React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
