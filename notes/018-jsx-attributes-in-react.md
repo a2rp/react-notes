@@ -7,7 +7,7 @@
 <hr>
 
 <a href="017-javascript-expressions-in-jsx.md"><img align="left" src="nav/previous-jsx-attributes.svg" alt="&#8592; Previous: JavaScript expressions in JSX"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="019-conditional-rendering-in-react.md"><img align="right" src="nav/next-conditional-rendering.svg" alt="Next: Conditional rendering in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -313,6 +313,6 @@ You can now configure JSX elements with correct values and names, and verify tha
 <hr>
 
 <a href="017-javascript-expressions-in-jsx.md"><img align="left" src="nav/previous-jsx-attributes.svg" alt="&#8592; Previous: JavaScript expressions in JSX"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="019-conditional-rendering-in-react.md"><img align="right" src="nav/next-conditional-rendering.svg" alt="Next: Conditional rendering in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first eighteen lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first nineteen lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -151,3 +151,4 @@ The first eighteen lessons are ready in notes/. Additional lessons will be added
 | 016 | [JSX in React](notes/016-jsx-in-react.md) | Write valid, readable JSX with JavaScript values, accessible attributes, fragments, and reusable markup. |
 | 017 | [JavaScript expressions in JSX](notes/017-javascript-expressions-in-jsx.md) | Insert values and calculations, derive attributes, and render conditional content safely. |
 | 018 | [JSX attributes in React](notes/018-jsx-attributes-in-react.md) | Set fixed and dynamic attributes, use React's common DOM names, and add accessible behavior and styles. |
+| 019 | [Conditional rendering in React](notes/019-conditional-rendering-in-react.md) | Choose what to show for loading, error, empty, and ready states with readable JavaScript conditions. |
