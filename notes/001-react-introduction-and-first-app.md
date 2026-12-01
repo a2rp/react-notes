@@ -240,7 +240,7 @@ npm install
 npm run dev
 ~~~
 
-Before starting, make sure Node.js and npm are installed. Check them in a terminal with `node --version` and `npm --version`. Vite's supported Node.js versions can change; check its [current setup guide](https://vite.dev/guide/) if the create command reports a version error. At the time these notes were written, Vite lists Node.js 20.19+ or 22.12+.
+Before starting, make sure Node.js and npm are installed. Check them in a terminal with `node --version` and `npm --version`. Use a Node.js version supported by the Vite version your project installs. If the create command reports a version error, update Node.js and try again.
 
 Open the local address shown in the terminal. Vite's React template includes files such as `index.html`, `src/main.jsx`, `src/App.jsx`, and CSS files. The exact starter contents can change, so use the project you created and replace the contents of the files shown below.
 
@@ -500,7 +500,7 @@ It is a common shorthand for React's in-memory description of UI. It can help ex
 
 ### Do I need to memorize React's origin or latest version number?
 
-No. Project history can be interesting, and version compatibility matters when installing packages, but neither is needed to build your first component. Check the official documentation and the project dependencies when you need version-specific details.
+No. Project history can be interesting, and version compatibility matters when installing packages, but neither is needed to build your first component. Check the package versions in your project when you need version-specific details.
 
 ### Should I use a React framework right away?
 
@@ -540,13 +540,9 @@ You are ready to continue when you can answer these and run your modified screen
 
 ---
 
-## What introductory React material should establish
+## What this chapter is designed to teach
 
-A beginner introduction should establish what React helps build, what background knowledge is useful, and how a component becomes visible in a browser. It should also explain React's rendering model without implying that learners need to manually manage an in-memory DOM.
-
-The referenced W3Schools introduction is a compact starting point: it introduces React as a UI library, names UI components, gives a high-level rendering explanation, lists HTML, CSS, and JavaScript as prerequisites, and includes brief project history. This chapter keeps those useful entry topics, then adds a runnable JavaScript project, the modern browser root, a concrete first screen, practical JSX rules, and a more precise render-and-commit explanation.
-
-A specific React release number and detailed origin history are not prerequisites for learning the first app. Release information changes, so use current documentation when a version matters. The wording, examples, exercise, and course scenario in this chapter are written for these notes rather than copied from the reference.
+Start with what React helps build, what background knowledge is useful, and how a component becomes visible in a browser. Understand the render and commit steps without needing to manage React's internal UI description. This chapter gives you a runnable JavaScript project, a clear browser entry point, one complete screen, practical JSX rules, and exercises to check your understanding.
 
 ---
 
@@ -564,13 +560,3 @@ A specific React release number and detailed origin history are not prerequisite
 The next chapter will build more reusable components and explain how to pass information to them.
 
 ---
-
-## References
-
-- [W3Schools: React Introduction](https://www.w3schools.com/react/react_intro.asp)
-- [React Quick Start](https://react.dev/learn)
-- [React: Render and Commit](https://react.dev/learn/render-and-commit)
-- [React: Creating a React App](https://react.dev/learn/creating-a-react-app)
-- [React DOM: createRoot](https://react.dev/reference/react-dom/client/createRoot)
-- [React DOM: Common JSX Elements](https://react.dev/reference/react-dom/components/common)
-- [Vite: Getting Started](https://vite.dev/guide/)

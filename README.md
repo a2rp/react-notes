@@ -75,7 +75,7 @@ The core path focuses on skills used in ordinary React browser applications. Adv
 
 ## How to study on your own
 
-Follow the lessons in order the first time. Later, use the notes as a reference when you need a particular topic.
+Follow the lessons in order the first time. Later, use the notes to revisit a particular topic.
 
 For each lesson:
 
@@ -85,7 +85,7 @@ For each lesson:
 4. Change one detail, such as a label, list item, or state value, and predict the result before refreshing.
 5. Try the practice task without looking at a finished answer.
 6. Explain the main idea in your own words. If you cannot, return to the smallest example and trace how its data changes.
-7. Use the official React documentation when you need more detail or a current API reference.
+7. Keep a short list of errors you encounter and the change that fixed each one.
 
 Study one idea at a time. A short session where you run and change an example is more useful than reading many topics without practicing them. Keep a small project and add one feature as your understanding grows.
 
@@ -115,9 +115,8 @@ Each lesson will focus on a practical outcome and include the context needed to 
 - Build a small example and explain the important lines.
 - Show common mistakes and how to correct them.
 - Include a practice task and a short self-check.
-- Link to official documentation for further reading.
 
-Examples will be written for this course rather than copied from another tutorial. A recurring fictional project, OpenBench, may be used to connect examples about workshops, sign-ups, and schedules. Each lesson will introduce the details it needs so that you can also read it on its own.
+Examples will be original to this course. A recurring fictional project, OpenBench, may be used to connect examples about workshops, sign-ups, and schedules. Each lesson will introduce the details it needs so that you can also read it on its own.
 
 ## Course choices
 
@@ -135,12 +134,3 @@ Examples will be written for this course rather than copied from another tutoria
 - notes/ is where lesson files will be added in learning order.
 
 The first lesson is ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
-
-## Official React learning resources
-
-- [React Learn](https://react.dev/learn)
-- [Creating a React App](https://react.dev/learn/creating-a-react-app)
-- [Adding Interactivity](https://react.dev/learn/adding-interactivity)
-- [Managing State](https://react.dev/learn/managing-state)
-- [Escape Hatches](https://react.dev/learn/escape-hatches)
-- [React API Reference](https://react.dev/reference/react)
