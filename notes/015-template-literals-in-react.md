@@ -7,7 +7,7 @@
 <hr>
 
 <a href="014-ternary-operator-in-react.md"><img align="left" src="nav/previous-template-ternary.svg" alt="&#8592; Previous: Ternary operator in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="016-jsx-in-react.md"><img align="right" src="nav/next-jsx-in-react.svg" alt="Next: JSX in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -242,6 +242,6 @@ You can now create readable dynamic strings for React interfaces and choose when
 <hr>
 
 <a href="014-ternary-operator-in-react.md"><img align="left" src="nav/previous-template-ternary.svg" alt="&#8592; Previous: Ternary operator in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="016-jsx-in-react.md"><img align="right" src="nav/next-jsx-in-react.svg" alt="Next: JSX in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
