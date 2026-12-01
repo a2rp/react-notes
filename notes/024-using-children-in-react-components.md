@@ -7,7 +7,7 @@
 <hr>
 
 <a href="023-destructuring-props-in-react-components.md"><img align="left" src="nav/previous-react-children.svg" alt="&#8592; Previous: Destructuring props in React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="025-handling-events-in-react.md"><img align="right" src="nav/next-react-events.svg" alt="Next: Handling events in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -277,6 +277,6 @@ You can now build wrappers that provide a consistent structure while allowing ea
 <hr>
 
 <a href="023-destructuring-props-in-react-components.md"><img align="left" src="nav/previous-react-children.svg" alt="&#8592; Previous: Destructuring props in React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="025-handling-events-in-react.md"><img align="right" src="nav/next-react-events.svg" alt="Next: Handling events in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
