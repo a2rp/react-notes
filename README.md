@@ -9,7 +9,7 @@ chapter names, examples, exercises, and project scenarios in this repository
 are created for this course. External material is used to verify concepts, not
 to copy its text or examples.
 
-> **Course status:** Chapters 001-006 are complete. Chapters 007-022 are
+> **Course status:** Chapters 001-007 are complete. Chapters 008-022 are
 > empty placeholders and will be written one at a time.
 
 ## Who this course is for
@@ -92,7 +92,7 @@ two chapters in depth.
 | 004 | [`004-respond-to-user-actions.md`](notes/004-respond-to-user-actions.md) **Complete** | Handle clicks and form events, pass callbacks, understand event targets and bubbling, prevent browser defaults when needed, and build an RSVP interaction. |
 | 005 | [`005-create-forms-that-work.md`](notes/005-create-forms-that-work.md) **Complete** | Choose controlled or uncontrolled fields, work with inputs, selects, textareas and `FormData`, validate input, show errors and pending states, reset forms, and handle file selection. Practice React Actions such as `useActionState` and optimistic feedback with `useOptimistic` where the app's React version supports them. |
 | 006 | [`006-model-and-update-ui-state.md`](notes/006-model-and-update-ui-state.md) **Complete** | Understand state snapshots, queued updates and updater functions; choose a sound state shape; avoid mutation and redundant state; update objects and arrays immutably; calculate derived values; and preserve or reset state intentionally. |
-| 007 | [`007-share-state-without-chaos.md`](notes/007-share-state-without-chaos.md) **Empty placeholder** | Lift state to the right owner, use reducers for coordinated changes, use context for genuinely shared values, and recognize when an external state library may be useful. |
+| 007 | [`007-share-state-without-chaos.md`](notes/007-share-state-without-chaos.md) **Complete** | Lift state to the right owner, use reducers for coordinated changes, use context for genuinely shared values, and recognize when an external state library may be useful. |
 | 008 | [`008-work-with-the-browser-dom.md`](notes/008-work-with-the-browser-dom.md) **Empty placeholder** | Use refs for focus, scrolling and timers; understand when direct DOM access is appropriate; keep React in control of rendered DOM; and build an accessible portal-based dialog. |
 | 009 | [`009-connect-react-to-outside-systems.md`](notes/009-connect-react-to-outside-systems.md) **Empty placeholder** | Follow the Rules of Hooks, use the Hooks ESLint checks, understand Strict Mode's development checks, use Effects only to synchronize with outside systems, declare dependencies, clean up subscriptions and timers, and extract custom Hooks. |
 | 010 | [`010-load-and-save-server-data.md`](notes/010-load-and-save-server-data.md) **Empty placeholder** | Read and mutate server data; distinguish server data from local UI state; render loading, success, empty and error states; handle cancellation, duplicate submissions and stale results; and recognize when a framework loader or data-fetching library can help. |
