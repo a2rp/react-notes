@@ -7,7 +7,7 @@
 <hr>
 
 <a href="028-react-textareas.md"><img align="left" src="nav/previous-react-textareas.svg" alt="&#8592; Previous: React textareas"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="030-managing-multiple-form-inputs.md"><img align="right" src="nav/next-multiple-form-inputs.svg" alt="Next: Manage multiple form inputs &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -314,6 +314,6 @@ You can now use select fields for single and multiple choices, connect the curre
 <hr>
 
 <a href="028-react-textareas.md"><img align="left" src="nav/previous-react-textareas.svg" alt="&#8592; Previous: React textareas"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="030-managing-multiple-form-inputs.md"><img align="right" src="nav/next-multiple-form-inputs.svg" alt="Next: Manage multiple form inputs &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first twenty-nine lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first thirty lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -162,3 +162,4 @@ The first twenty-nine lessons are ready in notes/. Additional lessons will be ad
 | 027 | [Submit forms in React](notes/027-submit-forms-in-react.md) | Handle the form submit event, read named values, prevent unwanted navigation, and show search results. |
 | 028 | [React textareas](notes/028-react-textareas.md) | Build a controlled multiline field with live preview, character limits, validation, and saved feedback. |
 | 029 | [Select fields in React](notes/029-select-fields-in-react.md) | Control single and multiple selections, validate a placeholder choice, and use selected values in a form. |
+| 030 | [Managing multiple form inputs](notes/030-managing-multiple-form-inputs.md) | Keep related text, email, select, and textarea values in one controlled form object. |
