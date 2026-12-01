@@ -6,6 +6,12 @@ React is a JavaScript library for building user interfaces. You describe what th
 
 You do not need previous React experience. You should be comfortable with basic JavaScript, HTML, and CSS. The notes explain React concepts from the beginning and use plain language, original examples, and exercises.
 
+## Start here
+
+| No. | Chapter | Main focus | Status |
+| ---: | --- | --- | --- |
+| 001 | [React introduction and your first app](notes/001-react-introduction-and-first-app.md) | Understand React, JSX, the browser root, render and commit, and build a first responsive screen. | Complete |
+
 ## Welcome
 
 A website can have many interactive parts: a search box, a list of results, a form, a menu, or a dialog. React helps you split that interface into smaller components and describe how each part should look for the data it receives.
@@ -128,7 +134,7 @@ Examples will be written for this course rather than copied from another tutoria
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The lesson files were cleared as part of reorganizing the self-study course. The folder is currently empty. New lessons will be added there as they are written, with the course path kept practical and beginner-friendly.
+The first lesson is ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Official React learning resources
 
