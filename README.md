@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first six lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first seven lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -139,3 +139,4 @@ The first six lessons are ready in notes/. Additional lessons will be added in l
 | 004 | [Render HTML with React](notes/004-render-html-with-react.md) | Connect the HTML mount point to a React root and render the app into it. |
 | 005 | [Upgrade React to version 19](notes/005-upgrade-a-react-app.md) | Update React packages together, migrate the old root API, and verify the app. |
 | 006 | [JavaScript patterns used in React](notes/006-javascript-patterns-for-react.md) | Use modern JavaScript syntax for components, props, lists, conditions, and modules. |
+| 007 | [JavaScript classes and React class components](notes/007-javascript-classes-and-react-class-components.md) | Understand constructors, methods, inheritance, and class components in existing React apps. |

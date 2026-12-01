@@ -7,7 +7,7 @@
 <hr>
 
 <a href="005-upgrade-a-react-app.md"><img align="left" src="nav/previous-react-upgrade.svg" alt="&#8592; Previous: Upgrade React to version 19"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="007-javascript-classes-and-react-class-components.md"><img align="right" src="nav/next-javascript-classes.svg" alt="Next: JavaScript classes and React class components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -585,11 +585,11 @@ Check your work by passing an empty array, a list with no available books, and a
 - Use ternaries for two outcomes, explicit boolean conditions with `&&`, and template literals for interpolated strings.
 - Function components are the approach used in this course; class components are patterns you may encounter in older apps.
 
-You can now recognize and use the JavaScript patterns found in everyday React code. The next chapters will build on them as you create reusable components and render real data.
+You can now recognize and use the JavaScript patterns found in everyday React code. Next, learn how JavaScript classes work and how to read them in existing React apps.
 
 <hr>
 
 <a href="005-upgrade-a-react-app.md"><img align="left" src="nav/previous-react-upgrade.svg" alt="&#8592; Previous: Upgrade React to version 19"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="007-javascript-classes-and-react-class-components.md"><img align="right" src="nav/next-javascript-classes.svg" alt="Next: JavaScript classes and React class components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
