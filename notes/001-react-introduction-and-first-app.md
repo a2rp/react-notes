@@ -1,9 +1,8 @@
 # 001 - React Introduction and Your First App
 
-**Level:** Beginner
-**Course section:** Getting started
-**Prerequisites:** Basic HTML, CSS, JavaScript, and a terminal
-**Core idea:** React helps you describe a user interface as components. It calculates what the screen should show and keeps the browser page in sync with the data your app provides.
+**Course section:** Getting started<br>
+**Prerequisites:** Basic HTML, CSS, JavaScript, and a terminal<br>
+**Core idea:** React helps you describe a user interface as components. It calculates what the screen should show and keeps the browser page in sync with the data your app provides.<br>
 
 <hr>
 

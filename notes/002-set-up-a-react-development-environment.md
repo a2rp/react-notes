@@ -1,9 +1,8 @@
 # 002 - Set Up a React Development Environment
 
-**Level:** Beginner
-**Course section:** Getting started
-**Prerequisites:** Basic terminal use and familiarity with a web browser
-**Core idea:** Node.js runs JavaScript tools on your computer, npm installs and runs project tools, and Vite gives a React project a local development server and a production build command.
+**Course section:** Getting started<br>
+**Prerequisites:** Basic terminal use and familiarity with a web browser<br>
+**Core idea:** Node.js runs JavaScript tools on your computer, npm installs and runs project tools, and Vite gives a React project a local development server and a production build command.<br>
 
 <hr>
 

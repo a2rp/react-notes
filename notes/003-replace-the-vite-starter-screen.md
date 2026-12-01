@@ -1,14 +1,13 @@
 # 003 - Replace the Vite Starter Screen
 
-**Level:** Beginner
-**Course section:** Getting started
-**Prerequisites:** Basic JavaScript, terminal, and code editor use.
-**Core idea:** The generated starter is only a starting point. You can replace its sample screen with your own component, keep the app entry point connected, and use Vite's development server to see saved edits in the browser.
+**Course section:** Getting started<br>
+**Prerequisites:** Basic JavaScript, terminal, and code editor use.<br>
+**Core idea:** The generated starter is only a starting point. You can replace its sample screen with your own component, keep the app entry point connected, and use Vite's development server to see saved edits in the browser.<br>
 
 <hr>
 
 <a href="002-set-up-a-react-development-environment.md"><img align="left" src="nav/previous-environment.svg" alt="← Previous: Set up a React development environment"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
+<a href="004-render-html-with-react.md"><img align="right" src="nav/next-render-html.svg" alt="Next: Render HTML with React &#8594;"></a>
 <p align="center"><strong>│</strong></p>
 <hr clear="all">
 
@@ -520,11 +519,11 @@ Answer these in your own words:
 
 ---
 
-A good next step is to learn how to describe a screen with smaller components and pass information between them.
+A good next step is to trace how the browser HTML container, the entry file, and the React root connect to put that screen on the page.
 
 <hr>
 
 <a href="002-set-up-a-react-development-environment.md"><img align="left" src="nav/previous-environment.svg" alt="← Previous: Set up a React development environment"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
+<a href="004-render-html-with-react.md"><img align="right" src="nav/next-render-html.svg" alt="Next: Render HTML with React &#8594;"></a>
 <p align="center"><strong>│</strong></p>
 <hr clear="all">

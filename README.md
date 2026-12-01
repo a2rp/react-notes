@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first three lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first four lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -136,3 +136,4 @@ The first three lessons are ready in notes/. Additional lessons will be added in
 | 001 | [React introduction and your first app](notes/001-react-introduction-and-first-app.md) | React basics, JSX, the browser root, rendering, and a first interface. |
 | 002 | [Set up a React development environment](notes/002-set-up-a-react-development-environment.md) | Node.js, npm, Vite, and the local project workflow. |
 | 003 | [Replace the Vite starter screen](notes/003-replace-the-vite-starter-screen.md) | Replace the sample screen, connect its styles, and preview saved changes. |
+| 004 | [Render HTML with React](notes/004-render-html-with-react.md) | Connect the HTML mount point to a React root and render the app into it. |
