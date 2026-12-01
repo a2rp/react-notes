@@ -7,7 +7,7 @@
 <hr>
 
 <a href="027-submit-forms-in-react.md"><img align="left" src="nav/previous-submit-forms.svg" alt="&#8592; Previous: Submit forms in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="029-select-fields-in-react.md"><img align="right" src="nav/next-react-selects.svg" alt="Next: Select fields in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -241,6 +241,6 @@ You can now build a multiline field that stays in sync with React and gives clea
 <hr>
 
 <a href="027-submit-forms-in-react.md"><img align="left" src="nav/previous-submit-forms.svg" alt="&#8592; Previous: Submit forms in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="029-select-fields-in-react.md"><img align="right" src="nav/next-react-selects.svg" alt="Next: Select fields in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
