@@ -5,6 +5,9 @@
 **Prerequisites:** Basic HTML, CSS, JavaScript, and a terminal
 **Core idea:** React helps you describe a user interface as components. It calculates what the screen should show and keeps the browser page in sync with the data your app provides.
 
+| **[← All chapters](../README.md#start-here)** | **[Next: Set up a React development environment →](002-set-up-a-react-development-environment.md)** |
+| --- | ---: |
+
 This chapter is a complete starting point. You will learn what React is for, what it is not, how a React app starts in the browser, how to read a small component, and how JSX fits into JavaScript. You will run a first screen for OpenBench, a fictional community workshop site.
 
 These notes use JavaScript and modern React function components. They do not require TypeScript, React Native, or knowledge of another React course.
@@ -557,6 +560,9 @@ Start with what React helps build, what background knowledge is useful, and how 
 - A small static page is the right first step. Events, state, forms, lists, and server data come later.
 - You can learn React fundamentals with JavaScript before choosing a production framework.
 
-The next chapter will build more reusable components and explain how to pass information to them.
+The next chapter will set up a local React development environment and explain the tools and commands you will use to run projects.
+
+| **[← All chapters](../README.md#start-here)** | **[Next: Set up a React development environment →](002-set-up-a-react-development-environment.md)** |
+| --- | ---: |
 
 ---
