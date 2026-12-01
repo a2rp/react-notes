@@ -7,7 +7,7 @@
 <hr>
 
 <a href="007-javascript-classes-and-react-class-components.md"><img align="left" src="nav/previous-javascript-classes.svg" alt="&#8592; Previous: JavaScript classes and React class components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="009-javascript-variables-in-react.md"><img align="right" src="nav/next-javascript-variables.svg" alt="Next: JavaScript variables in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -398,6 +398,6 @@ You can now choose an arrow function intentionally, read common React callback p
 <hr>
 
 <a href="007-javascript-classes-and-react-class-components.md"><img align="left" src="nav/previous-javascript-classes.svg" alt="&#8592; Previous: JavaScript classes and React class components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="009-javascript-variables-in-react.md"><img align="right" src="nav/next-javascript-variables.svg" alt="Next: JavaScript variables in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

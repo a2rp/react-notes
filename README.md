@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first eight lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first nine lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -141,3 +141,4 @@ The first eight lessons are ready in notes/. Additional lessons will be added in
 | 006 | [JavaScript patterns used in React](notes/006-javascript-patterns-for-react.md) | Use modern JavaScript syntax for components, props, lists, conditions, and modules. |
 | 007 | [JavaScript classes and React class components](notes/007-javascript-classes-and-react-class-components.md) | Understand constructors, methods, inheritance, and class components in existing React apps. |
 | 008 | [Arrow functions in React](notes/008-arrow-functions-in-react.md) | Write concise callbacks and understand how arrow functions capture `this`. |
+| 009 | [JavaScript variables in React](notes/009-javascript-variables-in-react.md) | Choose `const` or `let`, understand scope, and know when React state is needed. |
