@@ -1,204 +1,140 @@
-# ReactJS - Practical Learning Notes
+﻿# ReactJS Self-Learning Notes
 
-An original, beginner-friendly path for learning React by building useful web
-interfaces. The course starts with a small screen and gradually grows into a
-complete, tested, accessible React application.
+A beginner-friendly, practical guide for learning React one useful idea at a time. These notes are for independent study: start with the basics, build small interfaces as you learn, and gradually bring those pieces together into a complete web application.
 
-The topic sequence is informed by common React learning paths, but the writing,
-chapter names, examples, exercises, and project scenarios in this repository
-are created for this course. External material is used to verify concepts, not
-to copy its text or examples.
+React is a JavaScript library for building user interfaces. You describe what the screen should show using components and JSX. When a person interacts with the page, you update the relevant data, and React keeps the interface in sync with that data.
 
-> **Course status:** Chapters 001-007 are complete. Chapters 008-022 are
-> empty placeholders and will be written one at a time.
+You do not need previous React experience. You should be comfortable with basic JavaScript, HTML, and CSS. The notes explain React concepts from the beginning and use plain language, original examples, and exercises.
 
-## Who this course is for
+## Welcome
 
-This course is for a beginner who knows basic JavaScript and wants to build
-React applications for the web. It explains React terms as they appear and
-connects each new idea to a practical user interface.
+A website can have many interactive parts: a search box, a list of results, a form, a menu, or a dialog. React helps you split that interface into smaller components and describe how each part should look for the data it receives.
 
-Before starting, be comfortable with:
+A few ideas form the foundation:
 
-- JavaScript variables, functions, arrow functions, objects, and arrays.
-- `map`, `filter`, destructuring, spread syntax, and imports/exports.
-- Basic promises and `async`/`await`.
-- HTML elements, links, buttons, forms, and labels.
+- A **component** is a reusable piece of interface, such as a search field or workshop card.
+- **JSX** lets you describe interface elements in JavaScript.
+- **Props** are the values a component receives from its parent.
+- **Events** let the interface respond to actions such as clicks and form submissions.
+- **State** is information React remembers because a change to it should update the screen.
+- **Hooks** are React functions that let function components use state and connect to browser or other outside systems.
+
+You will meet each idea in a small example before using it in a larger one. You do not need to memorize every API. The goal is to understand the common patterns well enough to build a feature, explain how it works, and know where to look when you have a question.
+
+React works alongside JavaScript, HTML, and CSS. It does not replace them. Strong basics in those tools make React easier to learn.
+
+## Who these notes are for
+
+This course is for you if you:
+
+- Are new to React and want a clear starting point.
+- Know some JavaScript and want to build interactive web pages.
+- Prefer practical examples over a long list of definitions.
+- Want to learn why a pattern works, not only copy code.
+- Are studying on your own and need a path to follow.
+
+The examples use modern React function components and JavaScript. They do not require TypeScript, React Native, or a paid service.
+
+## What you should know first
+
+You do not need advanced JavaScript, but these basics will help you follow the examples:
+
+- Variables, functions, arrow functions, objects, and arrays.
+- map, filter, destructuring, spread syntax, and import/export.
+- Basic promises and async/await.
+- HTML headings, links, buttons, inputs, forms, and labels.
 - CSS selectors, the box model, and basic Flexbox or Grid.
-- Running commands in a terminal and installing packages with npm.
+- How to use a terminal and run npm commands.
 
-React builds on JavaScript, HTML, and CSS. If one of these basics is unfamiliar,
-learn it first so the React lessons can stay focused.
+If one item is unfamiliar, learn or review it when you meet it. You can still begin with the first lesson. The course will explain the JavaScript syntax it uses, but it is not intended to replace a full JavaScript course.
 
-## Course scope
+## What you will learn
 
-The core path teaches modern React for the browser using JavaScript, function
-components, and Hooks. It focuses on the work developers do in everyday
-interfaces: rendering data, responding to people, managing state, connecting to
-browser and network systems, and shipping a reliable application. The core
-chapters are the must-know material; framework rendering and older React styles
-are clearly marked as advanced or optional.
+The course follows the work involved in building a real browser interface:
 
-This course does not use TypeScript and does not cover React Native. It is not
-an exhaustive reference to every React API or React internals. The main path
-uses modern function components and Hooks. Class components, higher-order
-components, and older ref patterns are included in an optional lesson so you
-can recognize existing code, but they are not the default way to write new
-features. Framework and server-rendering topics are identified as advanced
-because they build on the core React path. Redux, Zustand, and data-fetching
-libraries are ecosystem tools, not prerequisites; the notes explain when an app
-might need a dedicated library without making one necessary for learning React.
+1. **Build the first screen.** Start a React project, read its entry point, write JSX, and understand how a component becomes part of a page.
+2. **Create reusable interface pieces.** Build function components, compose them, pass props and children, and keep rendering predictable.
+3. **Display real data.** Show and hide content, render arrays, choose stable keys, and handle empty or filtered results.
+4. **Respond to people.** Handle clicks and other events, connect actions to state, and build forms with useful labels, validation, and feedback.
+5. **Model interface state.** Choose what information to store, update objects and arrays safely, derive values instead of duplicating them, and understand when state is preserved or reset.
+6. **Share information where needed.** Coordinate sibling components, use reducers for related updates, and use Context when distant parts of a component tree need the same value.
+7. **Work with the browser.** Use refs for focus, scrolling, and browser APIs. Keep React in control of rendered content.
+8. **Connect outside systems.** Learn when Effects are needed, synchronize with subscriptions and timers, clean them up, and make custom Hooks for reusable behavior.
+9. **Build complete web features.** Load and save server data, show pending and error states, add navigation, and style layouts for different screens.
+10. **Make the application dependable.** Use accessible HTML, test user behavior, debug with browser tools, handle failures, and improve performance when there is a measured reason.
+11. **Organize and release the app.** Keep features understandable, review security basics, create a production build, and learn what deployment involves.
+12. **Explore advanced or older topics when useful.** Get an introduction to server rendering and learn to recognize older React patterns without making them prerequisites for everyday work.
 
-## How to use the roadmap
+The core path focuses on skills used in ordinary React browser applications. Advanced rendering and legacy patterns will be clearly identified so they do not get in the way of learning the fundamentals.
 
-1. Follow the chapters in order. Each one relies on ideas from earlier chapters.
-2. Run every example in a local project and change it to see how it behaves.
-3. Build the small feature yourself before looking at a finished solution.
-4. Keep state as local as possible and add shared state only when the UI needs it.
-5. Measure a real problem before adding a performance optimization.
-6. Use the official documentation when a question goes beyond the lesson.
+## How to study on your own
 
-Each lesson will be written from scratch and follow the same beginner-friendly
-shape:
+Follow the lessons in order the first time. Later, use the notes as a reference when you need a particular topic.
 
-- Start with the user problem and explain why the React concept helps.
-- Introduce only the vocabulary needed for that lesson.
-- Build a small, working example and explain its important parts.
-- Show common mistakes and how to fix them.
-- End with a practice task, a quick self-check, and focused references.
+For each lesson:
 
-Examples will use original scenarios such as **OpenBench**, a community
-workshop and booking app. Names, data, code, and exercises will be written for
-this course instead of being copied from another tutorial.
+1. Read the problem the example is solving before looking at the code.
+2. Type the example into your own project instead of only copying it.
+3. Run it in the browser and check what happens after each interaction.
+4. Change one detail, such as a label, list item, or state value, and predict the result before refreshing.
+5. Try the practice task without looking at a finished answer.
+6. Explain the main idea in your own words. If you cannot, return to the smallest example and trace how its data changes.
+7. Use the official React documentation when you need more detail or a current API reference.
 
-## Roadmap
+Study one idea at a time. A short session where you run and change an example is more useful than reading many topics without practicing them. Keep a small project and add one feature as your understanding grows.
 
-Every roadmap item links to its note. **Complete** means the lesson has been
-written and reviewed. **Empty placeholder** means its file is waiting to be
-written.
+Do not add a library just because a tutorial uses one. First understand the problem it solves. React's built-in tools are enough for many beginner projects; routing, server-data, and state libraries can be learned when a project has a clear need for them.
 
-Chapters **001-018 and 020-021 are the core path**. They cover the practical
-skills a React developer should be able to use in everyday browser apps, from
-building the first screen through testing and release. Chapter **019 is an
-advanced overview** of framework rendering, and **022 is an optional reference**
-for recognizing older code. You can finish the core path without studying those
-two chapters in depth.
+## A simple way to start practicing
 
-| No. | Lesson and status | Main ideas and practice |
-| ---: | --- | --- |
-| 001 | [`001-your-first-react-screen.md`](notes/001-your-first-react-screen.md) **Complete** | Run a web app and its npm scripts, understand the project entry point and current React root API, write JSX and fragments, refresh the JavaScript syntax used in the course, and render an OpenBench workshop page. Introduce React's declarative UI model and the render/commit idea. |
-| 002 | [`002-build-reusable-ui-pieces.md`](notes/002-build-reusable-ui-pieces.md) **Complete** | Create function components, compose them through JSX, pass props and children, keep rendering pure, and build reusable workshop cards and page sections. |
-| 003 | [`003-show-the-right-data.md`](notes/003-show-the-right-data.md) **Complete** | Render conditions and lists, choose stable keys, filter workshop data, handle empty results, and understand how keys affect component identity. |
-| 004 | [`004-respond-to-user-actions.md`](notes/004-respond-to-user-actions.md) **Complete** | Handle clicks and form events, pass callbacks, understand event targets and bubbling, prevent browser defaults when needed, and build an RSVP interaction. |
-| 005 | [`005-create-forms-that-work.md`](notes/005-create-forms-that-work.md) **Complete** | Choose controlled or uncontrolled fields, work with inputs, selects, textareas and `FormData`, validate input, show errors and pending states, reset forms, and handle file selection. Practice React Actions such as `useActionState` and optimistic feedback with `useOptimistic` where the app's React version supports them. |
-| 006 | [`006-model-and-update-ui-state.md`](notes/006-model-and-update-ui-state.md) **Complete** | Understand state snapshots, queued updates and updater functions; choose a sound state shape; avoid mutation and redundant state; update objects and arrays immutably; calculate derived values; and preserve or reset state intentionally. |
-| 007 | [`007-share-state-without-chaos.md`](notes/007-share-state-without-chaos.md) **Complete** | Lift state to the right owner, use reducers for coordinated changes, use context for genuinely shared values, and recognize when an external state library may be useful. |
-| 008 | [`008-work-with-the-browser-dom.md`](notes/008-work-with-the-browser-dom.md) **Empty placeholder** | Use refs for focus, scrolling and timers; understand when direct DOM access is appropriate; keep React in control of rendered DOM; and build an accessible portal-based dialog. |
-| 009 | [`009-connect-react-to-outside-systems.md`](notes/009-connect-react-to-outside-systems.md) **Empty placeholder** | Follow the Rules of Hooks, use the Hooks ESLint checks, understand Strict Mode's development checks, use Effects only to synchronize with outside systems, declare dependencies, clean up subscriptions and timers, and extract custom Hooks. |
-| 010 | [`010-load-and-save-server-data.md`](notes/010-load-and-save-server-data.md) **Empty placeholder** | Read and mutate server data; distinguish server data from local UI state; render loading, success, empty and error states; handle cancellation, duplicate submissions and stale results; and recognize when a framework loader or data-fetching library can help. |
-| 011 | [`011-make-navigation-shareable.md`](notes/011-make-navigation-shareable.md) **Empty placeholder** | Add routes, nested pages, route parameters, query-string filters, not-found states, and browser back/forward behavior with a router or framework. |
-| 012 | [`012-style-for-every-screen.md`](notes/012-style-for-every-screen.md) **Empty placeholder** | Organize CSS, use CSS Modules where useful, compare Sass and CSS-in-JS at a practical level, build responsive layouts, and style interaction, focus and motion states. |
-| 013 | [`013-build-interfaces-everyone-can-use.md`](notes/013-build-interfaces-everyone-can-use.md) **Empty placeholder** | Use semantic HTML, labels, keyboard access, clear focus, accessible dialogs, useful status messages, and reliable label/input IDs with `useId` when needed. |
-| 014 | [`014-test-real-user-behavior.md`](notes/014-test-real-user-behavior.md) **Empty placeholder** | Test components and user journeys with accessible queries, realistic interactions, and reliable async assertions. |
-| 015 | [`015-find-and-fix-react-bugs.md`](notes/015-find-and-fix-react-bugs.md) **Empty placeholder** | Use React DevTools and browser tools to inspect props, state and component trees; trace why a component rendered; interpret Strict Mode checks; and debug requests and common Hook mistakes. |
-| 016 | [`016-recover-from-interface-errors.md`](notes/016-recover-from-interface-errors.md) **Empty placeholder** | Handle expected failures in the UI, place error boundaries thoughtfully, and offer clear recovery actions. |
-| 017 | [`017-keep-apps-fast-for-real-reasons.md`](notes/017-keep-apps-fast-for-real-reasons.md) **Empty placeholder** | Profile before optimizing; reduce avoidable work; understand `memo`, `useMemo`, `useCallback`, React Compiler, `useTransition`, deferred values, dynamic imports, lazy loading and Suspense; and choose the simplest approach that solves a measured problem. |
-| 018 | [`018-organize-a-growing-react-app.md`](notes/018-organize-a-growing-react-app.md) **Empty placeholder** | Group code by feature, choose component boundaries, keep dependencies understandable, configure useful project checks, and understand when a framework is useful. |
-| 019 | [`019-understand-server-rendering.md`](notes/019-understand-server-rendering.md) **Empty placeholder** | **Advanced:** Compare client rendering, static output, server rendering and hydration; understand framework-specific server/client component boundaries and server Actions; know when this architecture matters. |
-| 020 | [`020-handle-untrusted-content-safely.md`](notes/020-handle-untrusted-content-safely.md) **Empty placeholder** | Render user content safely, validate destinations, treat raw HTML as a high-risk exception, and rely on server authorization. |
-| 021 | [`021-build-and-release-a-real-app.md`](notes/021-build-and-release-a-real-app.md) **Empty placeholder** | Combine the course skills in a small booking app, run lint and test checks, make a production build, configure public client-side settings safely, deploy to a static or Node-hosted environment, and verify the release. |
-| 022 | [`022-recognize-older-react-patterns.md`](notes/022-recognize-older-react-patterns.md) **Empty placeholder** | **Optional reference:** Read JavaScript class syntax, class components and lifecycle methods, higher-order components, and older `forwardRef` examples; compare them with function components, Hooks, and current ref patterns. |
+For learning React fundamentals in a small client-rendered project, a starter made with Vite is one possible setup:
 
-Accessibility, understandable errors, and responsive behavior belong in normal
-feature work. They are reinforced throughout the course, with dedicated
-chapters for the practices that need a closer look.
+```bash
+npm create vite@latest react-practice -- --template react
+cd react-practice
+npm install
+npm run dev
+```
 
-### Must-know skills at a glance
+Follow the terminal instructions and open the local address it prints. Change the app's main component, save the file, and observe the result in the browser. Keep your practice project separate from these notes so you can experiment freely.
 
-After the core path, a beginner should be able to:
+This setup is for learning the basics. For a production application, React recommends considering a framework because it can provide solutions for routing, data loading, rendering, and deployment. You can learn components, JSX, events, and state before choosing a framework.
 
-- Build a page from components, JSX, props and children, and render lists with
-  stable keys.
-- Connect UI to user actions using events, forms and correctly modeled state.
-- Choose local state, shared state or derived values; update arrays and objects
-  immutably; and avoid unnecessary Effects.
-- Use the everyday Hooks (`useState`, `useReducer`, `useContext`, `useRef`, and
-  `useEffect`) and custom Hooks while following the Rules of Hooks.
-- Build navigation, accessible responsive interfaces, and useful loading,
-  pending, empty, success and error states around server requests.
-- Test user behavior, debug with React DevTools, address security basics, and
-  build and deploy a production app.
+## How the lessons are designed
 
-Advanced framework internals, legacy class patterns, and third-party libraries
-are useful to recognize when a project calls for them, but they are not gates to
-finishing the practical React core.
+Each lesson will focus on a practical outcome and include the context needed to understand that lesson. A lesson should:
 
-## Coverage notes
+- State the problem and explain why the React idea is useful.
+- Define new words before depending on them.
+- Build a small example and explain the important lines.
+- Show common mistakes and how to correct them.
+- Include a practice task and a short self-check.
+- Link to official documentation for further reading.
 
-The roadmap includes the main React topic families a beginner will meet in a
-structured tutorial:
+Examples will be written for this course rather than copied from another tutorial. A recurring fictional project, OpenBench, may be used to connect examples about workshops, sign-ups, and schedules. Each lesson will introduce the details it needs so that you can also read it on its own.
 
-- **Setup and JavaScript syntax:** the first lesson explains the current React
-  root entry point, how to recognize an older render entry during an upgrade,
-  and refreshes the JavaScript features used in examples, including
-  variables, modules, arrow functions, array methods, destructuring, spread
-  syntax, conditional expressions, and template literals. It is not a
-  replacement for a JavaScript course.
-- **Building UI:** JSX, fragments, expressions and attributes, components,
-  props, children, pure rendering, events, conditions, lists, stable keys, and
-  common form controls appear in lessons 001-005.
-- **Hooks and state:** `useState`, `useReducer`, `useContext`, `useRef`,
-  `useEffect`, custom Hooks, the Rules of Hooks, Strict Mode, state structure,
-  state identity, and measured memoization are taught in lessons 006-010, 015
-  and 017.
-- **Web app features:** portals, routing, responsive styling, CSS Modules,
-  forms, React Actions, transitions, lazy loading, and Suspense are included in
-  lessons 005, 008, 011-013, and 017. Sass and CSS-in-JS are compared as
-  styling options, not required tools.
-- **Real application work:** server requests and mutations, accessible UI,
-  testing, debugging, error recovery, practical security, project organization,
-  and deployment are included in lessons 010 and 012-021. The course explains
-  the role of routers, frameworks, and data libraries without requiring one
-  particular vendor or library.
-- **Existing code:** lesson 022 is optional. It explains class components,
-  higher-order components, and older ref-forwarding patterns for reading
-  established code, while showing the current function-component approach.
-- **Practice and hosting:** every lesson will include original exercises. The
-  course teaches local development and provider-neutral deployment; online
-  editors, certificates, and hosting dashboards are tools around React, not
-  React concepts themselves.
+## Course choices
 
-Server rendering and hosting are different topics. Lesson 019 introduces
-framework rendering and hydration; lesson 021 covers building and deploying the
-finished web app. Neither requires using a particular hosting provider.
+- **JavaScript first:** Examples use JavaScript and function components. TypeScript is outside this course.
+- **Browser applications:** The main path teaches React for the web, not React Native.
+- **Practical depth:** The notes prioritize concepts that help you build and maintain features. They are not an encyclopedia of every React API.
+- **Modern patterns:** New examples use current React patterns. Older code is explained separately so you can recognize it without learning it as the default.
+- **Accessibility throughout:** Semantic elements, labels, keyboard behavior, and clear feedback belong in everyday feature work.
+- **No tool lock-in:** The core concepts apply across React projects. Frameworks and libraries are introduced as choices for specific needs, not prerequisites.
+- **Original teaching material:** The explanations, examples, and practice tasks are written for this course.
 
-## Writing and code standards
+## Repository structure and current status
 
-- Use plain English and explain unfamiliar terms before relying on them.
-- Keep each lesson focused on one practical outcome.
-- Write examples that can be run, changed, and understood by a beginner.
-- Prefer semantic HTML and accessible interactions from the first example.
-- Keep side effects out of rendering and use Effects only to synchronize with
-  something outside React.
-- Explain why a Hook or abstraction is appropriate before using it.
-- Do not add dependencies unless the lesson teaches or needs that tool.
-- Show performance techniques only with a reason to use them.
-- Label framework-specific and advanced behavior so it does not block learning
-  core React.
-- Check current React documentation when an API or recommendation may have
-  changed.
+- README.md explains the course, its learning path, and how to study it.
+- notes/ is where lesson files will be added in learning order.
 
-## Official references
+The lesson files were cleared as part of reorganizing the self-study course. The folder is currently empty. New lessons will be added there as they are written, with the course path kept practical and beginner-friendly.
+
+## Official React learning resources
 
 - [React Learn](https://react.dev/learn)
-- [React Quick Start](https://react.dev/learn)
-- [Creating a React app](https://react.dev/learn/creating-a-react-app)
-- [Describing the UI](https://react.dev/learn/describing-the-ui)
-- [Adding interactivity](https://react.dev/learn/adding-interactivity)
-- [Managing state](https://react.dev/learn/managing-state)
-- [Escape hatches](https://react.dev/learn/escape-hatches)
-- [React API reference](https://react.dev/reference/react)
-- [React DOM API reference](https://react.dev/reference/react-dom)
-- [Rules of React](https://react.dev/reference/rules)
-- [Strict Mode](https://react.dev/reference/react/StrictMode)
-- [React Actions](https://react.dev/reference/react/useActionState)
+- [Creating a React App](https://react.dev/learn/creating-a-react-app)
+- [Adding Interactivity](https://react.dev/learn/adding-interactivity)
+- [Managing State](https://react.dev/learn/managing-state)
+- [Escape Hatches](https://react.dev/learn/escape-hatches)
+- [React API Reference](https://react.dev/reference/react)
