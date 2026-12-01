@@ -1,4 +1,4 @@
-﻿# 019 - Conditional Rendering in React
+# 019 - Conditional Rendering in React
 
 **Course section:** React UI basics<br>
 **Prerequisites:** JSX, JavaScript if statements, arrays, and basic components.<br>
@@ -7,7 +7,7 @@
 <hr>
 
 <a href="018-jsx-attributes-in-react.md"><img align="left" src="nav/previous-jsx-attributes-conditional.svg" alt="&#8592; Previous: JSX attributes in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="020-react-components.md"><img align="right" src="nav/next-react-components.svg" alt="Next: React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -258,6 +258,6 @@ You can now make an interface respond clearly to different data and status value
 <hr>
 
 <a href="018-jsx-attributes-in-react.md"><img align="left" src="nav/previous-jsx-attributes-conditional.svg" alt="&#8592; Previous: JSX attributes in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="020-react-components.md"><img align="right" src="nav/next-react-components.svg" alt="Next: React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
