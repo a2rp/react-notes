@@ -7,7 +7,7 @@
 <hr>
 
 <a href="009-javascript-variables-in-react.md"><img align="left" src="nav/previous-javascript-variables.svg" alt="&#8592; Previous: JavaScript variables in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="011-javascript-destructuring-in-react.md"><img align="right" src="nav/next-javascript-destructuring.svg" alt="Next: JavaScript destructuring in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -279,6 +279,6 @@ You can now render data-driven lists and choose keys that help React preserve ea
 <hr>
 
 <a href="009-javascript-variables-in-react.md"><img align="left" src="nav/previous-javascript-variables.svg" alt="&#8592; Previous: JavaScript variables in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="011-javascript-destructuring-in-react.md"><img align="right" src="nav/next-javascript-destructuring.svg" alt="Next: JavaScript destructuring in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first ten lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first eleven lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -143,3 +143,4 @@ The first ten lessons are ready in notes/. Additional lessons will be added in l
 | 008 | [Arrow functions in React](notes/008-arrow-functions-in-react.md) | Write concise callbacks and understand how arrow functions capture `this`. |
 | 009 | [JavaScript variables in React](notes/009-javascript-variables-in-react.md) | Choose `const` or `let`, understand scope, and know when React state is needed. |
 | 010 | [Render lists with map() in React](notes/010-rendering-lists-with-map-in-react.md) | Turn arrays into JSX, render object data, and choose stable keys for list items. |
+| 011 | [JavaScript destructuring in React](notes/011-javascript-destructuring-in-react.md) | Read object props and array values with useful names, defaults, and safe fallbacks. |
