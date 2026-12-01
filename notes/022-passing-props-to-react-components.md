@@ -7,7 +7,7 @@
 <hr>
 
 <a href="021-react-class-components-and-lifecycle.md"><img align="left" src="nav/previous-react-props.svg" alt="&#8592; Previous: React class components and lifecycle"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="023-destructuring-props-in-react-components.md"><img align="right" src="nav/next-props-destructuring.svg" alt="Next: Destructuring props in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -299,6 +299,6 @@ You can now build one component that renders different data, keep state with the
 <hr>
 
 <a href="021-react-class-components-and-lifecycle.md"><img align="left" src="nav/previous-react-props.svg" alt="&#8592; Previous: React class components and lifecycle"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="023-destructuring-props-in-react-components.md"><img align="right" src="nav/next-props-destructuring.svg" alt="Next: Destructuring props in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
