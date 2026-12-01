@@ -5,15 +5,15 @@
 **Prerequisites:** Basic terminal use and familiarity with a web browser
 **Core idea:** Node.js runs JavaScript tools on your computer, npm installs and runs project tools, and Vite gives a React project a local development server and a production build command.
 
-<table width="100%">
+<table style="width: 100%; table-layout: fixed;">
   <colgroup>
-    <col width="50%">
-    <col width="50%">
+    <col style="width: 50%;">
+    <col style="width: 50%;">
   </colgroup>
   <tbody>
     <tr>
-      <td width="50%"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
-      <td width="50%" align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
+      <td style="width: 50%;"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
+      <td style="width: 50%; text-align: right;"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
     </tr>
   </tbody>
 </table>
@@ -332,15 +332,15 @@ Answer these in your own words:
 
 With the environment ready, the next lessons can focus on building and connecting React components instead of setting up tools.
 
-<table width="100%">
+<table style="width: 100%; table-layout: fixed;">
   <colgroup>
-    <col width="50%">
-    <col width="50%">
+    <col style="width: 50%;">
+    <col style="width: 50%;">
   </colgroup>
   <tbody>
     <tr>
-      <td width="50%"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
-      <td width="50%" align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
+      <td style="width: 50%;"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
+      <td style="width: 50%; text-align: right;"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
     </tr>
   </tbody>
 </table>
