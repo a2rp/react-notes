@@ -23,7 +23,9 @@ In this chapter, you will build a small workshop inventory list from JavaScript 
 - Render an array of strings and an array of objects in JSX.
 - Add a stable `key` to each item returned from a list.
 - Choose a data ID instead of an array position for a changing list.
+- Render multiple related elements and nested collections with the right keys.
 - Filter data before rendering it and show a useful empty state.
+- Sort a displayed list without changing the source array.
 - Diagnose common mistakes such as missing returns and using `forEach()` to make JSX.
 
 ---
@@ -136,6 +138,79 @@ Each callback returns one `<li>`. The `key` belongs on that outer returned eleme
 
 ---
 
+## Render multiple elements for one item
+
+Sometimes one data item needs to produce more than one neighboring element. For example, a glossary entry may need both a term and its definition. A Fragment groups those elements without adding an extra DOM element:
+
+```jsx
+import { Fragment } from "react";
+
+const workshopTerms = [
+  { id: "vise", term: "Bench vise", meaning: "A clamp fixed to a workbench." },
+  { id: "awl", term: "Awl", meaning: "A pointed tool for marking or starting holes." },
+];
+
+function WorkshopGlossary() {
+  return (
+    <dl>
+      {workshopTerms.map((entry) => (
+        <Fragment key={entry.id}>
+          <dt>{entry.term}</dt>
+          <dd>{entry.meaning}</dd>
+        </Fragment>
+      ))}
+    </dl>
+  );
+}
+```
+
+The short Fragment syntax `<>...</>` cannot receive a key. Use the named `Fragment` import when a mapped item needs a key but should not add a wrapper to the HTML. If a semantic wrapper such as `<li>` or `<article>` fits the markup, put the key on that wrapper instead.
+
+---
+
+## Render nested lists
+
+When each parent item contains its own collection, map each array at the place where it is displayed. Every mapped level needs a stable key on its own returned element:
+
+```jsx
+const workshopSections = [
+  {
+    id: "woodworking",
+    name: "Woodworking",
+    items: [
+      { id: "clamps", name: "Clamp set" },
+      { id: "plane", name: "Hand plane" },
+    ],
+  },
+  {
+    id: "electronics",
+    name: "Electronics",
+    items: [{ id: "soldering-kit", name: "Soldering kit" }],
+  },
+];
+
+function WorkshopCatalog() {
+  return (
+    <div>
+      {workshopSections.map((section) => (
+        <section key={section.id}>
+          <h2>{section.name}</h2>
+          <ul>
+            {section.items.map((item) => (
+              <li key={item.id}>{item.name}</li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
+```
+
+The section key identifies each outer section among its siblings. The item key identifies an item in that section's list. Keys only need to be unique among the siblings in the same list, so separate sections can each have an item with the same local ID if those IDs are not shared in the same list.
+
+---
+
 ## Why React needs a stable key
 
 A `key` tells React which rendered sibling corresponds to which data item. When an item is inserted, removed, or moved, React can use the key to match the previous item with the current one. Use a stable value that belongs to the item, usually a database ID or another ID saved with the data.
@@ -187,6 +262,24 @@ You can also write the same operation as a chain:
 ```
 
 Use a separate variable when the chain becomes difficult to read or when the filtered list is used more than once.
+
+---
+
+## Sort a list without changing the source
+
+JavaScript's `sort()` changes the array it is called on. When the source array is state, a prop, or shared data, sorting it directly changes that array. Make a copy first, then sort the copy:
+
+```jsx
+const sortedItems = [...workshopItems].sort((first, second) =>
+  first.name.localeCompare(second.name)
+);
+
+const sortedRows = sortedItems.map((item) => (
+  <li key={item.id}>{item.name}</li>
+));
+```
+
+The spread syntax creates a new array, so `sort()` changes only the copy. Continue using the item's stable ID for its key. Sorting changes positions, which is one reason an array index is not a reliable key.
 
 ---
 
@@ -249,6 +342,9 @@ Both forms work. The concise form is common when a callback returns one JSX expr
 4. Temporarily set the data to an empty array and check that the empty-state message appears.
 5. Give two objects the same `id`, then correct the duplicate. Keys should be unique among rendered siblings.
 6. Replace `item.id` with the array index, then reorder the data. Explain why the ID is the safer key for lists that can change order.
+7. Render a glossary term and definition for each entry using a keyed `Fragment`.
+8. Add a nested category and item list. Give each mapped level a key from its data.
+9. Sort the inventory alphabetically without changing the original array.
 
 ---
 
@@ -269,8 +365,10 @@ Both forms work. The concise form is common when a callback returns one JSX expr
 - Use `map()` to create one JSX result for each item in an array.
 - Return the element from every callback, using either an expression body or an explicit `return`.
 - Put a stable key on the outer element returned for each item.
+- Use a keyed `Fragment` when one item needs multiple sibling elements without an extra DOM wrapper.
 - Prefer IDs that belong to the data over array indexes for lists that can change.
 - Use `filter()` before `map()` when only some items should render.
+- Give each nested list its own stable keys and copy an array before sorting it.
 - Add an empty state when rendering no items would be unclear to the user.
 - Use `forEach()` or a loop for side effects, not to create an array of JSX.
 
