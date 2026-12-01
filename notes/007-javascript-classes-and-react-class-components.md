@@ -7,7 +7,7 @@
 <hr>
 
 <a href="006-javascript-patterns-for-react.md"><img align="left" src="nav/previous-javascript-patterns.svg" alt="&#8592; Previous: JavaScript patterns used in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="008-arrow-functions-in-react.md"><img align="right" src="nav/next-arrow-functions.svg" alt="Next: Arrow functions in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -354,6 +354,6 @@ You can now read the class syntax used by older React components and identify ho
 <hr>
 
 <a href="006-javascript-patterns-for-react.md"><img align="left" src="nav/previous-javascript-patterns.svg" alt="&#8592; Previous: JavaScript patterns used in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="008-arrow-functions-in-react.md"><img align="right" src="nav/next-arrow-functions.svg" alt="Next: Arrow functions in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
