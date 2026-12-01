@@ -7,7 +7,7 @@
 <hr>
 
 <a href="004-render-html-with-react.md"><img align="left" src="nav/previous-render-html.svg" alt="&#8592; Previous: Render HTML with React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="006-javascript-patterns-for-react.md"><img align="right" src="nav/next-javascript-patterns.svg" alt="Next: JavaScript patterns used in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -221,11 +221,11 @@ The upgrade is ready when the React packages are on a compatible version, the co
 
 ---
 
-You can now update a React project with a staged process and verify each change. Next, begin learning how to split a screen into reusable components.
+You can now update a React project with a staged process and verify each change. Next, review the JavaScript patterns used throughout modern React code.
 
 <hr>
 
 <a href="004-render-html-with-react.md"><img align="left" src="nav/previous-render-html.svg" alt="&#8592; Previous: Render HTML with React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="006-javascript-patterns-for-react.md"><img align="right" src="nav/next-javascript-patterns.svg" alt="Next: JavaScript patterns used in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

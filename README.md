@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first five lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first six lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -138,3 +138,4 @@ The first five lessons are ready in notes/. Additional lessons will be added in 
 | 003 | [Replace the Vite starter screen](notes/003-replace-the-vite-starter-screen.md) | Replace the sample screen, connect its styles, and preview saved changes. |
 | 004 | [Render HTML with React](notes/004-render-html-with-react.md) | Connect the HTML mount point to a React root and render the app into it. |
 | 005 | [Upgrade React to version 19](notes/005-upgrade-a-react-app.md) | Update React packages together, migrate the old root API, and verify the app. |
+| 006 | [JavaScript patterns used in React](notes/006-javascript-patterns-for-react.md) | Use modern JavaScript syntax for components, props, lists, conditions, and modules. |
