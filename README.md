@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first twenty-seven lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first twenty-eight lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -160,3 +160,4 @@ The first twenty-seven lessons are ready in notes/. Additional lessons will be a
 | 025 | [Handling events in React](notes/025-handling-events-in-react.md) | Connect clicks, input changes, and form submissions to handlers, and control browser defaults and event bubbling. |
 | 026 | [React forms](notes/026-react-forms.md) | Build an accessible controlled form, update field state, handle submission, and use browser validation. |
 | 027 | [Submit forms in React](notes/027-submit-forms-in-react.md) | Handle the form submit event, read named values, prevent unwanted navigation, and show search results. |
+| 028 | [React textareas](notes/028-react-textareas.md) | Build a controlled multiline field with live preview, character limits, validation, and saved feedback. |
