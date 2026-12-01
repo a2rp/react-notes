@@ -7,7 +7,7 @@
 <hr>
 
 <a href="003-replace-the-vite-starter-screen.md"><img align="left" src="nav/previous-starter-screen.svg" alt="&#8592; Previous: Replace the Vite Starter Screen"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="005-upgrade-a-react-app.md"><img align="right" src="nav/next-react-upgrade.svg" alt="Next: Upgrade React to Version 19 &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -280,11 +280,11 @@ Your result is correct when the app appears in the selected container, changing 
 
 ---
 
-You now know how a React screen reaches the browser. Next, learn to split that screen into smaller components and pass information between them.
+You now know how a React screen reaches the browser. Next, learn how to upgrade React packages and migrate the root API in an older app.
 
 <hr>
 
 <a href="003-replace-the-vite-starter-screen.md"><img align="left" src="nav/previous-starter-screen.svg" alt="&#8592; Previous: Replace the Vite Starter Screen"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="005-upgrade-a-react-app.md"><img align="right" src="nav/next-react-upgrade.svg" alt="Next: Upgrade React to Version 19 &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
