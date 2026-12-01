@@ -10,9 +10,7 @@
 <a href="../README.md#start-here"><img align="left" src="nav/all-chapters.svg" alt="← All chapters"></a>
 <a href="002-set-up-a-react-development-environment.md"><img align="right" src="nav/next-setup.svg" alt="Next: Set up a React development environment →"></a>
 <p align="center"><strong>│</strong></p>
-<br clear="all">
-
-<hr>
+<hr clear="all">
 
 This chapter is a complete starting point. You will learn what React is for, what it is not, how a React app starts in the browser, how to read a small component, and how JSX fits into JavaScript. You will run a first screen for OpenBench, a fictional community workshop site.
 
@@ -573,8 +571,6 @@ The next chapter will set up a local React development environment and explain t
 <a href="../README.md#start-here"><img align="left" src="nav/all-chapters.svg" alt="← All chapters"></a>
 <a href="002-set-up-a-react-development-environment.md"><img align="right" src="nav/next-setup.svg" alt="Next: Set up a React development environment →"></a>
 <p align="center"><strong>│</strong></p>
-<br clear="all">
-
-<hr>
+<hr clear="all">
 
 ---

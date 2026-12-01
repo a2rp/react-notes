@@ -10,9 +10,7 @@
 <a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
 <a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
 <p align="center"><strong>│</strong></p>
-<br clear="all">
-
-<hr>
+<hr clear="all">
 
 This chapter walks through a complete local setup. You will check the tools already installed, create a JavaScript React project, start it in a browser, identify the files you will edit, and practice the commands you will use during development.
 
@@ -333,6 +331,4 @@ With the environment ready, the next lessons can focus on building and connectin
 <a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
 <a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
 <p align="center"><strong>│</strong></p>
-<br clear="all">
-
-<hr>
+<hr clear="all">
