@@ -7,7 +7,7 @@
 <hr>
 
 <a href="024-using-children-in-react-components.md"><img align="left" src="nav/previous-react-events.svg" alt="&#8592; Previous: Using children in React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="026-react-forms.md"><img align="right" src="nav/next-react-forms.svg" alt="Next: React forms &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -376,6 +376,6 @@ You can now connect browser interactions to clear handlers and update a React in
 <hr>
 
 <a href="024-using-children-in-react-components.md"><img align="left" src="nav/previous-react-events.svg" alt="&#8592; Previous: Using children in React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="026-react-forms.md"><img align="right" src="nav/next-react-forms.svg" alt="Next: React forms &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

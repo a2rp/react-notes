@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first twenty-five lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first twenty-six lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -158,3 +158,4 @@ The first twenty-five lessons are ready in notes/. Additional lessons will be ad
 | 023 | [Destructuring props in React components](notes/023-destructuring-props-in-react-components.md) | Select props in component parameters, rename values, set defaults, and forward appropriate attributes. |
 | 024 | [Using children in React components](notes/024-using-children-in-react-components.md) | Compose reusable wrappers that render flexible nested content from their parent. |
 | 025 | [Handling events in React](notes/025-handling-events-in-react.md) | Connect clicks, input changes, and form submissions to handlers, and control browser defaults and event bubbling. |
+| 026 | [React forms](notes/026-react-forms.md) | Build an accessible controlled form, update field state, handle submission, and use browser validation. |
