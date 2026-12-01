@@ -7,7 +7,7 @@
 <hr>
 
 <a href="008-arrow-functions-in-react.md"><img align="left" src="nav/previous-arrow-functions.svg" alt="&#8592; Previous: Arrow functions in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="010-rendering-lists-with-map-in-react.md"><img align="right" src="nav/next-rendering-lists.svg" alt="Next: Render lists with map() in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -348,6 +348,6 @@ You can now choose the right kind of variable for ordinary JavaScript and recogn
 <hr>
 
 <a href="008-arrow-functions-in-react.md"><img align="left" src="nav/previous-arrow-functions.svg" alt="&#8592; Previous: Arrow functions in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="010-rendering-lists-with-map-in-react.md"><img align="right" src="nav/next-rendering-lists.svg" alt="Next: Render lists with map() in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
