@@ -7,7 +7,7 @@
 <hr>
 
 <a href="019-conditional-rendering-in-react.md"><img align="left" src="nav/previous-conditional-rendering-components.svg" alt="&#8592; Previous: Conditional rendering in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="021-react-class-components-and-lifecycle.md"><img align="right" src="nav/next-react-class-components.svg" alt="Next: React class components and lifecycle &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -303,6 +303,6 @@ You can now break a page into components and reuse one layout for many data item
 <hr>
 
 <a href="019-conditional-rendering-in-react.md"><img align="left" src="nav/previous-conditional-rendering-components.svg" alt="&#8592; Previous: Conditional rendering in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="021-react-class-components-and-lifecycle.md"><img align="right" src="nav/next-react-class-components.svg" alt="Next: React class components and lifecycle &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
