@@ -7,7 +7,7 @@
 <hr>
 
 <a href="033-react-portals.md"><img align="left" src="nav/previous-react-portals.svg" alt="&#8592; Previous: React portals"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="035-styling-react-components-with-css.md"><img align="right" src="nav/next-react-styling.svg" alt="Next: React styling &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -312,6 +312,6 @@ You can now defer code for a feature until a person needs it and provide a clear
 <hr>
 
 <a href="033-react-portals.md"><img align="left" src="nav/previous-react-portals.svg" alt="&#8592; Previous: React portals"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="035-styling-react-components-with-css.md"><img align="right" src="nav/next-react-styling.svg" alt="Next: React styling &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
