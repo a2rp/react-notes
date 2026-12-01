@@ -7,7 +7,7 @@
 <hr>
 
 <a href="034-react-suspense.md"><img align="left" src="nav/previous-react-suspense.svg" alt="&#8592; Previous: React Suspense"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="036-react-css-modules.md"><img align="right" src="nav/next-react-css-modules.svg" alt="Next: CSS Modules &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -468,6 +468,6 @@ You can now style an interface with regular CSS, connect those rules to React st
 <hr>
 
 <a href="034-react-suspense.md"><img align="left" src="nav/previous-react-suspense.svg" alt="&#8592; Previous: React Suspense"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="036-react-css-modules.md"><img align="right" src="nav/next-react-css-modules.svg" alt="Next: CSS Modules &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
