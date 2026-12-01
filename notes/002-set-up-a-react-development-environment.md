@@ -5,8 +5,11 @@
 **Prerequisites:** Basic terminal use and familiarity with a web browser
 **Core idea:** Node.js runs JavaScript tools on your computer, npm installs and runs project tools, and Vite gives a React project a local development server and a production build command.
 
-<p align="left"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></p>
-<p align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+<hr>
+
+<p align="center"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+
+<hr>
 
 This chapter walks through a complete local setup. You will check the tools already installed, create a JavaScript React project, start it in a browser, identify the files you will edit, and practice the commands you will use during development.
 
@@ -322,5 +325,8 @@ Answer these in your own words:
 
 With the environment ready, the next lessons can focus on building and connecting React components instead of setting up tools.
 
-<p align="left"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></p>
-<p align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+<hr>
+
+<p align="center"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+
+<hr>

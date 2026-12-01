@@ -5,8 +5,11 @@
 **Prerequisites:** Basic HTML, CSS, JavaScript, and a terminal
 **Core idea:** React helps you describe a user interface as components. It calculates what the screen should show and keeps the browser page in sync with the data your app provides.
 
-<p align="left"><strong><a href="../README.md#start-here">← All chapters</a></strong></p>
-<p align="right"><strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+<hr>
+
+<p align="center"><strong><a href="../README.md#start-here">← All chapters</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+
+<hr>
 
 This chapter is a complete starting point. You will learn what React is for, what it is not, how a React app starts in the browser, how to read a small component, and how JSX fits into JavaScript. You will run a first screen for OpenBench, a fictional community workshop site.
 
@@ -562,7 +565,10 @@ Start with what React helps build, what background knowledge is useful, and how 
 
 The next chapter will set up a local React development environment and explain the tools and commands you will use to run projects.
 
-<p align="left"><strong><a href="../README.md#start-here">← All chapters</a></strong></p>
-<p align="right"><strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+<hr>
+
+<p align="center"><strong><a href="../README.md#start-here">← All chapters</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+
+<hr>
 
 ---
