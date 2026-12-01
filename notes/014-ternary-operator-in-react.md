@@ -7,7 +7,7 @@
 <hr>
 
 <a href="013-javascript-modules-in-react.md"><img align="left" src="nav/previous-ternary-modules.svg" alt="&#8592; Previous: JavaScript modules in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="015-template-literals-in-react.md"><img align="right" src="nav/next-template-literals.svg" alt="Next: Template literals in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -294,6 +294,6 @@ You can now choose between conditional UI results while keeping the logic easy t
 <hr>
 
 <a href="013-javascript-modules-in-react.md"><img align="left" src="nav/previous-ternary-modules.svg" alt="&#8592; Previous: JavaScript modules in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="015-template-literals-in-react.md"><img align="right" src="nav/next-template-literals.svg" alt="Next: Template literals in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
