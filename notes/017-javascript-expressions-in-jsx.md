@@ -7,7 +7,7 @@
 <hr>
 
 <a href="016-jsx-in-react.md"><img align="left" src="nav/previous-jsx-expressions.svg" alt="&#8592; Previous: JSX in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="018-jsx-attributes-in-react.md"><img align="right" src="nav/next-jsx-attributes.svg" alt="Next: JSX attributes in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -341,6 +341,6 @@ You can now connect changing JavaScript data to JSX and choose expressions that 
 <hr>
 
 <a href="016-jsx-in-react.md"><img align="left" src="nav/previous-jsx-expressions.svg" alt="&#8592; Previous: JSX in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="018-jsx-attributes-in-react.md"><img align="right" src="nav/next-jsx-attributes.svg" alt="Next: JSX attributes in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
