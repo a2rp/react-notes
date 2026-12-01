@@ -7,7 +7,7 @@
 <hr>
 
 <a href="031-react-checkboxes.md"><img align="left" src="nav/previous-react-checkboxes.svg" alt="&#8592; Previous: React checkboxes"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="033-react-portals.md"><img align="right" src="nav/next-react-portals.svg" alt="Next: React portals &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -241,6 +241,6 @@ You can now use radio groups for single-choice questions and keep each answer co
 <hr>
 
 <a href="031-react-checkboxes.md"><img align="left" src="nav/previous-react-checkboxes.svg" alt="&#8592; Previous: React checkboxes"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="033-react-portals.md"><img align="right" src="nav/next-react-portals.svg" alt="Next: React portals &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
