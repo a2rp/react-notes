@@ -7,7 +7,7 @@
 <hr>
 
 <a href="029-select-fields-in-react.md"><img align="left" src="nav/previous-select-fields.svg" alt="&#8592; Previous: Select fields in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="031-react-checkboxes.md"><img align="right" src="nav/next-react-checkboxes.svg" alt="Next: React checkboxes &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -292,6 +292,6 @@ You can now build a multi-field controlled form without writing a separate chang
 <hr>
 
 <a href="029-select-fields-in-react.md"><img align="left" src="nav/previous-select-fields.svg" alt="&#8592; Previous: Select fields in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="031-react-checkboxes.md"><img align="right" src="nav/next-react-checkboxes.svg" alt="Next: React checkboxes &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
