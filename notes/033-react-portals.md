@@ -7,7 +7,7 @@
 <hr>
 
 <a href="032-react-radio-buttons.md"><img align="left" src="nav/previous-react-radio-buttons.svg" alt="&#8592; Previous: React radio buttons"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="034-react-suspense.md"><img align="right" src="nav/next-react-suspense.svg" alt="Next: React Suspense &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -259,6 +259,6 @@ You can now place floating interface elements outside a clipped layout without s
 <hr>
 
 <a href="032-react-radio-buttons.md"><img align="left" src="nav/previous-react-radio-buttons.svg" alt="&#8592; Previous: React radio buttons"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="034-react-suspense.md"><img align="right" src="nav/next-react-suspense.svg" alt="Next: React Suspense &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
