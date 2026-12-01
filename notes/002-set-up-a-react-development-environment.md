@@ -8,7 +8,7 @@
 <hr>
 
 <a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
+<a href="003-replace-the-vite-starter-screen.md"><img align="right" src="nav/next-customize-starter.svg" alt="Next: Replace the Vite starter screen →"></a>
 <p align="center"><strong>│</strong></p>
 <hr clear="all">
 
@@ -329,6 +329,6 @@ With the environment ready, the next lessons can focus on building and connectin
 <hr>
 
 <a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters →"></a>
+<a href="003-replace-the-vite-starter-screen.md"><img align="right" src="nav/next-customize-starter.svg" alt="Next: Replace the Vite starter screen →"></a>
 <p align="center"><strong>│</strong></p>
 <hr clear="all">
