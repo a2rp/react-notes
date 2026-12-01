@@ -7,7 +7,7 @@
 <hr>
 
 <a href="022-passing-props-to-react-components.md"><img align="left" src="nav/previous-props-destructuring.svg" alt="&#8592; Previous: Passing props to React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="024-using-children-in-react-components.md"><img align="right" src="nav/next-react-children.svg" alt="Next: Using children in React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -323,6 +323,6 @@ You can now choose a clear destructuring style for a component and build wrapper
 <hr>
 
 <a href="022-passing-props-to-react-components.md"><img align="left" src="nav/previous-props-destructuring.svg" alt="&#8592; Previous: Passing props to React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="024-using-children-in-react-components.md"><img align="right" src="nav/next-react-children.svg" alt="Next: Using children in React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

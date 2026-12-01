@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first twenty-three lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first twenty-four lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -156,3 +156,4 @@ The first twenty-three lessons are ready in notes/. Additional lessons will be a
 | 021 | [React class components and lifecycle](notes/021-react-class-components-and-lifecycle.md) | Read and maintain class components, follow mount and update lifecycles, and clean up external work. |
 | 022 | [Passing props to React components](notes/022-passing-props-to-react-components.md) | Pass strings, values, objects, and callbacks from parents to reusable child components. |
 | 023 | [Destructuring props in React components](notes/023-destructuring-props-in-react-components.md) | Select props in component parameters, rename values, set defaults, and forward appropriate attributes. |
+| 024 | [Using children in React components](notes/024-using-children-in-react-components.md) | Compose reusable wrappers that render flexible nested content from their parent. |
