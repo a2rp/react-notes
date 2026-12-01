@@ -1,7 +1,7 @@
 # 019 - Conditional Rendering in React
 
 **Course section:** React UI basics<br>
-**Prerequisites:** JSX, JavaScript if statements, arrays, and basic components.<br>
+**Prerequisites:** JSX, JavaScript conditions, arrays, and basic components. The interactive example introduces the small amount of state it needs.<br>
 **Core idea:** A component can return different JSX for different situations. Use ordinary JavaScript conditions to show the right feedback and content for each UI state.
 
 <hr>
@@ -21,6 +21,7 @@ A screen rarely has only one possible appearance. A workshop list might be loadi
 - Keep loading, error, empty, and success feedback separate and understandable.
 - Choose between if, a ternary expression, and && based on the size of the condition.
 - Avoid common mistakes such as putting an if statement inside JSX or rendering 0 by accident.
+- Connect a state value to conditional output after a user action.
 - Test each condition by changing the example data and status.
 
 ---
@@ -155,6 +156,44 @@ If a conditional expression gets long or you need to check several related facts
 
 ---
 
+## Let a user action change the condition
+
+A condition can read a prop or data value, or it can read state that changes after an interaction. This small example uses a button to change a registration state and show the matching message:
+
+```jsx
+import { useState } from 'react';
+
+function RegistrationNotice() {
+  const [isRegistered, setIsRegistered] = useState(false);
+
+  function handleClick() {
+    setIsRegistered((currentValue) => !currentValue);
+  }
+
+  return (
+    <section>
+      <button type="button" onClick={handleClick}>
+        {isRegistered ? 'Cancel reservation' : 'Reserve a place'}
+      </button>
+
+      {isRegistered ? (
+        <p role="status">Your place is reserved.</p>
+      ) : (
+        <p>Choose a place to reserve your spot.</p>
+      )}
+    </section>
+  );
+}
+```
+
+`isRegistered` starts as `false`, so React shows the invitation. The click handler asks React to change it to the opposite value. React renders the component again, and the ternary chooses the message for the new value. Do not change the state variable directly; call its setter.
+
+When a conditional branch is removed, React also removes the elements and components inside that branch. If you hide a form this way, its local state is discarded and starts fresh when it is rendered again. If the interface should hide content while keeping it mounted, keep the component in the JSX and use a `hidden` attribute or a CSS class instead.
+
+The event handler is only one way for a condition to change. In an app, conditions can also depend on updated props, data returned from a request, or other state.
+
+---
+
 ## Handle empty results and hidden content deliberately
 
 An empty array is a valid result, but an empty list alone can look like a broken page. Check the array length after confirming the request succeeded, and show a helpful message when there is nothing to list:
@@ -253,7 +292,7 @@ Returning null omits that component's content. Use it for optional UI such as a 
 - Return null only when omitting a small component is the intended result.
 - Keep branches readable and tell users what happened when content cannot be shown.
 
-You can now make an interface respond clearly to different data and status values. The next useful step is to add interaction so a user's actions can change what the component displays.
+You can now choose a clear conditional pattern for fixed data or state. When an event changes that state, React renders the branch that matches the new value.
 
 <hr>
 

@@ -151,7 +151,7 @@ The first twenty-five lessons are ready in notes/. Additional lessons will be ad
 | 016 | [JSX in React](notes/016-jsx-in-react.md) | Write valid, readable JSX with JavaScript values, accessible attributes, fragments, and reusable markup. |
 | 017 | [JavaScript expressions in JSX](notes/017-javascript-expressions-in-jsx.md) | Insert values and calculations, derive attributes, and render conditional content safely. |
 | 018 | [JSX attributes in React](notes/018-jsx-attributes-in-react.md) | Set fixed and dynamic attributes, use React's common DOM names, and add accessible behavior and styles. |
-| 019 | [Conditional rendering in React](notes/019-conditional-rendering-in-react.md) | Choose what to show for loading, error, empty, and ready states with readable JavaScript conditions. |
+| 019 | [Conditional rendering in React](notes/019-conditional-rendering-in-react.md) | Choose page states and optional content with readable conditions, including values that change after an interaction. |
 | 020 | [React components](notes/020-react-components.md) | Build interfaces from named function components, compose child components, and pass them the data they need. |
 | 021 | [React class components and lifecycle](notes/021-react-class-components-and-lifecycle.md) | Read and maintain class components, follow mount and update lifecycles, and clean up external work. |
 | 022 | [Passing props to React components](notes/022-passing-props-to-react-components.md) | Pass strings, values, objects, and callbacks from parents to reusable child components. |
