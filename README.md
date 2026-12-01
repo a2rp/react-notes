@@ -9,8 +9,8 @@ chapter names, examples, exercises, and project scenarios in this repository
 are created for this course. External material is used to verify concepts, not
 to copy its text or examples.
 
-> **Course status:** The roadmap is ready. The lesson files in `notes/` are
-> intentionally empty while the course is rebuilt from the beginning.
+> **Course status:** Chapter 001 is complete. Chapters 002-022 are empty
+> placeholders and will be written one at a time.
 
 ## Who this course is for
 
@@ -73,8 +73,9 @@ this course instead of being copied from another tutorial.
 
 ## Roadmap
 
-The filenames below are the planned lesson files. They will be added one at a
-time as the notes are written.
+Every roadmap item links to its note. **Complete** means the lesson has been
+written and reviewed. **Empty placeholder** means its file is waiting to be
+written.
 
 Chapters **001-018 and 020-021 are the core path**. They cover the practical
 skills a React developer should be able to use in everyday browser apps, from
@@ -83,30 +84,30 @@ advanced overview** of framework rendering, and **022 is an optional reference**
 for recognizing older code. You can finish the core path without studying those
 two chapters in depth.
 
-| No. | Planned lesson | Main ideas and practice |
+| No. | Lesson and status | Main ideas and practice |
 | ---: | --- | --- |
-| 001 | `001-your-first-react-screen.md` | Run a web app and its npm scripts, understand the project entry point and current React root API, write JSX and fragments, refresh the JavaScript syntax used in the course, and render an OpenBench workshop page. Introduce React's declarative UI model and the render/commit idea. |
-| 002 | `002-build-reusable-ui-pieces.md` | Create function components, compose them through JSX, pass props and children, keep rendering pure, and build reusable workshop cards and page sections. |
-| 003 | `003-show-the-right-data.md` | Render conditions and lists, choose stable keys, filter workshop data, handle empty results, and understand how keys affect component identity. |
-| 004 | `004-respond-to-user-actions.md` | Handle clicks and form events, pass callbacks, understand event targets and bubbling, prevent browser defaults when needed, and build an RSVP interaction. |
-| 005 | `005-create-forms-that-work.md` | Choose controlled or uncontrolled fields, work with inputs, selects, textareas and `FormData`, validate input, show errors and pending states, reset forms, and handle file selection. Practice React Actions such as `useActionState` and optimistic feedback with `useOptimistic` where the app's React version supports them. |
-| 006 | `006-model-and-update-ui-state.md` | Understand state snapshots, queued updates and updater functions; choose a sound state shape; avoid mutation and redundant state; update objects and arrays immutably; calculate derived values; and preserve or reset state intentionally. |
-| 007 | `007-share-state-without-chaos.md` | Lift state to the right owner, use reducers for coordinated changes, use context for genuinely shared values, and recognize when an external state library may be useful. |
-| 008 | `008-work-with-the-browser-dom.md` | Use refs for focus, scrolling and timers; understand when direct DOM access is appropriate; keep React in control of rendered DOM; and build an accessible portal-based dialog. |
-| 009 | `009-connect-react-to-outside-systems.md` | Follow the Rules of Hooks, use the Hooks ESLint checks, understand Strict Mode's development checks, use Effects only to synchronize with outside systems, declare dependencies, clean up subscriptions and timers, and extract custom Hooks. |
-| 010 | `010-load-and-save-server-data.md` | Read and mutate server data; distinguish server data from local UI state; render loading, success, empty and error states; handle cancellation, duplicate submissions and stale results; and recognize when a framework loader or data-fetching library can help. |
-| 011 | `011-make-navigation-shareable.md` | Add routes, nested pages, route parameters, query-string filters, not-found states, and browser back/forward behavior with a router or framework. |
-| 012 | `012-style-for-every-screen.md` | Organize CSS, use CSS Modules where useful, compare Sass and CSS-in-JS at a practical level, build responsive layouts, and style interaction, focus and motion states. |
-| 013 | `013-build-interfaces-everyone-can-use.md` | Use semantic HTML, labels, keyboard access, clear focus, accessible dialogs, useful status messages, and reliable label/input IDs with `useId` when needed. |
-| 014 | `014-test-real-user-behavior.md` | Test components and user journeys with accessible queries, realistic interactions, and reliable async assertions. |
-| 015 | `015-find-and-fix-react-bugs.md` | Use React DevTools and browser tools to inspect props, state and component trees; trace why a component rendered; interpret Strict Mode checks; and debug requests and common Hook mistakes. |
-| 016 | `016-recover-from-interface-errors.md` | Handle expected failures in the UI, place error boundaries thoughtfully, and offer clear recovery actions. |
-| 017 | `017-keep-apps-fast-for-real-reasons.md` | Profile before optimizing; reduce avoidable work; understand `memo`, `useMemo`, `useCallback`, React Compiler, `useTransition`, deferred values, dynamic imports, lazy loading and Suspense; and choose the simplest approach that solves a measured problem. |
-| 018 | `018-organize-a-growing-react-app.md` | Group code by feature, choose component boundaries, keep dependencies understandable, configure useful project checks, and understand when a framework is useful. |
-| 019 | `019-understand-server-rendering.md` | **Advanced:** Compare client rendering, static output, server rendering and hydration; understand framework-specific server/client component boundaries and server Actions; know when this architecture matters. |
-| 020 | `020-handle-untrusted-content-safely.md` | Render user content safely, validate destinations, treat raw HTML as a high-risk exception, and rely on server authorization. |
-| 021 | `021-build-and-release-a-real-app.md` | Combine the course skills in a small booking app, run lint and test checks, make a production build, configure public client-side settings safely, deploy to a static or Node-hosted environment, and verify the release. |
-| 022 | `022-recognize-older-react-patterns.md` | **Optional reference:** Read JavaScript class syntax, class components and lifecycle methods, higher-order components, and older `forwardRef` examples; compare them with function components, Hooks, and current ref patterns. |
+| 001 | [`001-your-first-react-screen.md`](notes/001-your-first-react-screen.md) **Complete** | Run a web app and its npm scripts, understand the project entry point and current React root API, write JSX and fragments, refresh the JavaScript syntax used in the course, and render an OpenBench workshop page. Introduce React's declarative UI model and the render/commit idea. |
+| 002 | [`002-build-reusable-ui-pieces.md`](notes/002-build-reusable-ui-pieces.md) **Empty placeholder** | Create function components, compose them through JSX, pass props and children, keep rendering pure, and build reusable workshop cards and page sections. |
+| 003 | [`003-show-the-right-data.md`](notes/003-show-the-right-data.md) **Empty placeholder** | Render conditions and lists, choose stable keys, filter workshop data, handle empty results, and understand how keys affect component identity. |
+| 004 | [`004-respond-to-user-actions.md`](notes/004-respond-to-user-actions.md) **Empty placeholder** | Handle clicks and form events, pass callbacks, understand event targets and bubbling, prevent browser defaults when needed, and build an RSVP interaction. |
+| 005 | [`005-create-forms-that-work.md`](notes/005-create-forms-that-work.md) **Empty placeholder** | Choose controlled or uncontrolled fields, work with inputs, selects, textareas and `FormData`, validate input, show errors and pending states, reset forms, and handle file selection. Practice React Actions such as `useActionState` and optimistic feedback with `useOptimistic` where the app's React version supports them. |
+| 006 | [`006-model-and-update-ui-state.md`](notes/006-model-and-update-ui-state.md) **Empty placeholder** | Understand state snapshots, queued updates and updater functions; choose a sound state shape; avoid mutation and redundant state; update objects and arrays immutably; calculate derived values; and preserve or reset state intentionally. |
+| 007 | [`007-share-state-without-chaos.md`](notes/007-share-state-without-chaos.md) **Empty placeholder** | Lift state to the right owner, use reducers for coordinated changes, use context for genuinely shared values, and recognize when an external state library may be useful. |
+| 008 | [`008-work-with-the-browser-dom.md`](notes/008-work-with-the-browser-dom.md) **Empty placeholder** | Use refs for focus, scrolling and timers; understand when direct DOM access is appropriate; keep React in control of rendered DOM; and build an accessible portal-based dialog. |
+| 009 | [`009-connect-react-to-outside-systems.md`](notes/009-connect-react-to-outside-systems.md) **Empty placeholder** | Follow the Rules of Hooks, use the Hooks ESLint checks, understand Strict Mode's development checks, use Effects only to synchronize with outside systems, declare dependencies, clean up subscriptions and timers, and extract custom Hooks. |
+| 010 | [`010-load-and-save-server-data.md`](notes/010-load-and-save-server-data.md) **Empty placeholder** | Read and mutate server data; distinguish server data from local UI state; render loading, success, empty and error states; handle cancellation, duplicate submissions and stale results; and recognize when a framework loader or data-fetching library can help. |
+| 011 | [`011-make-navigation-shareable.md`](notes/011-make-navigation-shareable.md) **Empty placeholder** | Add routes, nested pages, route parameters, query-string filters, not-found states, and browser back/forward behavior with a router or framework. |
+| 012 | [`012-style-for-every-screen.md`](notes/012-style-for-every-screen.md) **Empty placeholder** | Organize CSS, use CSS Modules where useful, compare Sass and CSS-in-JS at a practical level, build responsive layouts, and style interaction, focus and motion states. |
+| 013 | [`013-build-interfaces-everyone-can-use.md`](notes/013-build-interfaces-everyone-can-use.md) **Empty placeholder** | Use semantic HTML, labels, keyboard access, clear focus, accessible dialogs, useful status messages, and reliable label/input IDs with `useId` when needed. |
+| 014 | [`014-test-real-user-behavior.md`](notes/014-test-real-user-behavior.md) **Empty placeholder** | Test components and user journeys with accessible queries, realistic interactions, and reliable async assertions. |
+| 015 | [`015-find-and-fix-react-bugs.md`](notes/015-find-and-fix-react-bugs.md) **Empty placeholder** | Use React DevTools and browser tools to inspect props, state and component trees; trace why a component rendered; interpret Strict Mode checks; and debug requests and common Hook mistakes. |
+| 016 | [`016-recover-from-interface-errors.md`](notes/016-recover-from-interface-errors.md) **Empty placeholder** | Handle expected failures in the UI, place error boundaries thoughtfully, and offer clear recovery actions. |
+| 017 | [`017-keep-apps-fast-for-real-reasons.md`](notes/017-keep-apps-fast-for-real-reasons.md) **Empty placeholder** | Profile before optimizing; reduce avoidable work; understand `memo`, `useMemo`, `useCallback`, React Compiler, `useTransition`, deferred values, dynamic imports, lazy loading and Suspense; and choose the simplest approach that solves a measured problem. |
+| 018 | [`018-organize-a-growing-react-app.md`](notes/018-organize-a-growing-react-app.md) **Empty placeholder** | Group code by feature, choose component boundaries, keep dependencies understandable, configure useful project checks, and understand when a framework is useful. |
+| 019 | [`019-understand-server-rendering.md`](notes/019-understand-server-rendering.md) **Empty placeholder** | **Advanced:** Compare client rendering, static output, server rendering and hydration; understand framework-specific server/client component boundaries and server Actions; know when this architecture matters. |
+| 020 | [`020-handle-untrusted-content-safely.md`](notes/020-handle-untrusted-content-safely.md) **Empty placeholder** | Render user content safely, validate destinations, treat raw HTML as a high-risk exception, and rely on server authorization. |
+| 021 | [`021-build-and-release-a-real-app.md`](notes/021-build-and-release-a-real-app.md) **Empty placeholder** | Combine the course skills in a small booking app, run lint and test checks, make a production build, configure public client-side settings safely, deploy to a static or Node-hosted environment, and verify the release. |
+| 022 | [`022-recognize-older-react-patterns.md`](notes/022-recognize-older-react-patterns.md) **Empty placeholder** | **Optional reference:** Read JavaScript class syntax, class components and lifecycle methods, higher-order components, and older `forwardRef` examples; compare them with function components, Hooks, and current ref patterns. |
 
 Accessibility, understandable errors, and responsive behavior belong in normal
 feature work. They are reinforced throughout the course, with dedicated
