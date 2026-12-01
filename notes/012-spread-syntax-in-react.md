@@ -7,7 +7,7 @@
 <hr>
 
 <a href="011-javascript-destructuring-in-react.md"><img align="left" src="nav/previous-spread-destructuring.svg" alt="&#8592; Previous: JavaScript destructuring in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="013-javascript-modules-in-react.md"><img align="right" src="nav/next-javascript-modules.svg" alt="Next: JavaScript modules in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -417,6 +417,6 @@ You can now use spread deliberately to combine data, update React state, and pas
 <hr>
 
 <a href="011-javascript-destructuring-in-react.md"><img align="left" src="nav/previous-spread-destructuring.svg" alt="&#8592; Previous: JavaScript destructuring in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="013-javascript-modules-in-react.md"><img align="right" src="nav/next-javascript-modules.svg" alt="Next: JavaScript modules in React &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
