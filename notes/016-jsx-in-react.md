@@ -7,7 +7,7 @@
 <hr>
 
 <a href="015-template-literals-in-react.md"><img align="left" src="nav/previous-template-literals.svg" alt="&#8592; Previous: Template literals in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="017-javascript-expressions-in-jsx.md"><img align="right" src="nav/next-jsx-expressions.svg" alt="Next: JavaScript expressions in JSX &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -373,6 +373,6 @@ You can now write a valid JSX screen, connect it to data, and identify the commo
 <hr>
 
 <a href="015-template-literals-in-react.md"><img align="left" src="nav/previous-template-literals.svg" alt="&#8592; Previous: Template literals in React"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="017-javascript-expressions-in-jsx.md"><img align="right" src="nav/next-jsx-expressions.svg" alt="Next: JavaScript expressions in JSX &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

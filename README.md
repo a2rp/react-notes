@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first sixteen lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first seventeen lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -149,3 +149,4 @@ The first sixteen lessons are ready in notes/. Additional lessons will be added 
 | 014 | [Ternary operator in React](notes/014-ternary-operator-in-react.md) | Choose between two UI results, keep conditional JSX readable, and avoid common rendering mistakes. |
 | 015 | [Template literals in React](notes/015-template-literals-in-react.md) | Build readable dynamic strings, labels, and class names with embedded JavaScript expressions. |
 | 016 | [JSX in React](notes/016-jsx-in-react.md) | Write valid, readable JSX with JavaScript values, accessible attributes, fragments, and reusable markup. |
+| 017 | [JavaScript expressions in JSX](notes/017-javascript-expressions-in-jsx.md) | Insert values and calculations, derive attributes, and render conditional content safely. |
