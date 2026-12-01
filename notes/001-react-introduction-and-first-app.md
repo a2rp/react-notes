@@ -7,7 +7,14 @@
 
 <hr>
 
-<p align="center"><strong><a href="../README.md#start-here">← All chapters</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" align="left"><strong><a href="../README.md#start-here">← All chapters</a></strong></td>
+      <td width="50%" align="right"><strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -567,7 +574,14 @@ The next chapter will set up a local React development environment and explain t
 
 <hr>
 
-<p align="center"><strong><a href="../README.md#start-here">← All chapters</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></p>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" align="left"><strong><a href="../README.md#start-here">← All chapters</a></strong></td>
+      <td width="50%" align="right"><strong><a href="002-set-up-a-react-development-environment.md">Next: Set up a React development environment →</a></strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 

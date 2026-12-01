@@ -7,7 +7,14 @@
 
 <hr>
 
-<p align="center"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" align="left"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
+      <td width="50%" align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -327,6 +334,13 @@ With the environment ready, the next lessons can focus on building and connectin
 
 <hr>
 
-<p align="center"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong>&nbsp;&nbsp;|&nbsp;&nbsp;<strong><a href="../README.md#start-here">More chapters →</a></strong></p>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" align="left"><strong><a href="001-react-introduction-and-first-app.md">← Previous: React introduction</a></strong></td>
+      <td width="50%" align="right"><strong><a href="../README.md#start-here">More chapters →</a></strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
