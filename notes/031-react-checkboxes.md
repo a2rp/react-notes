@@ -7,7 +7,7 @@
 <hr>
 
 <a href="030-managing-multiple-form-inputs.md"><img align="left" src="nav/previous-multiple-form-inputs.svg" alt="&#8592; Previous: Managing multiple form inputs"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="032-react-radio-buttons.md"><img align="right" src="nav/next-react-radio-buttons.svg" alt="Next: React radio buttons &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -308,6 +308,6 @@ You can now build single and multiple checkbox controls that stay in sync with R
 <hr>
 
 <a href="030-managing-multiple-form-inputs.md"><img align="left" src="nav/previous-multiple-form-inputs.svg" alt="&#8592; Previous: Managing multiple form inputs"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="032-react-radio-buttons.md"><img align="right" src="nav/next-react-radio-buttons.svg" alt="Next: React radio buttons &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
