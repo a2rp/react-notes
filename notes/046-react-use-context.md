@@ -7,7 +7,7 @@
 <hr>
 
 <a href="045-react-use-effect.md"><img align="left" src="nav/previous-react-use-context.svg" alt="&#8592; Previous: Synchronize with external systems using useEffect"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="047-react-use-ref.md"><img align="right" src="nav/next-react-use-ref.svg" alt="Next: Store DOM references and values with useRef &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -376,6 +376,6 @@ Only when a shared value is needed across a subtree and passing it through inter
 <hr>
 
 <a href="045-react-use-effect.md"><img align="left" src="nav/previous-react-use-context.svg" alt="&#8592; Previous: Synchronize with external systems using useEffect"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="047-react-use-ref.md"><img align="right" src="nav/next-react-use-ref.svg" alt="Next: Store DOM references and values with useRef &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">

@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first forty-six lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first forty-seven lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -179,3 +179,4 @@ The first forty-six lessons are ready in notes/. Additional lessons will be adde
 | 044 | [Manage component state with useState](notes/044-react-use-state.md) | Store values that affect the UI, update from previous state, and replace objects and arrays safely. |
 | 045 | [Synchronize with external systems using useEffect](notes/045-react-use-effect.md) | Start and clean up a timer, understand dependencies, and know when an Effect is unnecessary. |
 | 046 | [Share values with Context using useContext](notes/046-react-use-context.md) | Provide shared values to a component subtree and read them in nested components without passing them through every layer. |
+| 047 | [Store DOM references and values with useRef](notes/047-react-use-ref.md) | Focus a form field and remember a non-visual value across renders without using it as UI state. |
