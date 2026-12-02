@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first forty-eight lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first forty-nine lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -181,3 +181,4 @@ The first forty-eight lessons are ready in notes/. Additional lessons will be ad
 | 046 | [Share values with Context using useContext](notes/046-react-use-context.md) | Provide shared values to a component subtree and read them in nested components without passing them through every layer. |
 | 047 | [Store DOM references and values with useRef](notes/047-react-use-ref.md) | Focus a form field and remember a non-visual value across renders without using it as UI state. |
 | 048 | [Manage related state with useReducer](notes/048-react-use-reducer.md) | Group related updates into actions and calculate the next state in one pure reducer function. |
+| 049 | [Keep callback props stable with useCallback](notes/049-react-use-callback.md) | Keep a callback prop stable when a memoized child can skip unnecessary renders. |

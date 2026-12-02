@@ -7,7 +7,7 @@
 <hr>
 
 <a href="047-react-use-ref.md"><img align="left" src="nav/previous-react-use-reducer.svg" alt="&#8592; Previous: Store DOM references and values with useRef"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="049-react-use-callback.md"><img align="right" src="nav/next-react-use-callback.svg" alt="Next: Keep callback props stable with useCallback &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -490,6 +490,6 @@ No. The current render still has its current state snapshot. React uses the redu
 <hr>
 
 <a href="047-react-use-ref.md"><img align="left" src="nav/previous-react-use-reducer.svg" alt="&#8592; Previous: Store DOM references and values with useRef"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="049-react-use-callback.md"><img align="right" src="nav/next-react-use-callback.svg" alt="Next: Keep callback props stable with useCallback &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
