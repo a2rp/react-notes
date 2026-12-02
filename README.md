@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first forty-four lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first forty-five lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -177,3 +177,4 @@ The first forty-four lessons are ready in notes/. Additional lessons will be add
 | 042 | [Style React components with Sass](notes/042-react-sass-styling.md) | Add Sass to a Vite app, organize SCSS with variables and modules, and build reusable nested styles. |
 | 043 | [Introducing React Hooks](notes/043-introduction-to-react-hooks.md) | Learn why Hooks exist, use state in a function component, and follow the Rules of Hooks. |
 | 044 | [Manage component state with useState](notes/044-react-use-state.md) | Store values that affect the UI, update from previous state, and replace objects and arrays safely. |
+| 045 | [Synchronize with external systems using useEffect](notes/045-react-use-effect.md) | Start and clean up a timer, understand dependencies, and know when an Effect is unnecessary. |

@@ -7,7 +7,7 @@
 <hr>
 
 <a href="043-introduction-to-react-hooks.md"><img align="left" src="nav/previous-react-use-state.svg" alt="&#8592; Previous: Introducing React Hooks"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="045-react-use-effect.md"><img align="right" src="nav/next-react-use-effect.svg" alt="Next: Synchronize with external systems using useEffect &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -393,6 +393,6 @@ Do not mutate state arrays. Return a new array using methods such as `map`, `fil
 <hr>
 
 <a href="043-introduction-to-react-hooks.md"><img align="left" src="nav/previous-react-use-state.svg" alt="&#8592; Previous: Introducing React Hooks"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="045-react-use-effect.md"><img align="right" src="nav/next-react-use-effect.svg" alt="Next: Synchronize with external systems using useEffect &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
