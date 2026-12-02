@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first fifty-four lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first fifty-five lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -187,3 +187,4 @@ The first fifty-four lessons are ready in notes/. Additional lessons will be add
 | 052 | [Fetch API data in React](notes/052-fetch-api-data-in-react.md) | Request JSON, handle loading, success, empty, and error states, retry failures, and clean up outdated requests. |
 | 053 | [Send data to APIs in React](notes/053-send-data-to-apis-in-react.md) | Create, update, and delete server data with form validation and clear pending, success, and error feedback. |
 | 054 | [Error boundaries and recovery UI](notes/054-error-boundaries-and-recovery-ui.md) | Catch descendant rendering failures, show a useful fallback, and understand the limits of boundary recovery. |
+| 055 | [Test React components and user interactions](notes/055-test-react-components-and-user-interactions.md) | Set up a DOM test environment and verify accessible UI and behavior through realistic user actions. |

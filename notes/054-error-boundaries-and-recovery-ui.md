@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="053-send-data-to-apis-in-react.md">Previous: Send data to APIs in React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="055-test-react-components-and-user-interactions.md">Next: Test React components and user interactions</a></p>
 
 <hr clear="all">
 
@@ -355,6 +355,6 @@ You are ready to continue when you can place a boundary around a feature, descri
 <hr>
 
 <p align="left"><a href="053-send-data-to-apis-in-react.md">Previous: Send data to APIs in React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="055-test-react-components-and-user-interactions.md">Next: Test React components and user interactions</a></p>
 
 <hr clear="all">
