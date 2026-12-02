@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="054-error-boundaries-and-recovery-ui.md">Previous: Error boundaries and recovery UI</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="056-accessibility-essentials-for-react.md">Next: Accessibility essentials for React</a></p>
 
 <hr clear="all">
 
@@ -283,6 +283,6 @@ You are ready to continue when you can write a test that starts with an accessib
 <hr>
 
 <p align="left"><a href="054-error-boundaries-and-recovery-ui.md">Previous: Error boundaries and recovery UI</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="056-accessibility-essentials-for-react.md">Next: Accessibility essentials for React</a></p>
 
 <hr clear="all">
