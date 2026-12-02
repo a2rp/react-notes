@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="051-react-custom-hooks.md">Previous: Extract Reusable Logic with Custom Hooks</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="053-send-data-to-apis-in-react.md">Next: Send data to APIs in React</a></p>
 
 <hr clear="all">
 
@@ -421,6 +421,6 @@ No. A normal `fetch()` started inside an Effect does not suspend. This example u
 <hr>
 
 <p align="left"><a href="051-react-custom-hooks.md">Previous: Extract Reusable Logic with Custom Hooks</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="053-send-data-to-apis-in-react.md">Next: Send data to APIs in React</a></p>
 
 <hr clear="all">
