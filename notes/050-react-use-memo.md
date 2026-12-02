@@ -7,7 +7,7 @@
 <hr>
 
 <a href="049-react-use-callback.md"><img align="left" src="nav/previous-react-use-memo.svg" alt="&#8592; Previous: Keep callback props stable with useCallback"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="051-react-custom-hooks.md"><img align="right" src="nav/next-react-custom-hooks.svg" alt="Next: Extract reusable logic with custom Hooks &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -439,6 +439,6 @@ The small sample does not need it for speed. It demonstrates stable array identi
 <hr>
 
 <a href="049-react-use-callback.md"><img align="left" src="nav/previous-react-use-memo.svg" alt="&#8592; Previous: Keep callback props stable with useCallback"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="051-react-custom-hooks.md"><img align="right" src="nav/next-react-custom-hooks.svg" alt="Next: Extract reusable logic with custom Hooks &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
