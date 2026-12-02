@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="050-react-use-memo.md">Previous: Cache Calculated Values with useMemo</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="052-fetch-api-data-in-react.md">Next: Fetch API Data in React</a></p>
 
 <hr clear="all">
 
@@ -228,6 +228,6 @@ The name makes Hook usage recognizable to React developers and lint tooling, whi
 <hr>
 
 <p align="left"><a href="050-react-use-memo.md">Previous: Cache Calculated Values with useMemo</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="052-fetch-api-data-in-react.md">Next: Fetch API Data in React</a></p>
 
 <hr clear="all">

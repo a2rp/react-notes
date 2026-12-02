@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first fifty-one lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first fifty-two lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -184,3 +184,4 @@ The first fifty-one lessons are ready in notes/. Additional lessons will be adde
 | 049 | [Keep callback props stable with useCallback](notes/049-react-use-callback.md) | Keep a callback prop stable when a memoized child can skip unnecessary renders. |
 | 050 | [Cache calculated values with useMemo](notes/050-react-use-memo.md) | Reuse a filtered result when its inputs stay the same, and pass a stable value to a memoized child. |
 | 051 | [Extract reusable logic with custom Hooks](notes/051-react-custom-hooks.md) | Reuse stateful behavior across components while keeping each Hook call's state independent. |
+| 052 | [Fetch API data in React](notes/052-fetch-api-data-in-react.md) | Request JSON, handle loading, success, empty, and error states, retry failures, and clean up outdated requests. |
