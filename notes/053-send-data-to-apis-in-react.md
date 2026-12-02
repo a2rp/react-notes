@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="052-fetch-api-data-in-react.md">Previous: Fetch API data in React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="054-error-boundaries-and-recovery-ui.md">Next: Error boundaries and recovery UI</a></p>
 
 <hr clear="all">
 
@@ -660,6 +660,6 @@ You are ready to continue when you can create, edit, and delete an item, explain
 <hr>
 
 <p align="left"><a href="052-fetch-api-data-in-react.md">Previous: Fetch API data in React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="054-error-boundaries-and-recovery-ui.md">Next: Error boundaries and recovery UI</a></p>
 
 <hr clear="all">
