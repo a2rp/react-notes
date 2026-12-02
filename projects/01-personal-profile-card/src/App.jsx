@@ -29,18 +29,8 @@ const App = () => {
                 <section
                     className={styles.profileSection}
                     id="about"
-                    aria-labelledby="page-title"
+                    aria-labelledby="profile-name"
                 >
-                    <div className={styles.introduction}>
-                        <p className={styles.eyebrow}>A developer profile</p>
-                        <h1 className={styles.pageTitle} id="page-title">
-                            Designing and building for the web.
-                        </h1>
-                        <p className={styles.subtitle}>
-                            A little about my work, the tools I use, and where to find me.
-                        </p>
-                    </div>
-
                     <article className={styles.card} aria-labelledby="profile-name">
                         <div className={styles.visualPanel}>
                             <div className={styles.visualPattern} aria-hidden="true" />

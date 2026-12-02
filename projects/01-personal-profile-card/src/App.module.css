@@ -22,36 +22,12 @@
     scroll-margin-top: 2rem;
 }
 
-.introduction {
-    max-width: 48rem;
-    margin: 0 auto clamp(2rem, 5vw, 3.25rem);
-    text-align: center;
-}
-
 .eyebrow {
     color: var(--color-primary-hover);
     font-size: 0.75rem;
     font-weight: 800;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-}
-
-.introduction .eyebrow {
-    margin-bottom: 1rem;
-}
-
-.pageTitle {
-    max-width: 15ch;
-    margin-inline: auto;
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
-    letter-spacing: -0.055em;
-    line-height: 1.04;
-}
-
-.subtitle {
-    margin-top: 1.125rem;
-    color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
 }
 
 .card {
@@ -361,15 +337,6 @@
 @media (max-width: 42rem) {
     .main {
         padding-block: 3rem;
-    }
-
-    .introduction {
-        margin-bottom: 2rem;
-        text-align: left;
-    }
-
-    .pageTitle {
-        margin-inline: 0;
     }
 
     .card {
