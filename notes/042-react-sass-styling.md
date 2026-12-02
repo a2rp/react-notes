@@ -7,7 +7,7 @@
 <hr>
 
 <a href="041-higher-order-components-in-react.md"><img align="left" src="nav/previous-react-sass-styling.svg" alt="&#8592; Previous: Reuse UI with Higher-Order Components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="043-introduction-to-react-hooks.md"><img align="right" src="nav/next-react-hooks.svg" alt="Next: Introducing React Hooks &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -327,6 +327,6 @@ No. Use plain CSS when it stays easy to maintain. Add Sass when variables, modul
 <hr>
 
 <a href="041-higher-order-components-in-react.md"><img align="left" src="nav/previous-react-sass-styling.svg" alt="&#8592; Previous: Reuse UI with Higher-Order Components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="043-introduction-to-react-hooks.md"><img align="right" src="nav/next-react-hooks.svg" alt="Next: Introducing React Hooks &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
