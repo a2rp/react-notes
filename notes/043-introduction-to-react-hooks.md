@@ -7,7 +7,7 @@
 <hr>
 
 <a href="042-react-sass-styling.md"><img align="left" src="nav/previous-react-hooks.svg" alt="&#8592; Previous: Style React components with Sass"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="044-react-use-state.md"><img align="right" src="nav/next-react-use-state.svg" alt="Next: Manage component state with useState &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -260,6 +260,6 @@ No. Calculate ordinary values during rendering. Consider memoization only when t
 <hr>
 
 <a href="042-react-sass-styling.md"><img align="left" src="nav/previous-react-hooks.svg" alt="&#8592; Previous: Style React components with Sass"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="044-react-use-state.md"><img align="right" src="nav/next-react-use-state.svg" alt="Next: Manage component state with useState &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
