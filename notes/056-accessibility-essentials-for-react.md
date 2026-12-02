@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="055-test-react-components-and-user-interactions.md">Previous: Test React components and user interactions</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="057-react-actions-for-forms-and-pending-ui.md">Next: React Actions for forms and pending UI</a></p>
 
 <hr clear="all">
 
@@ -570,6 +570,6 @@ You are ready to continue when you can build a small form with visible labels, u
 <hr>
 
 <p align="left"><a href="055-test-react-components-and-user-interactions.md">Previous: Test React components and user interactions</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="057-react-actions-for-forms-and-pending-ui.md">Next: React Actions for forms and pending UI</a></p>
 
 <hr clear="all">
