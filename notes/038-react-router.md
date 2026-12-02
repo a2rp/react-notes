@@ -7,7 +7,7 @@
 <hr>
 
 <a href="037-css-in-js-with-styled-components.md"><img align="left" src="nav/previous-react-router.svg" alt="&#8592; Previous: CSS-in-JS with styled-components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="039-react-use-transition.md"><img align="right" src="nav/next-react-use-transition.svg" alt="Next: Keep React interfaces responsive with useTransition &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -551,6 +551,6 @@ You can now give a React app shareable page URLs, keep common layout across page
 <hr>
 
 <a href="037-css-in-js-with-styled-components.md"><img align="left" src="nav/previous-react-router.svg" alt="&#8592; Previous: CSS-in-JS with styled-components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="039-react-use-transition.md"><img align="right" src="nav/next-react-use-transition.svg" alt="Next: Keep React interfaces responsive with useTransition &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
