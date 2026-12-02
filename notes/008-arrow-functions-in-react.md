@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="007-javascript-classes-and-react-class-components.md"><img align="left" src="nav/previous-javascript-classes.svg" alt="&#8592; Previous: JavaScript classes and React class components"></a>
-<a href="009-javascript-variables-in-react.md"><img align="right" src="nav/next-javascript-variables.svg" alt="Next: JavaScript variables in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="007-javascript-classes-and-react-class-components.md">Previous: JavaScript Classes and React Class Components</a></p>
+<p align="right"><a href="009-javascript-variables-in-react.md">Next: JavaScript Variables in React</a></p>
+
 <hr clear="all">
 
 You have already seen arrow functions in components, array callbacks, and click handlers. This chapter looks more closely at how to write them and when their behavior matters. The goal is to read common React code confidently, pass callbacks at the right time, and avoid surprises with `this`.
@@ -397,7 +397,7 @@ You can now choose an arrow function intentionally, read common React callback p
 
 <hr>
 
-<a href="007-javascript-classes-and-react-class-components.md"><img align="left" src="nav/previous-javascript-classes.svg" alt="&#8592; Previous: JavaScript classes and React class components"></a>
-<a href="009-javascript-variables-in-react.md"><img align="right" src="nav/next-javascript-variables.svg" alt="Next: JavaScript variables in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="007-javascript-classes-and-react-class-components.md">Previous: JavaScript Classes and React Class Components</a></p>
+<p align="right"><a href="009-javascript-variables-in-react.md">Next: JavaScript Variables in React</a></p>
+
 <hr clear="all">

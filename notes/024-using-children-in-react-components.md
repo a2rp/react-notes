@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="023-destructuring-props-in-react-components.md"><img align="left" src="nav/previous-react-children.svg" alt="&#8592; Previous: Destructuring props in React components"></a>
-<a href="025-handling-events-in-react.md"><img align="right" src="nav/next-react-events.svg" alt="Next: Handling events in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="023-destructuring-props-in-react-components.md">Previous: Destructuring Props in React Components</a></p>
+<p align="right"><a href="025-handling-events-in-react.md">Next: Handling Events in React</a></p>
+
 <hr clear="all">
 
 When several parts of an app need the same visual frame, such as a panel, notice, or page section, make one component for that frame and let its parent provide the content. React makes the nested content available through a prop named `children`.
@@ -276,7 +276,7 @@ You can now build wrappers that provide a consistent structure while allowing ea
 
 <hr>
 
-<a href="023-destructuring-props-in-react-components.md"><img align="left" src="nav/previous-react-children.svg" alt="&#8592; Previous: Destructuring props in React components"></a>
-<a href="025-handling-events-in-react.md"><img align="right" src="nav/next-react-events.svg" alt="Next: Handling events in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="023-destructuring-props-in-react-components.md">Previous: Destructuring Props in React Components</a></p>
+<p align="right"><a href="025-handling-events-in-react.md">Next: Handling Events in React</a></p>
+
 <hr clear="all">

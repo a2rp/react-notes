@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="043-introduction-to-react-hooks.md"><img align="left" src="nav/previous-react-use-state.svg" alt="&#8592; Previous: Introducing React Hooks"></a>
-<a href="045-react-use-effect.md"><img align="right" src="nav/next-react-use-effect.svg" alt="Next: Synchronize with external systems using useEffect &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="043-introduction-to-react-hooks.md">Previous: Introducing React Hooks</a></p>
+<p align="right"><a href="045-react-use-effect.md">Next: Synchronize with External Systems using useEffect</a></p>
+
 <hr clear="all">
 
 Interactive pages need to remember things such as selected filters, open menus, and items a person has completed. A normal variable does not survive a component render and changing it does not refresh the screen. In this chapter, you will use `useState` to build a small reading shelf that can filter, update, and remove books.
@@ -392,7 +392,7 @@ Do not mutate state arrays. Return a new array using methods such as `map`, `fil
 
 <hr>
 
-<a href="043-introduction-to-react-hooks.md"><img align="left" src="nav/previous-react-use-state.svg" alt="&#8592; Previous: Introducing React Hooks"></a>
-<a href="045-react-use-effect.md"><img align="right" src="nav/next-react-use-effect.svg" alt="Next: Synchronize with external systems using useEffect &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="043-introduction-to-react-hooks.md">Previous: Introducing React Hooks</a></p>
+<p align="right"><a href="045-react-use-effect.md">Next: Synchronize with External Systems using useEffect</a></p>
+
 <hr clear="all">

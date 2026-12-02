@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="017-javascript-expressions-in-jsx.md"><img align="left" src="nav/previous-jsx-attributes.svg" alt="&#8592; Previous: JavaScript expressions in JSX"></a>
-<a href="019-conditional-rendering-in-react.md"><img align="right" src="nav/next-conditional-rendering.svg" alt="Next: Conditional rendering in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="017-javascript-expressions-in-jsx.md">Previous: JavaScript Expressions in JSX</a></p>
+<p align="right"><a href="019-conditional-rendering-in-react.md">Next: Conditional Rendering in React</a></p>
+
 <hr clear="all">
 
 An attribute tells a browser element what it is called, how it behaves, or how it connects to the rest of the page. JSX looks like HTML, but some names and values follow JavaScript conventions. This chapter uses a workshop card to practice fixed and dynamic attributes, accessible labels, conditional styles, and event handlers.
@@ -312,7 +312,7 @@ You can now configure JSX elements with correct values and names, and verify tha
 
 <hr>
 
-<a href="017-javascript-expressions-in-jsx.md"><img align="left" src="nav/previous-jsx-attributes.svg" alt="&#8592; Previous: JavaScript expressions in JSX"></a>
-<a href="019-conditional-rendering-in-react.md"><img align="right" src="nav/next-conditional-rendering.svg" alt="Next: Conditional rendering in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="017-javascript-expressions-in-jsx.md">Previous: JavaScript Expressions in JSX</a></p>
+<p align="right"><a href="019-conditional-rendering-in-react.md">Next: Conditional Rendering in React</a></p>
+
 <hr clear="all">

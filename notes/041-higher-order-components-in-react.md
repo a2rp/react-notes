@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="040-forwarding-refs-in-react.md"><img align="left" src="nav/previous-higher-order-components.svg" alt="&#8592; Previous: Forward refs to React components"></a>
-<a href="042-react-sass-styling.md"><img align="right" src="nav/next-react-sass-styling.svg" alt="Next: Style React components with Sass &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="040-forwarding-refs-in-react.md">Previous: Forward Refs to React Components</a></p>
+<p align="right"><a href="042-react-sass-styling.md">Next: Style React Components with Sass</a></p>
+
 <hr clear="all">
 
 Several screens in a web app may need the same loading and error presentation around different content. A Higher-Order Component can package that wrapper once and apply it to more than one view. This chapter builds a `withLoadState` HOC for an OpenBench workshop list, then explains where the pattern helps and when a Hook or a normal conditional is easier.
@@ -373,7 +373,7 @@ When components need to share stateful logic but should keep their own markup an
 
 <hr>
 
-<a href="040-forwarding-refs-in-react.md"><img align="left" src="nav/previous-higher-order-components.svg" alt="&#8592; Previous: Forward refs to React components"></a>
-<a href="042-react-sass-styling.md"><img align="right" src="nav/next-react-sass-styling.svg" alt="Next: Style React components with Sass &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="040-forwarding-refs-in-react.md">Previous: Forward Refs to React Components</a></p>
+<p align="right"><a href="042-react-sass-styling.md">Next: Style React Components with Sass</a></p>
+
 <hr clear="all">

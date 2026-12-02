@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="002-set-up-a-react-development-environment.md"><img align="left" src="nav/previous-environment.svg" alt="← Previous: Set up a React development environment"></a>
-<a href="004-render-html-with-react.md"><img align="right" src="nav/next-render-html.svg" alt="Next: Render HTML with React &#8594;"></a>
-<p align="center"><strong>│</strong></p>
+<p align="left"><a href="002-set-up-a-react-development-environment.md">Previous: Set Up a React Development Environment</a></p>
+<p align="right"><a href="004-render-html-with-react.md">Next: Render HTML with React</a></p>
+
 <hr clear="all">
 
 A new React project often opens with a sample screen that mentions the tools used to create it. That screen proves the project can run, but it is not part of your product. In this chapter, you will replace it with a small, complete reading plan called Daybreak and learn which files control the screen, the page-wide styles, and the development preview.
@@ -523,7 +523,7 @@ A good next step is to trace how the browser HTML container, the entry file, and
 
 <hr>
 
-<a href="002-set-up-a-react-development-environment.md"><img align="left" src="nav/previous-environment.svg" alt="← Previous: Set up a React development environment"></a>
-<a href="004-render-html-with-react.md"><img align="right" src="nav/next-render-html.svg" alt="Next: Render HTML with React &#8594;"></a>
-<p align="center"><strong>│</strong></p>
+<p align="left"><a href="002-set-up-a-react-development-environment.md">Previous: Set Up a React Development Environment</a></p>
+<p align="right"><a href="004-render-html-with-react.md">Next: Render HTML with React</a></p>
+
 <hr clear="all">

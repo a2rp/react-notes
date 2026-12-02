@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="010-rendering-lists-with-map-in-react.md"><img align="left" src="nav/previous-rendering-lists.svg" alt="&#8592; Previous: Render lists with map() in React"></a>
-<a href="012-spread-syntax-in-react.md"><img align="right" src="nav/next-spread-syntax.svg" alt="Next: Spread syntax in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="010-rendering-lists-with-map-in-react.md">Previous: Render Lists with map() in React</a></p>
+<p align="right"><a href="012-spread-syntax-in-react.md">Next: Spread Syntax in React</a></p>
+
 <hr clear="all">
 
 React components receive objects as props, and Hooks such as `useState` return arrays. You could read each value with repeated property names or numeric indexes, but that gets harder to follow as a component grows. Destructuring lets you name the values you need close to where you use them.
@@ -308,7 +308,7 @@ You can now read data and Hook results with clear local names, and handle option
 
 <hr>
 
-<a href="010-rendering-lists-with-map-in-react.md"><img align="left" src="nav/previous-rendering-lists.svg" alt="&#8592; Previous: Render lists with map() in React"></a>
-<a href="012-spread-syntax-in-react.md"><img align="right" src="nav/next-spread-syntax.svg" alt="Next: Spread syntax in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="010-rendering-lists-with-map-in-react.md">Previous: Render Lists with map() in React</a></p>
+<p align="right"><a href="012-spread-syntax-in-react.md">Next: Spread Syntax in React</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="027-submit-forms-in-react.md"><img align="left" src="nav/previous-submit-forms.svg" alt="&#8592; Previous: Submit forms in React"></a>
-<a href="029-select-fields-in-react.md"><img align="right" src="nav/next-react-selects.svg" alt="Next: Select fields in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="027-submit-forms-in-react.md">Previous: Submit Forms in React</a></p>
+<p align="right"><a href="029-select-fields-in-react.md">Next: Select Fields in React</a></p>
+
 <hr clear="all">
 
 A textarea is useful when people need to write more than one line, such as a comment, description, or message. This chapter builds a small workshop update form with a controlled textarea, a character counter, basic validation, and a saved preview.
@@ -240,7 +240,7 @@ You can now build a multiline field that stays in sync with React and gives clea
 
 <hr>
 
-<a href="027-submit-forms-in-react.md"><img align="left" src="nav/previous-submit-forms.svg" alt="&#8592; Previous: Submit forms in React"></a>
-<a href="029-select-fields-in-react.md"><img align="right" src="nav/next-react-selects.svg" alt="Next: Select fields in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="027-submit-forms-in-react.md">Previous: Submit Forms in React</a></p>
+<p align="right"><a href="029-select-fields-in-react.md">Next: Select Fields in React</a></p>
+
 <hr clear="all">

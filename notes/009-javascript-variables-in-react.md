@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="008-arrow-functions-in-react.md"><img align="left" src="nav/previous-arrow-functions.svg" alt="&#8592; Previous: Arrow functions in React"></a>
-<a href="010-rendering-lists-with-map-in-react.md"><img align="right" src="nav/next-rendering-lists.svg" alt="Next: Render lists with map() in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="008-arrow-functions-in-react.md">Previous: Arrow Functions in React</a></p>
+<p align="right"><a href="010-rendering-lists-with-map-in-react.md">Next: Render Lists with map() in React</a></p>
+
 <hr clear="all">
 
 When you build a React screen, you use JavaScript variables for values such as a product name, a filtered list, or a message to display. Choosing the right declaration makes it clear whether a value can change. React adds one important detail: a normal local variable is created again when a component renders, so it is not a place to store changing screen state.
@@ -347,7 +347,7 @@ You can now choose the right kind of variable for ordinary JavaScript and recogn
 
 <hr>
 
-<a href="008-arrow-functions-in-react.md"><img align="left" src="nav/previous-arrow-functions.svg" alt="&#8592; Previous: Arrow functions in React"></a>
-<a href="010-rendering-lists-with-map-in-react.md"><img align="right" src="nav/next-rendering-lists.svg" alt="Next: Render lists with map() in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="008-arrow-functions-in-react.md">Previous: Arrow Functions in React</a></p>
+<p align="right"><a href="010-rendering-lists-with-map-in-react.md">Next: Render Lists with map() in React</a></p>
+
 <hr clear="all">

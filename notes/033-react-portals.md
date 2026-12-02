@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="032-react-radio-buttons.md"><img align="left" src="nav/previous-react-radio-buttons.svg" alt="&#8592; Previous: React radio buttons"></a>
-<a href="034-react-suspense.md"><img align="right" src="nav/next-react-suspense.svg" alt="Next: React Suspense &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="032-react-radio-buttons.md">Previous: React Radio Buttons</a></p>
+<p align="right"><a href="034-react-suspense.md">Next: React Suspense</a></p>
+
 <hr clear="all">
 
 An element can be difficult to display when one of its ancestors clips overflow or creates a stacking context. A portal lets a component keep its React ownership while placing its DOM output elsewhere. This chapter builds a floating help panel that escapes a clipped card, then traces how the portal still responds to React state and parent event handlers.
@@ -258,7 +258,7 @@ You can now place floating interface elements outside a clipped layout without s
 
 <hr>
 
-<a href="032-react-radio-buttons.md"><img align="left" src="nav/previous-react-radio-buttons.svg" alt="&#8592; Previous: React radio buttons"></a>
-<a href="034-react-suspense.md"><img align="right" src="nav/next-react-suspense.svg" alt="Next: React Suspense &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="032-react-radio-buttons.md">Previous: React Radio Buttons</a></p>
+<p align="right"><a href="034-react-suspense.md">Next: React Suspense</a></p>
+
 <hr clear="all">

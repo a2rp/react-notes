@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="029-select-fields-in-react.md"><img align="left" src="nav/previous-select-fields.svg" alt="&#8592; Previous: Select fields in React"></a>
-<a href="031-react-checkboxes.md"><img align="right" src="nav/next-react-checkboxes.svg" alt="Next: React checkboxes &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="029-select-fields-in-react.md">Previous: Select Fields in React</a></p>
+<p align="right"><a href="031-react-checkboxes.md">Next: React Checkboxes</a></p>
+
 <hr clear="all">
 
 A contact or request form often has several related controls: a name, an email address, a topic, and a message. Updating each field with separate code can become repetitive. This chapter builds one controlled form that uses a shared state object and a single change handler for its text input, email input, select, and textarea.
@@ -291,7 +291,7 @@ You can now build a multi-field controlled form without writing a separate chang
 
 <hr>
 
-<a href="029-select-fields-in-react.md"><img align="left" src="nav/previous-select-fields.svg" alt="&#8592; Previous: Select fields in React"></a>
-<a href="031-react-checkboxes.md"><img align="right" src="nav/next-react-checkboxes.svg" alt="Next: React checkboxes &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="029-select-fields-in-react.md">Previous: Select Fields in React</a></p>
+<p align="right"><a href="031-react-checkboxes.md">Next: React Checkboxes</a></p>
+
 <hr clear="all">

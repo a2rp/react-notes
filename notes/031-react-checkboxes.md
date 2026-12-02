@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="030-managing-multiple-form-inputs.md"><img align="left" src="nav/previous-multiple-form-inputs.svg" alt="&#8592; Previous: Managing multiple form inputs"></a>
-<a href="032-react-radio-buttons.md"><img align="right" src="nav/next-react-radio-buttons.svg" alt="Next: React radio buttons &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="030-managing-multiple-form-inputs.md">Previous: Managing Multiple Form Inputs</a></p>
+<p align="right"><a href="032-react-radio-buttons.md">Next: React Radio Buttons</a></p>
+
 <hr clear="all">
 
 Checkboxes let people turn an option on or off, or choose several items from a list. In this chapter, you will build a workshop-preference form with a group of topic choices and a required consent checkbox. You will connect each checkbox to React state, keep selected values separate from their labels, and see what the browser includes when the form is submitted.
@@ -307,7 +307,7 @@ You can now build single and multiple checkbox controls that stay in sync with R
 
 <hr>
 
-<a href="030-managing-multiple-form-inputs.md"><img align="left" src="nav/previous-multiple-form-inputs.svg" alt="&#8592; Previous: Managing multiple form inputs"></a>
-<a href="032-react-radio-buttons.md"><img align="right" src="nav/next-react-radio-buttons.svg" alt="Next: React radio buttons &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="030-managing-multiple-form-inputs.md">Previous: Managing Multiple Form Inputs</a></p>
+<p align="right"><a href="032-react-radio-buttons.md">Next: React Radio Buttons</a></p>
+
 <hr clear="all">

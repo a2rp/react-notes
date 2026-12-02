@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="036-react-css-modules.md"><img align="left" src="nav/previous-css-in-js.svg" alt="&#8592; Previous: CSS Modules"></a>
-<a href="038-react-router.md"><img align="right" src="nav/next-react-router.svg" alt="Next: React Router &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="036-react-css-modules.md">Previous: CSS Modules in React</a></p>
+<p align="right"><a href="038-react-router.md">Next: React Router in a React App</a></p>
+
 <hr clear="all">
 
 When an interface has a few visual states, such as selected, unavailable, or highlighted, you can keep the style rules near the component that uses them. CSS-in-JS is one way to do this. This chapter uses the `styled-components` library to build a workshop picker with local styles, responsive layout, and styles that change with component props.
@@ -407,7 +407,7 @@ You can now build a small interface with styled-components and decide whether co
 
 <hr>
 
-<a href="036-react-css-modules.md"><img align="left" src="nav/previous-css-in-js.svg" alt="&#8592; Previous: CSS Modules"></a>
-<a href="038-react-router.md"><img align="right" src="nav/next-react-router.svg" alt="Next: React Router &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="036-react-css-modules.md">Previous: CSS Modules in React</a></p>
+<p align="right"><a href="038-react-router.md">Next: React Router in a React App</a></p>
+
 <hr clear="all">

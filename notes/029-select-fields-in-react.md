@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="028-react-textareas.md"><img align="left" src="nav/previous-react-textareas.svg" alt="&#8592; Previous: React textareas"></a>
-<a href="030-managing-multiple-form-inputs.md"><img align="right" src="nav/next-multiple-form-inputs.svg" alt="Next: Manage multiple form inputs &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="028-react-textareas.md">Previous: React Textareas</a></p>
+<p align="right"><a href="030-managing-multiple-form-inputs.md">Next: Managing Multiple Form Inputs</a></p>
+
 <hr clear="all">
 
 Select fields let someone choose from a known set of options, such as a delivery method, workshop session, or account role. This chapter builds a session booking form that keeps the selected option in React state, shows the matching details, and confirms the choice without reloading the page.
@@ -313,7 +313,7 @@ You can now use select fields for single and multiple choices, connect the curre
 
 <hr>
 
-<a href="028-react-textareas.md"><img align="left" src="nav/previous-react-textareas.svg" alt="&#8592; Previous: React textareas"></a>
-<a href="030-managing-multiple-form-inputs.md"><img align="right" src="nav/next-multiple-form-inputs.svg" alt="Next: Manage multiple form inputs &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="028-react-textareas.md">Previous: React Textareas</a></p>
+<p align="right"><a href="030-managing-multiple-form-inputs.md">Next: Managing Multiple Form Inputs</a></p>
+
 <hr clear="all">

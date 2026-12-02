@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="038-react-router.md"><img align="left" src="nav/previous-react-transitions.svg" alt="&#8592; Previous: React Router"></a>
-<a href="040-forwarding-refs-in-react.md"><img align="right" src="nav/next-forwarding-refs.svg" alt="Next: Forward refs to React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="038-react-router.md">Previous: React Router in a React App</a></p>
+<p align="right"><a href="040-forwarding-refs-in-react.md">Next: Forward Refs to React Components</a></p>
+
 <hr clear="all">
 
 When a screen has a large result list, changing a filter can take longer to render than typing into its search field. The search field should respond to every keystroke right away. The results can update just after that urgent interaction. React's `useTransition` helps express that priority. This chapter builds a local workshop search and explains what a transition does and what it does not do.
@@ -456,7 +456,7 @@ React can keep the current committed view visible while it prepares the lower-pr
 
 <hr>
 
-<a href="038-react-router.md"><img align="left" src="nav/previous-react-transitions.svg" alt="&#8592; Previous: React Router"></a>
-<a href="040-forwarding-refs-in-react.md"><img align="right" src="nav/next-forwarding-refs.svg" alt="Next: Forward refs to React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="038-react-router.md">Previous: React Router in a React App</a></p>
+<p align="right"><a href="040-forwarding-refs-in-react.md">Next: Forward Refs to React Components</a></p>
+
 <hr clear="all">

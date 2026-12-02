@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="042-react-sass-styling.md"><img align="left" src="nav/previous-react-hooks.svg" alt="&#8592; Previous: Style React components with Sass"></a>
-<a href="044-react-use-state.md"><img align="right" src="nav/next-react-use-state.svg" alt="Next: Manage component state with useState &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="042-react-sass-styling.md">Previous: Style React Components with Sass</a></p>
+<p align="right"><a href="044-react-use-state.md">Next: Manage Component State with useState</a></p>
+
 <hr clear="all">
 
 A function component runs again when React needs to render an updated screen. A normal local variable is not a good place to keep information that must survive between those renders. Hooks connect a function component to React features such as state. This chapter introduces the Hook rules and builds a small practice tracker with `useState`.
@@ -259,7 +259,7 @@ No. Calculate ordinary values during rendering. Consider memoization only when t
 
 <hr>
 
-<a href="042-react-sass-styling.md"><img align="left" src="nav/previous-react-hooks.svg" alt="&#8592; Previous: Style React components with Sass"></a>
-<a href="044-react-use-state.md"><img align="right" src="nav/next-react-use-state.svg" alt="Next: Manage component state with useState &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="042-react-sass-styling.md">Previous: Style React Components with Sass</a></p>
+<p align="right"><a href="044-react-use-state.md">Next: Manage Component State with useState</a></p>
+
 <hr clear="all">

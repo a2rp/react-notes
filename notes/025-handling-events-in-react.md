@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="024-using-children-in-react-components.md"><img align="left" src="nav/previous-react-events.svg" alt="&#8592; Previous: Using children in React components"></a>
-<a href="026-react-forms.md"><img align="right" src="nav/next-react-forms.svg" alt="Next: React forms &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="024-using-children-in-react-components.md">Previous: Using Children in React Components</a></p>
+<p align="right"><a href="026-react-forms.md">Next: React Forms</a></p>
+
 <hr clear="all">
 
 A React screen can respond when someone clicks a button, types into a field, submits a form, or focuses a control. You connect those interactions to JavaScript functions called event handlers. This chapter shows how to attach the handler, read the interaction, and update the interface safely.
@@ -375,7 +375,7 @@ You can now connect browser interactions to clear handlers and update a React in
 
 <hr>
 
-<a href="024-using-children-in-react-components.md"><img align="left" src="nav/previous-react-events.svg" alt="&#8592; Previous: Using children in React components"></a>
-<a href="026-react-forms.md"><img align="right" src="nav/next-react-forms.svg" alt="Next: React forms &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="024-using-children-in-react-components.md">Previous: Using Children in React Components</a></p>
+<p align="right"><a href="026-react-forms.md">Next: React Forms</a></p>
+
 <hr clear="all">

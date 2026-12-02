@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="025-handling-events-in-react.md"><img align="left" src="nav/previous-react-events-form.svg" alt="&#8592; Previous: Handling events in React"></a>
-<a href="027-submit-forms-in-react.md"><img align="right" src="nav/next-react-submit-forms.svg" alt="Next: Submit forms in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="025-handling-events-in-react.md">Previous: Handling Events in React</a></p>
+<p align="right"><a href="027-submit-forms-in-react.md">Next: Submit Forms in React</a></p>
+
 <hr clear="all">
 
 Forms collect information such as a name, email address, or search query. React uses the same semantic HTML form elements as a regular page, but state lets a component respond to what someone enters. In this chapter, you will build a small request form, keep its fields in sync with React, and handle submission without navigating away or sending data to a server.
@@ -287,7 +287,7 @@ You can now build a basic form whose values React controls, respond to submissio
 
 <hr>
 
-<a href="025-handling-events-in-react.md"><img align="left" src="nav/previous-react-events-form.svg" alt="&#8592; Previous: Handling events in React"></a>
-<a href="027-submit-forms-in-react.md"><img align="right" src="nav/next-react-submit-forms.svg" alt="Next: Submit forms in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="025-handling-events-in-react.md">Previous: Handling Events in React</a></p>
+<p align="right"><a href="027-submit-forms-in-react.md">Next: Submit Forms in React</a></p>
+
 <hr clear="all">

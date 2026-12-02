@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="037-css-in-js-with-styled-components.md"><img align="left" src="nav/previous-react-router.svg" alt="&#8592; Previous: CSS-in-JS with styled-components"></a>
-<a href="039-react-use-transition.md"><img align="right" src="nav/next-react-use-transition.svg" alt="Next: Keep React interfaces responsive with useTransition &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="037-css-in-js-with-styled-components.md">Previous: CSS-in-JS with styled-components</a></p>
+<p align="right"><a href="039-react-use-transition.md">Next: Keep React Interfaces Responsive with useTransition</a></p>
+
 <hr clear="all">
 
 A React app can show different views at different URLs. A learning portal might have a home page, a list of sessions, and a detail page for each session. React Router connects those URLs to components, keeps navigation in the browser history, and provides a place to read values such as a session ID from the URL. This chapter builds a small workshop portal using React Router's declarative APIs.
@@ -550,7 +550,7 @@ You can now give a React app shareable page URLs, keep common layout across page
 
 <hr>
 
-<a href="037-css-in-js-with-styled-components.md"><img align="left" src="nav/previous-react-router.svg" alt="&#8592; Previous: CSS-in-JS with styled-components"></a>
-<a href="039-react-use-transition.md"><img align="right" src="nav/next-react-use-transition.svg" alt="Next: Keep React interfaces responsive with useTransition &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="037-css-in-js-with-styled-components.md">Previous: CSS-in-JS with styled-components</a></p>
+<p align="right"><a href="039-react-use-transition.md">Next: Keep React Interfaces Responsive with useTransition</a></p>
+
 <hr clear="all">

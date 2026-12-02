@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="039-react-use-transition.md"><img align="left" src="nav/previous-forwarding-refs.svg" alt="&#8592; Previous: Keep React interfaces responsive with useTransition"></a>
-<a href="041-higher-order-components-in-react.md"><img align="right" src="nav/next-higher-order-components.svg" alt="Next: Reuse UI with Higher-Order Components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="039-react-use-transition.md">Previous: Keep React Interfaces Responsive with useTransition</a></p>
+<p align="right"><a href="041-higher-order-components-in-react.md">Next: Reuse UI with Higher-Order Components</a></p>
+
 <hr clear="all">
 
 A parent component can pass data and callbacks to a child with props. Sometimes it also needs to perform a direct browser action on an element inside that child, such as focusing a search field when a button is pressed. A ref provides that access without moving the input into the parent. This chapter builds a reusable search field and shows both the current React 19 pattern and the older `forwardRef` pattern used in React 18 code.
@@ -320,7 +320,7 @@ No. Expose a ref only when a parent needs an imperative browser action. Prefer p
 
 <hr>
 
-<a href="039-react-use-transition.md"><img align="left" src="nav/previous-forwarding-refs.svg" alt="&#8592; Previous: Keep React interfaces responsive with useTransition"></a>
-<a href="041-higher-order-components-in-react.md"><img align="right" src="nav/next-higher-order-components.svg" alt="Next: Reuse UI with Higher-Order Components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="039-react-use-transition.md">Previous: Keep React Interfaces Responsive with useTransition</a></p>
+<p align="right"><a href="041-higher-order-components-in-react.md">Next: Reuse UI with Higher-Order Components</a></p>
+
 <hr clear="all">

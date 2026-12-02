@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="015-template-literals-in-react.md"><img align="left" src="nav/previous-template-literals.svg" alt="&#8592; Previous: Template literals in React"></a>
-<a href="017-javascript-expressions-in-jsx.md"><img align="right" src="nav/next-jsx-expressions.svg" alt="Next: JavaScript expressions in JSX &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="015-template-literals-in-react.md">Previous: Template Literals in React</a></p>
+<p align="right"><a href="017-javascript-expressions-in-jsx.md">Next: JavaScript Expressions in JSX</a></p>
+
 <hr clear="all">
 
 JSX lets a component describe its screen with familiar, readable markup while still using JavaScript values. It is useful for nearly every React feature, from a heading with a changing title to a card made from data. This chapter builds an informational workshop card and explains the JSX rules that prevent common errors.
@@ -372,7 +372,7 @@ You can now write a valid JSX screen, connect it to data, and identify the commo
 
 <hr>
 
-<a href="015-template-literals-in-react.md"><img align="left" src="nav/previous-template-literals.svg" alt="&#8592; Previous: Template literals in React"></a>
-<a href="017-javascript-expressions-in-jsx.md"><img align="right" src="nav/next-jsx-expressions.svg" alt="Next: JavaScript expressions in JSX &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="015-template-literals-in-react.md">Previous: Template Literals in React</a></p>
+<p align="right"><a href="017-javascript-expressions-in-jsx.md">Next: JavaScript Expressions in JSX</a></p>
+
 <hr clear="all">

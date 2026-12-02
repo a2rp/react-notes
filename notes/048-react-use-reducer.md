@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="047-react-use-ref.md"><img align="left" src="nav/previous-react-use-reducer.svg" alt="&#8592; Previous: Store DOM references and values with useRef"></a>
-<a href="049-react-use-callback.md"><img align="right" src="nav/next-react-use-callback.svg" alt="Next: Keep callback props stable with useCallback &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="047-react-use-ref.md">Previous: Store DOM References and Values with useRef</a></p>
+<p align="right"><a href="049-react-use-callback.md">Next: Keep Callback Props Stable with useCallback</a></p>
+
 <hr clear="all">
 
 When a feature has several related ways to change the same state, update logic can spread across many event handlers. A reducer brings those state transitions into one place. In this chapter, you will build a workshop task list with actions to add, complete, delete, and clear tasks.
@@ -489,7 +489,7 @@ No. The current render still has its current state snapshot. React uses the redu
 
 <hr>
 
-<a href="047-react-use-ref.md"><img align="left" src="nav/previous-react-use-reducer.svg" alt="&#8592; Previous: Store DOM references and values with useRef"></a>
-<a href="049-react-use-callback.md"><img align="right" src="nav/next-react-use-callback.svg" alt="Next: Keep callback props stable with useCallback &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="047-react-use-ref.md">Previous: Store DOM References and Values with useRef</a></p>
+<p align="right"><a href="049-react-use-callback.md">Next: Keep Callback Props Stable with useCallback</a></p>
+
 <hr clear="all">

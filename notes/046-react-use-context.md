@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="045-react-use-effect.md"><img align="left" src="nav/previous-react-use-context.svg" alt="&#8592; Previous: Synchronize with external systems using useEffect"></a>
-<a href="047-react-use-ref.md"><img align="right" src="nav/next-react-use-ref.svg" alt="Next: Store DOM references and values with useRef &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="045-react-use-effect.md">Previous: Synchronize with External Systems using useEffect</a></p>
+<p align="right"><a href="047-react-use-ref.md">Next: Store DOM References and Values with useRef</a></p>
+
 <hr clear="all">
 
 Props make data flow explicit from a parent to a child. They become repetitive when a value must pass through several components that do not use it. **Context** lets a parent make a value available to components below it, and `useContext` lets a component read that value without every middle component forwarding a prop. In this chapter, you will share a theme preference with nested parts of an OpenBench page.
@@ -375,7 +375,7 @@ Only when a shared value is needed across a subtree and passing it through inter
 
 <hr>
 
-<a href="045-react-use-effect.md"><img align="left" src="nav/previous-react-use-context.svg" alt="&#8592; Previous: Synchronize with external systems using useEffect"></a>
-<a href="047-react-use-ref.md"><img align="right" src="nav/next-react-use-ref.svg" alt="Next: Store DOM references and values with useRef &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="045-react-use-effect.md">Previous: Synchronize with External Systems using useEffect</a></p>
+<p align="right"><a href="047-react-use-ref.md">Next: Store DOM References and Values with useRef</a></p>
+
 <hr clear="all">

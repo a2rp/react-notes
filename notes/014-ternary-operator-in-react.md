@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="013-javascript-modules-in-react.md"><img align="left" src="nav/previous-ternary-modules.svg" alt="&#8592; Previous: JavaScript modules in React"></a>
-<a href="015-template-literals-in-react.md"><img align="right" src="nav/next-template-literals.svg" alt="Next: Template literals in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="013-javascript-modules-in-react.md">Previous: JavaScript Modules in React</a></p>
+<p align="right"><a href="015-template-literals-in-react.md">Next: Template Literals in React</a></p>
+
 <hr clear="all">
 
 Interfaces often need to show one message when an action is available and another after it is complete. A ternary lets a component choose between those two results directly in an expression. This chapter builds a small workshop registration control and shows when a ternary is clear, when another condition pattern fits better, and how to avoid confusing output.
@@ -293,7 +293,7 @@ You can now choose between conditional UI results while keeping the logic easy t
 
 <hr>
 
-<a href="013-javascript-modules-in-react.md"><img align="left" src="nav/previous-ternary-modules.svg" alt="&#8592; Previous: JavaScript modules in React"></a>
-<a href="015-template-literals-in-react.md"><img align="right" src="nav/next-template-literals.svg" alt="Next: Template literals in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="013-javascript-modules-in-react.md">Previous: JavaScript Modules in React</a></p>
+<p align="right"><a href="015-template-literals-in-react.md">Next: Template Literals in React</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
-<a href="003-replace-the-vite-starter-screen.md"><img align="right" src="nav/next-customize-starter.svg" alt="Next: Replace the Vite starter screen →"></a>
-<p align="center"><strong>│</strong></p>
+<p align="left"><a href="001-react-introduction-and-first-app.md">Previous: React Introduction and Your First App</a></p>
+<p align="right"><a href="003-replace-the-vite-starter-screen.md">Next: Replace the Vite Starter Screen</a></p>
+
 <hr clear="all">
 
 This chapter walks through a complete local setup. You will check the tools already installed, create a JavaScript React project, start it in a browser, identify the files you will edit, and practice the commands you will use during development.
@@ -327,7 +327,7 @@ With the environment ready, the next lessons can focus on building and connectin
 
 <hr>
 
-<a href="001-react-introduction-and-first-app.md"><img align="left" src="nav/previous-introduction.svg" alt="← Previous: React introduction"></a>
-<a href="003-replace-the-vite-starter-screen.md"><img align="right" src="nav/next-customize-starter.svg" alt="Next: Replace the Vite starter screen →"></a>
-<p align="center"><strong>│</strong></p>
+<p align="left"><a href="001-react-introduction-and-first-app.md">Previous: React Introduction and Your First App</a></p>
+<p align="right"><a href="003-replace-the-vite-starter-screen.md">Next: Replace the Vite Starter Screen</a></p>
+
 <hr clear="all">

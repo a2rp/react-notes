@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="018-jsx-attributes-in-react.md"><img align="left" src="nav/previous-jsx-attributes-conditional.svg" alt="&#8592; Previous: JSX attributes in React"></a>
-<a href="020-react-components.md"><img align="right" src="nav/next-react-components.svg" alt="Next: React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="018-jsx-attributes-in-react.md">Previous: JSX Attributes in React</a></p>
+<p align="right"><a href="020-react-components.md">Next: React Components</a></p>
+
 <hr clear="all">
 
 A screen rarely has only one possible appearance. A workshop list might be loading, have failed to load, contain no workshops, or be ready to show results. Conditional rendering means choosing the JSX that matches the current situation. You do this with JavaScript, so the same if statement, ternary, and logical operators you already know can control what React displays.
@@ -296,7 +296,7 @@ You can now choose a clear conditional pattern for fixed data or state. When an 
 
 <hr>
 
-<a href="018-jsx-attributes-in-react.md"><img align="left" src="nav/previous-jsx-attributes-conditional.svg" alt="&#8592; Previous: JSX attributes in React"></a>
-<a href="020-react-components.md"><img align="right" src="nav/next-react-components.svg" alt="Next: React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="018-jsx-attributes-in-react.md">Previous: JSX Attributes in React</a></p>
+<p align="right"><a href="020-react-components.md">Next: React Components</a></p>
+
 <hr clear="all">

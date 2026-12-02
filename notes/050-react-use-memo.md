@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="049-react-use-callback.md"><img align="left" src="nav/previous-react-use-memo.svg" alt="&#8592; Previous: Keep callback props stable with useCallback"></a>
-<a href="051-react-custom-hooks.md"><img align="right" src="nav/next-react-custom-hooks.svg" alt="Next: Extract reusable logic with custom Hooks &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="049-react-use-callback.md">Previous: Keep Callback Props Stable with useCallback</a></p>
+<p align="right"><a href="051-react-custom-hooks.md">Next: Extract Reusable Logic with Custom Hooks</a></p>
+
 <hr clear="all">
 
 A component often calculates values from its props or state, such as a filtered list or a total. Most small calculations are fast and should stay simple. If a calculation is costly, or its new array or object reference makes a memoized child render again without a meaningful data change, `useMemo` can reuse the previous result. This chapter builds a searchable workshop schedule and shows both the benefit and the limits of that cache.
@@ -438,7 +438,7 @@ The small sample does not need it for speed. It demonstrates stable array identi
 
 <hr>
 
-<a href="049-react-use-callback.md"><img align="left" src="nav/previous-react-use-memo.svg" alt="&#8592; Previous: Keep callback props stable with useCallback"></a>
-<a href="051-react-custom-hooks.md"><img align="right" src="nav/next-react-custom-hooks.svg" alt="Next: Extract reusable logic with custom Hooks &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="049-react-use-callback.md">Previous: Keep Callback Props Stable with useCallback</a></p>
+<p align="right"><a href="051-react-custom-hooks.md">Next: Extract Reusable Logic with Custom Hooks</a></p>
+
 <hr clear="all">

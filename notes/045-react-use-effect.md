@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="044-react-use-state.md"><img align="left" src="nav/previous-react-use-effect.svg" alt="&#8592; Previous: Manage component state with useState"></a>
-<a href="046-react-use-context.md"><img align="right" src="nav/next-react-use-context.svg" alt="Next: Share values with Context using useContext &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="044-react-use-state.md">Previous: Manage Component State with useState</a></p>
+<p align="right"><a href="046-react-use-context.md">Next: Share Values with Context using useContext</a></p>
+
 <hr clear="all">
 
 React can calculate the interface from state and props, but it does not control a browser timer, event listener, network connection, or third-party widget. An Effect is the place to synchronize with that outside system. In this chapter, you will build a focus timer that starts an interval when it is running and clears that interval when it pauses or leaves the page.
@@ -238,7 +238,7 @@ Stop or undo what setup started: clear a timer, remove a listener, unsubscribe, 
 
 <hr>
 
-<a href="044-react-use-state.md"><img align="left" src="nav/previous-react-use-effect.svg" alt="&#8592; Previous: Manage component state with useState"></a>
-<a href="046-react-use-context.md"><img align="right" src="nav/next-react-use-context.svg" alt="Next: Share values with Context using useContext &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="044-react-use-state.md">Previous: Manage Component State with useState</a></p>
+<p align="right"><a href="046-react-use-context.md">Next: Share Values with Context using useContext</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="046-react-use-context.md"><img align="left" src="nav/previous-react-use-ref.svg" alt="&#8592; Previous: Share values with Context using useContext"></a>
-<a href="048-react-use-reducer.md"><img align="right" src="nav/next-react-use-reducer.svg" alt="Next: Manage related state with useReducer &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="046-react-use-context.md">Previous: Share Values with Context using useContext</a></p>
+<p align="right"><a href="048-react-use-reducer.md">Next: Manage Related State with useReducer</a></p>
+
 <hr clear="all">
 
 A component sometimes needs a direct handle to a browser element, such as focusing an input after a button click. It may also need to remember a value between renders without showing that value in the interface. `useRef` handles both jobs. In this chapter, you will build an OpenBench check-in form that focuses its name field and remembers the previous check-in for the next submission.
@@ -253,7 +253,7 @@ Use a ref when an event handler needs to remember a value and changing it should
 
 <hr>
 
-<a href="046-react-use-context.md"><img align="left" src="nav/previous-react-use-ref.svg" alt="&#8592; Previous: Share values with Context using useContext"></a>
-<a href="048-react-use-reducer.md"><img align="right" src="nav/next-react-use-reducer.svg" alt="Next: Manage related state with useReducer &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="046-react-use-context.md">Previous: Share Values with Context using useContext</a></p>
+<p align="right"><a href="048-react-use-reducer.md">Next: Manage Related State with useReducer</a></p>
+
 <hr clear="all">

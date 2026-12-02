@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="004-render-html-with-react.md"><img align="left" src="nav/previous-render-html.svg" alt="&#8592; Previous: Render HTML with React"></a>
-<a href="006-javascript-patterns-for-react.md"><img align="right" src="nav/next-javascript-patterns.svg" alt="Next: JavaScript patterns used in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="004-render-html-with-react.md">Previous: Render HTML with React</a></p>
+<p align="right"><a href="006-javascript-patterns-for-react.md">Next: JavaScript Patterns You Will Use in React</a></p>
+
 <hr clear="all">
 
 An upgrade changes the packages that build and run your app. A major version can also remove old APIs, so installing packages is only one part of the work. This chapter shows a careful React 19 upgrade path, including how to recognize the old rendering API, choose compatible package versions, and check that the app still works.
@@ -225,7 +225,7 @@ You can now update a React project with a staged process and verify each change.
 
 <hr>
 
-<a href="004-render-html-with-react.md"><img align="left" src="nav/previous-render-html.svg" alt="&#8592; Previous: Render HTML with React"></a>
-<a href="006-javascript-patterns-for-react.md"><img align="right" src="nav/next-javascript-patterns.svg" alt="Next: JavaScript patterns used in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="004-render-html-with-react.md">Previous: Render HTML with React</a></p>
+<p align="right"><a href="006-javascript-patterns-for-react.md">Next: JavaScript Patterns You Will Use in React</a></p>
+
 <hr clear="all">

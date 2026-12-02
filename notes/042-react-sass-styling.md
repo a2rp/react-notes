@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="041-higher-order-components-in-react.md"><img align="left" src="nav/previous-react-sass-styling.svg" alt="&#8592; Previous: Reuse UI with Higher-Order Components"></a>
-<a href="043-introduction-to-react-hooks.md"><img align="right" src="nav/next-react-hooks.svg" alt="Next: Introducing React Hooks &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="041-higher-order-components-in-react.md">Previous: Reuse UI with Higher-Order Components</a></p>
+<p align="right"><a href="043-introduction-to-react-hooks.md">Next: Introducing React Hooks</a></p>
+
 <hr clear="all">
 
 When a React app has repeated colors, spacing, or component styles, plain CSS can become harder to keep consistent. Sass lets you define reusable style values and organize related rules while still delivering CSS to the browser. In this chapter, you will add Sass to a Vite project and style a small workshop list with SCSS files, a shared token file, nesting, and a mixin.
@@ -326,7 +326,7 @@ No. Use plain CSS when it stays easy to maintain. Add Sass when variables, modul
 
 <hr>
 
-<a href="041-higher-order-components-in-react.md"><img align="left" src="nav/previous-react-sass-styling.svg" alt="&#8592; Previous: Reuse UI with Higher-Order Components"></a>
-<a href="043-introduction-to-react-hooks.md"><img align="right" src="nav/next-react-hooks.svg" alt="Next: Introducing React Hooks &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="041-higher-order-components-in-react.md">Previous: Reuse UI with Higher-Order Components</a></p>
+<p align="right"><a href="043-introduction-to-react-hooks.md">Next: Introducing React Hooks</a></p>
+
 <hr clear="all">

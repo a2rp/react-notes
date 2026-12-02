@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="035-styling-react-components-with-css.md"><img align="left" src="nav/previous-react-styling.svg" alt="&#8592; Previous: React styling"></a>
-<a href="037-css-in-js-with-styled-components.md"><img align="right" src="nav/next-css-in-js-with-styled-components.svg" alt="Next: CSS-in-JS with styled-components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="035-styling-react-components-with-css.md">Previous: Styling React Components with CSS</a></p>
+<p align="right"><a href="037-css-in-js-with-styled-components.md">Next: CSS-in-JS with styled-components</a></p>
+
 <hr clear="all">
 
 Suppose two parts of an app both use a class called `card`. With regular CSS, a rule for `.card` can affect both parts because the selector is global. A CSS Module gives a component a local class mapping, so each component can use familiar names such as `card` without depending on the same browser class string. This chapter builds a small session picker and shows how Vite connects a module stylesheet to a React component.
@@ -370,7 +370,7 @@ You can now keep component styles local while continuing to write regular CSS. U
 
 <hr>
 
-<a href="035-styling-react-components-with-css.md"><img align="left" src="nav/previous-react-styling.svg" alt="&#8592; Previous: React styling"></a>
-<a href="037-css-in-js-with-styled-components.md"><img align="right" src="nav/next-css-in-js-with-styled-components.svg" alt="Next: CSS-in-JS with styled-components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="035-styling-react-components-with-css.md">Previous: Styling React Components with CSS</a></p>
+<p align="right"><a href="037-css-in-js-with-styled-components.md">Next: CSS-in-JS with styled-components</a></p>
+
 <hr clear="all">

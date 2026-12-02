@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="033-react-portals.md"><img align="left" src="nav/previous-react-portals.svg" alt="&#8592; Previous: React portals"></a>
-<a href="035-styling-react-components-with-css.md"><img align="right" src="nav/next-react-styling.svg" alt="Next: React styling &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="033-react-portals.md">Previous: React Portals</a></p>
+<p align="right"><a href="035-styling-react-components-with-css.md">Next: Styling React Components with CSS</a></p>
+
 <hr clear="all">
 
 An application does not need to load every screen's code at startup. A report, settings panel, or editor can be loaded when a person first opens it. React's `lazy` function lets a component come from a separate JavaScript module, and `<Suspense>` gives React a place to show a useful fallback while that module is loading. In this chapter, a workshop page keeps its heading and button visible while its report component loads.
@@ -311,7 +311,7 @@ You can now defer code for a feature until a person needs it and provide a clear
 
 <hr>
 
-<a href="033-react-portals.md"><img align="left" src="nav/previous-react-portals.svg" alt="&#8592; Previous: React portals"></a>
-<a href="035-styling-react-components-with-css.md"><img align="right" src="nav/next-react-styling.svg" alt="Next: React styling &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="033-react-portals.md">Previous: React Portals</a></p>
+<p align="right"><a href="035-styling-react-components-with-css.md">Next: Styling React Components with CSS</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="005-upgrade-a-react-app.md"><img align="left" src="nav/previous-react-upgrade.svg" alt="&#8592; Previous: Upgrade React to version 19"></a>
-<a href="007-javascript-classes-and-react-class-components.md"><img align="right" src="nav/next-javascript-classes.svg" alt="Next: JavaScript classes and React class components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="005-upgrade-a-react-app.md">Previous: Upgrade React to Version 19</a></p>
+<p align="right"><a href="007-javascript-classes-and-react-class-components.md">Next: JavaScript Classes and React Class Components</a></p>
+
 <hr clear="all">
 
 React does not replace JavaScript. A component is a JavaScript function, its props are JavaScript values, and JSX lets you describe the interface from those values. Modern React projects commonly use syntax introduced in ECMAScript 2015, also called ES6, along with later JavaScript features.
@@ -589,7 +589,7 @@ You can now recognize and use the JavaScript patterns found in everyday React co
 
 <hr>
 
-<a href="005-upgrade-a-react-app.md"><img align="left" src="nav/previous-react-upgrade.svg" alt="&#8592; Previous: Upgrade React to version 19"></a>
-<a href="007-javascript-classes-and-react-class-components.md"><img align="right" src="nav/next-javascript-classes.svg" alt="Next: JavaScript classes and React class components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="005-upgrade-a-react-app.md">Previous: Upgrade React to Version 19</a></p>
+<p align="right"><a href="007-javascript-classes-and-react-class-components.md">Next: JavaScript Classes and React Class Components</a></p>
+
 <hr clear="all">

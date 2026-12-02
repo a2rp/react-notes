@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="009-javascript-variables-in-react.md"><img align="left" src="nav/previous-javascript-variables.svg" alt="&#8592; Previous: JavaScript variables in React"></a>
-<a href="011-javascript-destructuring-in-react.md"><img align="right" src="nav/next-javascript-destructuring.svg" alt="Next: JavaScript destructuring in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="009-javascript-variables-in-react.md">Previous: JavaScript Variables in React</a></p>
+<p align="right"><a href="011-javascript-destructuring-in-react.md">Next: JavaScript Destructuring in React</a></p>
+
 <hr clear="all">
 
 Product catalogs, menus, comments, and search results all show repeated UI from collections of data. Writing one JSX element by hand for every item becomes difficult to maintain. JavaScript's `map()` method lets a component create the elements from an array, while React uses a `key` to keep track of each item as the list changes.
@@ -376,7 +376,7 @@ You can now render data-driven lists and choose keys that help React preserve ea
 
 <hr>
 
-<a href="009-javascript-variables-in-react.md"><img align="left" src="nav/previous-javascript-variables.svg" alt="&#8592; Previous: JavaScript variables in React"></a>
-<a href="011-javascript-destructuring-in-react.md"><img align="right" src="nav/next-javascript-destructuring.svg" alt="Next: JavaScript destructuring in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="009-javascript-variables-in-react.md">Previous: JavaScript Variables in React</a></p>
+<p align="right"><a href="011-javascript-destructuring-in-react.md">Next: JavaScript Destructuring in React</a></p>
+
 <hr clear="all">

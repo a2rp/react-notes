@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="048-react-use-reducer.md"><img align="left" src="nav/previous-react-use-callback.svg" alt="&#8592; Previous: Manage related state with useReducer"></a>
-<a href="050-react-use-memo.md"><img align="right" src="nav/next-react-use-memo.svg" alt="Next: Cache calculated values with useMemo &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="048-react-use-reducer.md">Previous: Manage Related State with useReducer</a></p>
+<p align="right"><a href="050-react-use-memo.md">Next: Cache Calculated Values with useMemo</a></p>
+
 <hr clear="all">
 
 When a parent renders again, it creates new function values as it runs. If it passes one of those functions to a memoized child, the child sees a changed prop and may render again even when the rest of its data is unchanged. In this chapter, you will build a small task board and use `useCallback` to keep one event handler stable across unrelated parent updates.
@@ -389,7 +389,7 @@ No. Use it when stable identity helps a memoized child or another Hook, and when
 
 <hr>
 
-<a href="048-react-use-reducer.md"><img align="left" src="nav/previous-react-use-callback.svg" alt="&#8592; Previous: Manage related state with useReducer"></a>
-<a href="050-react-use-memo.md"><img align="right" src="nav/next-react-use-memo.svg" alt="Next: Cache calculated values with useMemo &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="048-react-use-reducer.md">Previous: Manage Related State with useReducer</a></p>
+<p align="right"><a href="050-react-use-memo.md">Next: Cache Calculated Values with useMemo</a></p>
+
 <hr clear="all">

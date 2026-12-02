@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="019-conditional-rendering-in-react.md"><img align="left" src="nav/previous-conditional-rendering-components.svg" alt="&#8592; Previous: Conditional rendering in React"></a>
-<a href="021-react-class-components-and-lifecycle.md"><img align="right" src="nav/next-react-class-components.svg" alt="Next: React class components and lifecycle &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="019-conditional-rendering-in-react.md">Previous: Conditional Rendering in React</a></p>
+<p align="right"><a href="021-react-class-components-and-lifecycle.md">Next: React Class Components and Lifecycle</a></p>
+
 <hr clear="all">
 
 A long page becomes easier to build when its meaningful parts have names. A workshop page, for example, may have a site header, an introduction, and several workshop cards. React components let you describe each part once and combine those parts into a complete screen. In this chapter you will build a small workshop page and see how data can flow from a parent component to a child.
@@ -302,7 +302,7 @@ You can now break a page into components and reuse one layout for many data item
 
 <hr>
 
-<a href="019-conditional-rendering-in-react.md"><img align="left" src="nav/previous-conditional-rendering-components.svg" alt="&#8592; Previous: Conditional rendering in React"></a>
-<a href="021-react-class-components-and-lifecycle.md"><img align="right" src="nav/next-react-class-components.svg" alt="Next: React class components and lifecycle &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="019-conditional-rendering-in-react.md">Previous: Conditional Rendering in React</a></p>
+<p align="right"><a href="021-react-class-components-and-lifecycle.md">Next: React Class Components and Lifecycle</a></p>
+
 <hr clear="all">

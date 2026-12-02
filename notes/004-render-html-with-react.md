@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="003-replace-the-vite-starter-screen.md"><img align="left" src="nav/previous-starter-screen.svg" alt="&#8592; Previous: Replace the Vite Starter Screen"></a>
-<a href="005-upgrade-a-react-app.md"><img align="right" src="nav/next-react-upgrade.svg" alt="Next: Upgrade React to Version 19 &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="003-replace-the-vite-starter-screen.md">Previous: Replace the Vite Starter Screen</a></p>
+<p align="right"><a href="005-upgrade-a-react-app.md">Next: Upgrade React to Version 19</a></p>
+
 <hr clear="all">
 
 Your React component can describe a screen, but the browser still needs to know where that screen belongs. A small piece of HTML reserves a place, and the JavaScript entry file connects React to it. In this chapter, you will trace that connection in a Vite project and fix common mistakes that leave a page blank or put the app in the wrong place.
@@ -284,7 +284,7 @@ You now know how a React screen reaches the browser. Next, learn how to upgrade 
 
 <hr>
 
-<a href="003-replace-the-vite-starter-screen.md"><img align="left" src="nav/previous-starter-screen.svg" alt="&#8592; Previous: Replace the Vite Starter Screen"></a>
-<a href="005-upgrade-a-react-app.md"><img align="right" src="nav/next-react-upgrade.svg" alt="Next: Upgrade React to Version 19 &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="003-replace-the-vite-starter-screen.md">Previous: Replace the Vite Starter Screen</a></p>
+<p align="right"><a href="005-upgrade-a-react-app.md">Next: Upgrade React to Version 19</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="020-react-components.md"><img align="left" src="nav/previous-react-class-components.svg" alt="&#8592; Previous: React components"></a>
-<a href="022-passing-props-to-react-components.md"><img align="right" src="nav/next-react-props.svg" alt="Next: Passing props to React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="020-react-components.md">Previous: React Components</a></p>
+<p align="right"><a href="022-passing-props-to-react-components.md">Next: Passing Props to React Components</a></p>
+
 <hr clear="all">
 
 You may open an existing React project and find a component written with `class`, `this.props`, and lifecycle methods. This chapter shows how to understand that code, update it safely, and clean up work such as timers or subscriptions. You will build a small session timer whose label can change and whose timer stops when the component is removed.
@@ -273,7 +273,7 @@ You can now trace the lifecycle of an existing class component and safely mainta
 
 <hr>
 
-<a href="020-react-components.md"><img align="left" src="nav/previous-react-class-components.svg" alt="&#8592; Previous: React components"></a>
-<a href="022-passing-props-to-react-components.md"><img align="right" src="nav/next-react-props.svg" alt="Next: Passing props to React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="020-react-components.md">Previous: React Components</a></p>
+<p align="right"><a href="022-passing-props-to-react-components.md">Next: Passing Props to React Components</a></p>
+
 <hr clear="all">

@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="012-spread-syntax-in-react.md"><img align="left" src="nav/previous-modules-spread.svg" alt="&#8592; Previous: Spread syntax in React"></a>
-<a href="014-ternary-operator-in-react.md"><img align="right" src="nav/next-ternary-operator.svg" alt="Next: Ternary operator in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="012-spread-syntax-in-react.md">Previous: Spread Syntax in React</a></p>
+<p align="right"><a href="014-ternary-operator-in-react.md">Next: Ternary Operator in React</a></p>
+
 <hr clear="all">
 
 A React feature often starts as one component, then grows to include data, smaller components, and helper functions. Keeping everything in one file makes it harder to find a value and understand which part of the interface owns it.
@@ -309,7 +309,7 @@ You can now divide a small React feature into modules and follow how its values 
 
 <hr>
 
-<a href="012-spread-syntax-in-react.md"><img align="left" src="nav/previous-modules-spread.svg" alt="&#8592; Previous: Spread syntax in React"></a>
-<a href="014-ternary-operator-in-react.md"><img align="right" src="nav/next-ternary-operator.svg" alt="Next: Ternary operator in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="012-spread-syntax-in-react.md">Previous: Spread Syntax in React</a></p>
+<p align="right"><a href="014-ternary-operator-in-react.md">Next: Ternary Operator in React</a></p>
+
 <hr clear="all">

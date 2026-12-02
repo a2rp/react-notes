@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="050-react-use-memo.md"><img align="left" src="nav/previous-react-custom-hooks.svg" alt="&#8592; Previous: Cache calculated values with useMemo"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="050-react-use-memo.md">Previous: Cache Calculated Values with useMemo</a></p>
+<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+
 <hr clear="all">
 
 If two parts of an app need the same stateful behavior, copying the state and event logic into both components makes updates harder to maintain. A custom Hook gives that behavior a name and a place to live while each component keeps its own state. In this chapter, you will create a `useDisclosure` Hook for opening and closing panels, then use it for two independent panels.
@@ -227,7 +227,7 @@ The name makes Hook usage recognizable to React developers and lint tooling, whi
 
 <hr>
 
-<a href="050-react-use-memo.md"><img align="left" src="nav/previous-react-custom-hooks.svg" alt="&#8592; Previous: Cache calculated values with useMemo"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="050-react-use-memo.md">Previous: Cache Calculated Values with useMemo</a></p>
+<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+
 <hr clear="all">

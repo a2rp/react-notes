@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="021-react-class-components-and-lifecycle.md"><img align="left" src="nav/previous-react-props.svg" alt="&#8592; Previous: React class components and lifecycle"></a>
-<a href="023-destructuring-props-in-react-components.md"><img align="right" src="nav/next-props-destructuring.svg" alt="Next: Destructuring props in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="021-react-class-components-and-lifecycle.md">Previous: React Class Components and Lifecycle</a></p>
+<p align="right"><a href="023-destructuring-props-in-react-components.md">Next: Destructuring Props in React Components</a></p>
+
 <hr clear="all">
 
 A reusable component should not need its content hard-coded into its function. A parent can give it a title, details, status, or callback as props. This chapter builds workshop cards from data and lets each card report a selection to its parent.
@@ -298,7 +298,7 @@ You can now build one component that renders different data, keep state with the
 
 <hr>
 
-<a href="021-react-class-components-and-lifecycle.md"><img align="left" src="nav/previous-react-props.svg" alt="&#8592; Previous: React class components and lifecycle"></a>
-<a href="023-destructuring-props-in-react-components.md"><img align="right" src="nav/next-props-destructuring.svg" alt="Next: Destructuring props in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="021-react-class-components-and-lifecycle.md">Previous: React Class Components and Lifecycle</a></p>
+<p align="right"><a href="023-destructuring-props-in-react-components.md">Next: Destructuring Props in React Components</a></p>
+
 <hr clear="all">

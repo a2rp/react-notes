@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="026-react-forms.md"><img align="left" src="nav/previous-react-form-submit.svg" alt="&#8592; Previous: React forms"></a>
-<a href="028-react-textareas.md"><img align="right" src="nav/next-react-textareas.svg" alt="Next: React textareas &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="026-react-forms.md">Previous: React Forms</a></p>
+<p align="right"><a href="028-react-textareas.md">Next: React Textareas</a></p>
+
 <hr clear="all">
 
 Submitting a form is the point where collected values become an action: a search runs, a message is sent, or a booking is requested. A form should work when the person clicks its submit button and when they press Enter in a field. This chapter builds a small workshop search and follows the submit event from browser validation to visible results.
@@ -225,7 +225,7 @@ You can now trace a form submission from browser validation through React's hand
 
 <hr>
 
-<a href="026-react-forms.md"><img align="left" src="nav/previous-react-form-submit.svg" alt="&#8592; Previous: React forms"></a>
-<a href="028-react-textareas.md"><img align="right" src="nav/next-react-textareas.svg" alt="Next: React textareas &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="026-react-forms.md">Previous: React Forms</a></p>
+<p align="right"><a href="028-react-textareas.md">Next: React Textareas</a></p>
+
 <hr clear="all">

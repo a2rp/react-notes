@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="016-jsx-in-react.md"><img align="left" src="nav/previous-jsx-expressions.svg" alt="&#8592; Previous: JSX in React"></a>
-<a href="018-jsx-attributes-in-react.md"><img align="right" src="nav/next-jsx-attributes.svg" alt="Next: JSX attributes in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="016-jsx-in-react.md">Previous: JSX in React</a></p>
+<p align="right"><a href="018-jsx-attributes-in-react.md">Next: JSX Attributes in React</a></p>
+
 <hr clear="all">
 
 A React screen often combines fixed labels with values that change from one item to another. JSX expressions connect those values to the UI. This lesson uses a workshop listing to show how to calculate display text, format values, choose attributes, and handle missing or zero values without hiding bugs.
@@ -340,7 +340,7 @@ You can now connect changing JavaScript data to JSX and choose expressions that 
 
 <hr>
 
-<a href="016-jsx-in-react.md"><img align="left" src="nav/previous-jsx-expressions.svg" alt="&#8592; Previous: JSX in React"></a>
-<a href="018-jsx-attributes-in-react.md"><img align="right" src="nav/next-jsx-attributes.svg" alt="Next: JSX attributes in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="016-jsx-in-react.md">Previous: JSX in React</a></p>
+<p align="right"><a href="018-jsx-attributes-in-react.md">Next: JSX Attributes in React</a></p>
+
 <hr clear="all">

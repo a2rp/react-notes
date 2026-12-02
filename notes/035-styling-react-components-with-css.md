@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="034-react-suspense.md"><img align="left" src="nav/previous-react-suspense.svg" alt="&#8592; Previous: React Suspense"></a>
-<a href="036-react-css-modules.md"><img align="right" src="nav/next-react-css-modules.svg" alt="Next: CSS Modules &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="034-react-suspense.md">Previous: React Suspense</a></p>
+<p align="right"><a href="036-react-css-modules.md">Next: CSS Modules in React</a></p>
+
 <hr clear="all">
 
 A React app still uses ordinary CSS. The main React-specific detail is that JSX uses `className` instead of the HTML attribute `class`. This chapter styles a small workshop schedule with a regular CSS file, changes a class when a person selects a session, and uses one inline value for a data-based progress bar.
@@ -467,7 +467,7 @@ You can now style an interface with regular CSS, connect those rules to React st
 
 <hr>
 
-<a href="034-react-suspense.md"><img align="left" src="nav/previous-react-suspense.svg" alt="&#8592; Previous: React Suspense"></a>
-<a href="036-react-css-modules.md"><img align="right" src="nav/next-react-css-modules.svg" alt="Next: CSS Modules &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="034-react-suspense.md">Previous: React Suspense</a></p>
+<p align="right"><a href="036-react-css-modules.md">Next: CSS Modules in React</a></p>
+
 <hr clear="all">

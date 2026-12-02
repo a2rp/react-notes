@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="022-passing-props-to-react-components.md"><img align="left" src="nav/previous-props-destructuring.svg" alt="&#8592; Previous: Passing props to React components"></a>
-<a href="024-using-children-in-react-components.md"><img align="right" src="nav/next-react-children.svg" alt="Next: Using children in React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="022-passing-props-to-react-components.md">Previous: Passing Props to React Components</a></p>
+<p align="right"><a href="024-using-children-in-react-components.md">Next: Using Children in React Components</a></p>
+
 <hr clear="all">
 
 A component may receive several props but use only a few of them. Reading each value through `props.value` works, but repeating `props.` can make the component harder to scan. Destructuring gives the component local names for the values it uses. This chapter applies that JavaScript feature to clear React component interfaces.
@@ -322,7 +322,7 @@ You can now choose a clear destructuring style for a component and build wrapper
 
 <hr>
 
-<a href="022-passing-props-to-react-components.md"><img align="left" src="nav/previous-props-destructuring.svg" alt="&#8592; Previous: Passing props to React components"></a>
-<a href="024-using-children-in-react-components.md"><img align="right" src="nav/next-react-children.svg" alt="Next: Using children in React components &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="022-passing-props-to-react-components.md">Previous: Passing Props to React Components</a></p>
+<p align="right"><a href="024-using-children-in-react-components.md">Next: Using Children in React Components</a></p>
+
 <hr clear="all">

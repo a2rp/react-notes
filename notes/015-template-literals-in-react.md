@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="014-ternary-operator-in-react.md"><img align="left" src="nav/previous-template-ternary.svg" alt="&#8592; Previous: Ternary operator in React"></a>
-<a href="016-jsx-in-react.md"><img align="right" src="nav/next-jsx-in-react.svg" alt="Next: JSX in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="014-ternary-operator-in-react.md">Previous: Ternary Operator in React</a></p>
+<p align="right"><a href="016-jsx-in-react.md">Next: JSX in React</a></p>
+
 <hr clear="all">
 
 A component often needs to turn values into a readable label, status, or class name. Joining many pieces with `+` works, but the spaces and punctuation become easy to miss. Template literals let you write the final string in a natural order and insert values where they belong.
@@ -241,7 +241,7 @@ You can now create readable dynamic strings for React interfaces and choose when
 
 <hr>
 
-<a href="014-ternary-operator-in-react.md"><img align="left" src="nav/previous-template-ternary.svg" alt="&#8592; Previous: Ternary operator in React"></a>
-<a href="016-jsx-in-react.md"><img align="right" src="nav/next-jsx-in-react.svg" alt="Next: JSX in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="014-ternary-operator-in-react.md">Previous: Ternary Operator in React</a></p>
+<p align="right"><a href="016-jsx-in-react.md">Next: JSX in React</a></p>
+
 <hr clear="all">

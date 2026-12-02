@@ -6,9 +6,9 @@
 
 <hr>
 
-<a href="006-javascript-patterns-for-react.md"><img align="left" src="nav/previous-javascript-patterns.svg" alt="&#8592; Previous: JavaScript patterns used in React"></a>
-<a href="008-arrow-functions-in-react.md"><img align="right" src="nav/next-arrow-functions.svg" alt="Next: Arrow functions in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="006-javascript-patterns-for-react.md">Previous: JavaScript Patterns You Will Use in React</a></p>
+<p align="right"><a href="008-arrow-functions-in-react.md">Next: Arrow Functions in React</a></p>
+
 <hr clear="all">
 
 JavaScript classes provide a familiar way to describe objects that share the same shape and behavior. React can use a class as a component when it extends React's `Component` base class and implements `render()`.
@@ -353,7 +353,7 @@ You can now read the class syntax used by older React components and identify ho
 
 <hr>
 
-<a href="006-javascript-patterns-for-react.md"><img align="left" src="nav/previous-javascript-patterns.svg" alt="&#8592; Previous: JavaScript patterns used in React"></a>
-<a href="008-arrow-functions-in-react.md"><img align="right" src="nav/next-arrow-functions.svg" alt="Next: Arrow functions in React &#8594;"></a>
-<p align="center"><strong>|</strong></p>
+<p align="left"><a href="006-javascript-patterns-for-react.md">Previous: JavaScript Patterns You Will Use in React</a></p>
+<p align="right"><a href="008-arrow-functions-in-react.md">Next: Arrow Functions in React</a></p>
+
 <hr clear="all">
