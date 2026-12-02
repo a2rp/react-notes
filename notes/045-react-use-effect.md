@@ -7,7 +7,7 @@
 <hr>
 
 <a href="044-react-use-state.md"><img align="left" src="nav/previous-react-use-effect.svg" alt="&#8592; Previous: Manage component state with useState"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="046-react-use-context.md"><img align="right" src="nav/next-react-use-context.svg" alt="Next: Share values with Context using useContext &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -239,6 +239,6 @@ Stop or undo what setup started: clear a timer, remove a listener, unsubscribe, 
 <hr>
 
 <a href="044-react-use-state.md"><img align="left" src="nav/previous-react-use-effect.svg" alt="&#8592; Previous: Manage component state with useState"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="046-react-use-context.md"><img align="right" src="nav/next-react-use-context.svg" alt="Next: Share values with Context using useContext &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
