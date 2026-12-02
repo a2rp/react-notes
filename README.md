@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first thirty-seven lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first thirty-eight lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -170,3 +170,4 @@ The first thirty-seven lessons are ready in notes/. Additional lessons will be a
 | 035 | [Styling React components with CSS](notes/035-styling-react-components-with-css.md) | Style a working interface with CSS classes, imported stylesheets, dynamic inline values, and CSS Modules. |
 | 036 | [CSS Modules in React](notes/036-react-css-modules.md) | Scope component class names locally, compose styles, and avoid collisions while keeping global styles intentional. |
 | 037 | [CSS-in-JS with styled-components](notes/037-css-in-js-with-styled-components.md) | Create styled React components, adapt styles with props, and decide when a styling library fits a project. |
+| 038 | [React Router in a React app](notes/038-react-router.md) | Match URLs to views, add client-side links and layouts, read path and query values, and handle unknown pages. |

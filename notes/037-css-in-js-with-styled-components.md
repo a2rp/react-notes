@@ -7,7 +7,7 @@
 <hr>
 
 <a href="036-react-css-modules.md"><img align="left" src="nav/previous-css-in-js.svg" alt="&#8592; Previous: CSS Modules"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="038-react-router.md"><img align="right" src="nav/next-react-router.svg" alt="Next: React Router &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -408,6 +408,6 @@ You can now build a small interface with styled-components and decide whether co
 <hr>
 
 <a href="036-react-css-modules.md"><img align="left" src="nav/previous-css-in-js.svg" alt="&#8592; Previous: CSS Modules"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="038-react-router.md"><img align="right" src="nav/next-react-router.svg" alt="Next: React Router &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
