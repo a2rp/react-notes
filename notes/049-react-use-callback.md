@@ -7,7 +7,7 @@
 <hr>
 
 <a href="048-react-use-reducer.md"><img align="left" src="nav/previous-react-use-callback.svg" alt="&#8592; Previous: Manage related state with useReducer"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="050-react-use-memo.md"><img align="right" src="nav/next-react-use-memo.svg" alt="Next: Cache calculated values with useMemo &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -390,6 +390,6 @@ No. Use it when stable identity helps a memoized child or another Hook, and when
 <hr>
 
 <a href="048-react-use-reducer.md"><img align="left" src="nav/previous-react-use-callback.svg" alt="&#8592; Previous: Manage related state with useReducer"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="050-react-use-memo.md"><img align="right" src="nav/next-react-use-memo.svg" alt="Next: Cache calculated values with useMemo &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
