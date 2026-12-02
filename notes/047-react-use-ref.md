@@ -7,7 +7,7 @@
 <hr>
 
 <a href="046-react-use-context.md"><img align="left" src="nav/previous-react-use-ref.svg" alt="&#8592; Previous: Share values with Context using useContext"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="048-react-use-reducer.md"><img align="right" src="nav/next-react-use-reducer.svg" alt="Next: Manage related state with useReducer &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -254,6 +254,6 @@ Use a ref when an event handler needs to remember a value and changing it should
 <hr>
 
 <a href="046-react-use-context.md"><img align="left" src="nav/previous-react-use-ref.svg" alt="&#8592; Previous: Share values with Context using useContext"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="048-react-use-reducer.md"><img align="right" src="nav/next-react-use-reducer.svg" alt="Next: Manage related state with useReducer &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
