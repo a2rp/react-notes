@@ -1,122 +1,111 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import styles from "./App.module.css";
+import Footer from "./components/footer/index.jsx";
+import Header from "./components/header/index.jsx";
 
-function App() {
-  const [count, setCount] = useState(0)
+const profile = {
+    name: "Ashish Ranjan",
+    role: "Full-stack Developer",
+    location: "Bengaluru, India",
+    bio: "I build practical web experiences with React and create secure APIs with Node.js, Express, and MongoDB.",
+};
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+const skills = ["React", "JavaScript", "Node.js", "Express", "MongoDB"];
 
-      <div className="ticks"></div>
+const links = [
+    {
+        label: "Visit my website",
+        href: "https://www.ashishranjan.net/",
+        primary: true,
+    },
+    {
+        label: "GitHub profile",
+        href: "https://github.com/a2rp",
+        primary: false,
+    },
+];
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
+const App = () => {
+    return (
+        <div className={styles.page}>
+            <Header name={profile.name} />
+
+            <main className={styles.main}>
+                <section
+                    className={styles.profileSection}
+                    id="about"
+                    aria-labelledby="page-title"
                 >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+                    <div className={styles.introduction}>
+                        <p className={styles.eyebrow}>Personal profile</p>
+                        <h1 className={styles.pageTitle} id="page-title">
+                            Building useful things for the web.
+                        </h1>
+                        <p className={styles.subtitle}>
+                            A quick introduction to what I do and the tools I enjoy working with.
+                        </p>
+                    </div>
+
+                    <article className={styles.card} aria-labelledby="profile-name">
+                        <div className={styles.cardHeading}>
+                            <span className={styles.cardLabel}>PROFILE CARD</span>
+                            <span className={styles.location}>
+                                <span className={styles.locationDot} aria-hidden="true" />
+                                {profile.location}
+                            </span>
+                        </div>
+
+                        <div className={styles.identity}>
+                            <div
+                                className={styles.avatar}
+                                role="img"
+                                aria-label="Initials A R for Ashish Ranjan"
+                            >
+                                AR
+                            </div>
+                            <div className={styles.identityText}>
+                                <p className={styles.role}>{profile.role}</p>
+                                <h2 className={styles.name} id="profile-name">
+                                    {profile.name}
+                                </h2>
+                            </div>
+                        </div>
+
+                        <p className={styles.bio}>{profile.bio}</p>
+
+                        <section className={styles.skillsSection} id="skills" aria-labelledby="skills-title">
+                            <h3 className={styles.sectionTitle} id="skills-title">
+                                Technologies I work with
+                            </h3>
+                            <ul className={styles.skillList}>
+                                {skills.map((skill) => (
+                                    <li className={styles.skill} key={skill}>
+                                        {skill}
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
+
+                        <div className={styles.links}>
+                            {links.map(({ label, href, primary }) => (
+                                <a
+                                    className={primary ? styles.primaryLink : styles.secondaryLink}
+                                    href={href}
+                                    key={href}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    {label}
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            ))}
+                        </div>
+                    </article>
+                </section>
+            </main>
+
+            <Footer name={profile.name} />
         </div>
-      </section>
+    );
+};
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
-}
-
-export default App
+export default App;

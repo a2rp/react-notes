@@ -1,93 +1,86 @@
 /* Global design tokens */
 :root {
-  color-scheme: dark;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", sans-serif;
-  font-size: 16px;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+    font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    font-size: 16px;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 
-  --color-page: #090d16;
-  --color-surface: #111827;
-  --color-surface-raised: #192338;
-  --color-surface-inset: #0d1420;
-  --color-text: #f5f7fb;
-  --color-text-muted: #b4bfd0;
-  --color-text-subtle: #8b99ad;
-  --color-border: #2a374c;
-  --color-border-strong: #40516b;
-  --color-primary: #ff5a1f;
-  --color-primary-hover: #ff7848;
-  --color-primary-soft: rgba(255, 90, 31, 0.14);
-  --color-on-primary: #111827;
-  --color-link: #91c4ff;
-  --color-link-hover: #b8d9ff;
-  --color-focus: #91c4ff;
-  --color-success: #4ade80;
-  --color-warning: #fbbf24;
-  --color-danger: #fb7185;
-  --color-info: #60a5fa;
+    --color-page: #090d16;
+    --color-surface: #111827;
+    --color-surface-raised: #192338;
+    --color-surface-inset: #0d1420;
+    --color-text: #f5f7fb;
+    --color-text-muted: #b4bfd0;
+    --color-text-subtle: #8b99ad;
+    --color-border: #2a374c;
+    --color-border-strong: #40516b;
+    --color-primary: #ff5a1f;
+    --color-primary-hover: #ff7848;
+    --color-primary-soft: rgba(255, 90, 31, 0.14);
+    --color-on-primary: #111827;
+    --color-link: #91c4ff;
+    --color-link-hover: #b8d9ff;
+    --color-focus: #91c4ff;
+    --color-success: #4ade80;
+    --color-warning: #fbbf24;
+    --color-danger: #fb7185;
+    --color-info: #60a5fa;
 
-  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  --content-width: 72rem;
-  --page-gutter: clamp(1rem, 4vw, 2.5rem);
+    --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    --content-width: 72rem;
+    --page-gutter: clamp(1rem, 4vw, 2.5rem);
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.28);
-  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.36);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.28);
+    --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.36);
 
-  --radius-sm: 0.375rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1.25rem;
-  --radius-full: 9999px;
+    --radius-sm: 0.375rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1.25rem;
+    --radius-full: 9999px;
 }
 
 /* Consistent sizing and sensible browser defaults */
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
 
 html {
-  min-width: 320px;
-  min-height: 100%;
-  scroll-behavior: smooth;
-  -webkit-text-size-adjust: 100%;
-  text-size-adjust: 100%;
+    min-width: 320px;
+    min-height: 100%;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
-  min-width: 320px;
-  min-height: 100vh;
-  min-height: 100dvh;
-  margin: 0;
-  background: var(--color-page);
-  color: var(--color-text);
-  font-size: 1rem;
-  line-height: 1.5;
+    min-width: 320px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--color-page);
+    color: var(--color-text);
+    font-size: 1rem;
+    line-height: 1.5;
 }
 
 #root {
-  width: 100%;
-  min-height: 100vh;
-  min-height: 100dvh;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-figure,
-blockquote,
-dl,
-dd {
-  margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
 }
 
 h1,
@@ -96,17 +89,11 @@ h3,
 h4,
 h5,
 h6 {
-  color: var(--color-text);
-  font: inherit;
-  font-weight: 700;
-  line-height: 1.2;
-  text-wrap: balance;
-}
-
-ul,
-ol {
-  margin: 0;
-  padding: 0;
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.2;
+    text-wrap: balance;
 }
 
 img,
@@ -115,27 +102,27 @@ video,
 canvas,
 svg,
 iframe {
-  display: block;
-  max-width: 100%;
+    display: block;
+    max-width: 100%;
 }
 
 img,
 video {
-  height: auto;
+    height: auto;
 }
 
 button,
 input,
 textarea,
 select {
-  color: inherit;
-  font: inherit;
+    color: inherit;
+    font: inherit;
 }
 
 button,
 [role="button"],
 summary {
-  cursor: pointer;
+    cursor: pointer;
 }
 
 button:disabled,
@@ -143,66 +130,66 @@ input:disabled,
 textarea:disabled,
 select:disabled,
 [aria-disabled="true"] {
-  cursor: not-allowed;
+    cursor: not-allowed;
 }
 
 textarea {
-  resize: vertical;
+    resize: vertical;
 }
 
 table {
-  border-collapse: collapse;
-  border-spacing: 0;
+    border-collapse: collapse;
+    border-spacing: 0;
 }
 
 code,
 kbd,
 pre,
 samp {
-  font-family: var(--font-mono);
+    font-family: var(--font-mono);
 }
 
 a {
-  color: var(--color-link);
-  text-underline-offset: 0.18em;
-  text-decoration-thickness: 0.08em;
+    color: var(--color-link);
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 0.08em;
 }
 
 a:hover {
-  color: var(--color-link-hover);
+    color: var(--color-link-hover);
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-focus);
-  outline-offset: 3px;
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--color-primary);
-  color: var(--color-on-primary);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
 }
 
 hr {
-  margin-block: 1.5rem;
-  border: 0;
-  border-top: 1px solid var(--color-border);
+    margin-block: 1.5rem;
+    border: 0;
+    border-top: 1px solid var(--color-border);
 }
 
 [hidden] {
-  display: none !important;
+    display: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html:focus-within {
-    scroll-behavior: auto;
-  }
+    html:focus-within {
+        scroll-behavior: auto;
+    }
 
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }
