@@ -1,6 +1,4 @@
 import styles from "./App.module.css";
-import Footer from "./components/footer/index.jsx";
-import Header from "./components/header/index.jsx";
 
 const profile = {
     name: "Ashish Ranjan",
@@ -27,8 +25,6 @@ const links = [
 const App = () => {
     return (
         <div className={styles.page}>
-            <Header name={profile.name} />
-
             <main className={styles.main}>
                 <section
                     className={styles.profileSection}
@@ -128,8 +124,6 @@ const App = () => {
                     </article>
                 </section>
             </main>
-
-            <Footer name={profile.name} />
         </div>
     );
 };
