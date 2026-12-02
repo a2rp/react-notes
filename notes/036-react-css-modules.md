@@ -7,7 +7,7 @@
 <hr>
 
 <a href="035-styling-react-components-with-css.md"><img align="left" src="nav/previous-react-styling.svg" alt="&#8592; Previous: React styling"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="037-css-in-js-with-styled-components.md"><img align="right" src="nav/next-css-in-js-with-styled-components.svg" alt="Next: CSS-in-JS with styled-components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -371,6 +371,6 @@ You can now keep component styles local while continuing to write regular CSS. U
 <hr>
 
 <a href="035-styling-react-components-with-css.md"><img align="left" src="nav/previous-react-styling.svg" alt="&#8592; Previous: React styling"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="037-css-in-js-with-styled-components.md"><img align="right" src="nav/next-css-in-js-with-styled-components.svg" alt="Next: CSS-in-JS with styled-components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
