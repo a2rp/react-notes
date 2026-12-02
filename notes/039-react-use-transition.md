@@ -7,7 +7,7 @@
 <hr>
 
 <a href="038-react-router.md"><img align="left" src="nav/previous-react-transitions.svg" alt="&#8592; Previous: React Router"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="040-forwarding-refs-in-react.md"><img align="right" src="nav/next-forwarding-refs.svg" alt="Next: Forward refs to React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -457,6 +457,6 @@ React can keep the current committed view visible while it prepares the lower-pr
 <hr>
 
 <a href="038-react-router.md"><img align="left" src="nav/previous-react-transitions.svg" alt="&#8592; Previous: React Router"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="040-forwarding-refs-in-react.md"><img align="right" src="nav/next-forwarding-refs.svg" alt="Next: Forward refs to React components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
