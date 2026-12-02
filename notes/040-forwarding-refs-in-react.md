@@ -7,7 +7,7 @@
 <hr>
 
 <a href="039-react-use-transition.md"><img align="left" src="nav/previous-forwarding-refs.svg" alt="&#8592; Previous: Keep React interfaces responsive with useTransition"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="041-higher-order-components-in-react.md"><img align="right" src="nav/next-higher-order-components.svg" alt="Next: Reuse UI with Higher-Order Components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -321,6 +321,6 @@ No. Expose a ref only when a parent needs an imperative browser action. Prefer p
 <hr>
 
 <a href="039-react-use-transition.md"><img align="left" src="nav/previous-forwarding-refs.svg" alt="&#8592; Previous: Keep React interfaces responsive with useTransition"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="041-higher-order-components-in-react.md"><img align="right" src="nav/next-higher-order-components.svg" alt="Next: Reuse UI with Higher-Order Components &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
