@@ -127,7 +127,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 - README.md explains the course, its learning path, and how to study it.
 - notes/ is where lesson files will be added in learning order.
 
-The first forty-one lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
+The first forty-two lessons are ready in notes/. Additional lessons will be added in learning order, keeping the course practical and beginner-friendly.
 
 ## Start here
 
@@ -174,3 +174,4 @@ The first forty-one lessons are ready in notes/. Additional lessons will be adde
 | 039 | [Keep React interfaces responsive with useTransition](notes/039-react-use-transition.md) | Keep urgent input updates responsive while React works through a non-urgent results update. |
 | 040 | [Forward refs to React components](notes/040-forwarding-refs-in-react.md) | Let a parent focus a reusable input, use the current React 19 ref prop, and recognize forwardRef in older code. |
 | 041 | [Reuse UI with Higher-Order Components](notes/041-higher-order-components-in-react.md) | Wrap an existing view with reusable loading and error states, pass its other props through, and compare HOCs with Hooks. |
+| 042 | [Style React components with Sass](notes/042-react-sass-styling.md) | Add Sass to a Vite app, organize SCSS with variables and modules, and build reusable nested styles. |

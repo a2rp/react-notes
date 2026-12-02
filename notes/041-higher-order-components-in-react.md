@@ -7,7 +7,7 @@
 <hr>
 
 <a href="040-forwarding-refs-in-react.md"><img align="left" src="nav/previous-higher-order-components.svg" alt="&#8592; Previous: Forward refs to React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="042-react-sass-styling.md"><img align="right" src="nav/next-react-sass-styling.svg" alt="Next: Style React components with Sass &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
 
@@ -374,6 +374,6 @@ When components need to share stateful logic but should keep their own markup an
 <hr>
 
 <a href="040-forwarding-refs-in-react.md"><img align="left" src="nav/previous-higher-order-components.svg" alt="&#8592; Previous: Forward refs to React components"></a>
-<a href="../README.md#start-here"><img align="right" src="nav/more-chapters.svg" alt="More chapters &#8594;"></a>
+<a href="042-react-sass-styling.md"><img align="right" src="nav/next-react-sass-styling.svg" alt="Next: Style React components with Sass &#8594;"></a>
 <p align="center"><strong>|</strong></p>
 <hr clear="all">
