@@ -12,6 +12,7 @@ A personal profile website presented as a monochrome, game-inspired player dossi
 
 - A responsive profile page with a dark black, white, and gray visual theme.
 - A game-inspired hero panel with profile artwork, name, role, and location.
+- Subtle hover feedback for the profile artwork, identity details, skills, and focus cards.
 - A short bio, developer disciplines, technologies, and work focus.
 - A dedicated profile-links area for social accounts, repositories, and email.
 - A support area with the support page, Buy Me a Coffee, and Patreon links.

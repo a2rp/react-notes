@@ -22,6 +22,7 @@
     background-position: center;
     background-size: cover;
     transform: scale(1.015);
+    transition: filter 500ms ease, transform 700ms cubic-bezier(0.2, 0.65, 0.3, 1);
 }
 
 .sceneVeil {
@@ -66,6 +67,7 @@
     border: 1px solid rgba(204, 204, 204, 0.27);
     border-radius: var(--radius-full);
     background: rgba(9, 9, 9, 0.46);
+    transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
 }
 
 .emblemStage {
@@ -87,6 +89,7 @@
     border: 1px solid rgba(201, 201, 201, 0.3);
     border-radius: 50%;
     transform: rotate(-28deg) scaleY(0.82);
+    transition: transform 550ms cubic-bezier(0.2, 0.65, 0.3, 1), border-color 300ms ease;
 }
 
 .emblemRing {
@@ -115,6 +118,10 @@
         0 0 2.5rem rgba(106, 106, 106, 0.22),
         inset 0 1px rgba(255, 255, 255, 0.14);
     transform: rotate(-3deg);
+    transition:
+        transform 350ms cubic-bezier(0.2, 0.65, 0.3, 1),
+        border-color 250ms ease,
+        box-shadow 350ms ease;
 }
 
 .profileEmblem {
@@ -128,6 +135,7 @@
     box-shadow: 0 0 1.5rem rgba(123, 123, 123, 0.18);
     object-fit: contain;
     transform: rotate(3deg);
+    transition: filter 300ms ease, transform 350ms ease, box-shadow 350ms ease;
 }
 
 .emblemCaption {
@@ -156,6 +164,7 @@
     height: 2px;
     background: linear-gradient(90deg, #949494, #7D7D7D);
     content: "";
+    transition: width 220ms ease, background 220ms ease;
 }
 
 .playerClass {
@@ -172,6 +181,7 @@
     letter-spacing: -0.055em;
     line-height: 1;
     text-shadow: 0 0.25rem 1.5rem rgba(0, 0, 0, 0.7);
+    transition: color 200ms ease, text-shadow 200ms ease, transform 200ms ease;
 }
 
 .playerTitle {
@@ -179,6 +189,7 @@
     color: #DDDDDD;
     font-size: 1.05rem;
     font-weight: 650;
+    transition: color 200ms ease;
 }
 
 .playerLocation {
@@ -188,6 +199,7 @@
     margin-top: 0.85rem;
     color: rgba(228, 228, 228, 0.78);
     font-size: 0.85rem;
+    transition: color 200ms ease;
 }
 
 .locationMark {
@@ -197,6 +209,67 @@
     border-radius: 50%;
     background: #636363;
     box-shadow: 0 0 0 0.22rem rgba(99, 99, 99, 0.18), 0 0 0.85rem #737373;
+    transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+}
+
+@media (hover: hover) {
+    .scenePanel:hover .sceneImage {
+        filter: brightness(1.12);
+        transform: scale(1.055);
+    }
+
+    .scenePanel:hover .fileNumber {
+        border-color: rgba(235, 235, 235, 0.58);
+        background: rgba(24, 24, 24, 0.72);
+        color: #FFFFFF;
+    }
+
+    .emblemStage:hover .emblemRing {
+        transform: rotate(-20deg) scaleY(0.86);
+        border-color: rgba(225, 225, 225, 0.5);
+    }
+
+    .emblemStage:hover .emblemRingInner {
+        transform: rotate(43deg) scaleY(0.76);
+        border-color: rgba(190, 190, 190, 0.5);
+    }
+
+    .emblemStage:hover .emblemFrame {
+        transform: rotate(-1deg) translateY(-0.3rem);
+        border-color: rgba(245, 245, 245, 0.68);
+        box-shadow:
+            0 1.8rem 4.5rem rgba(0, 0, 0, 0.58),
+            0 0 3rem rgba(180, 180, 180, 0.28),
+            inset 0 1px rgba(255, 255, 255, 0.2);
+    }
+
+    .emblemStage:hover .profileEmblem {
+        filter: grayscale(0.72) brightness(1.08);
+        transform: rotate(3deg) scale(1.025);
+        box-shadow: 0 0 2rem rgba(190, 190, 190, 0.28);
+    }
+
+    .playerIdentity:hover::before {
+        width: 6rem;
+        background: linear-gradient(90deg, #E0E0E0, #777777);
+    }
+
+    .playerIdentity:hover .playerName {
+        transform: translateX(0.15rem);
+        color: #FFFFFF;
+        text-shadow: 0 0.25rem 1.7rem rgba(205, 205, 205, 0.22);
+    }
+
+    .playerIdentity:hover .playerTitle,
+    .playerIdentity:hover .playerLocation {
+        color: #F0F0F0;
+    }
+
+    .playerLocation:hover .locationMark {
+        transform: scale(1.14);
+        background: #C7C7C7;
+        box-shadow: 0 0 0 0.25rem rgba(190, 190, 190, 0.2), 0 0 1rem #B0B0B0;
+    }
 }
 
 .profileLinks {
@@ -276,8 +349,41 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .sceneImage,
+    .fileNumber,
+    .emblemRing,
+    .emblemRingInner,
+    .emblemFrame,
+    .profileEmblem,
+    .playerIdentity::before,
+    .playerName,
+    .playerTitle,
+    .playerLocation,
+    .locationMark,
     .primaryLink,
     .secondaryLink {
         transition: none;
+    }
+
+    .scenePanel:hover .sceneImage {
+        transform: scale(1.015);
+    }
+
+    .emblemStage:hover .emblemRing {
+        transform: rotate(-28deg) scaleY(0.82);
+    }
+
+    .emblemStage:hover .emblemRingInner {
+        transform: rotate(34deg) scaleY(0.72);
+    }
+
+    .emblemStage:hover .emblemFrame {
+        transform: rotate(-3deg);
+    }
+
+    .emblemStage:hover .profileEmblem,
+    .playerIdentity:hover .playerName,
+    .playerLocation:hover .locationMark {
+        transform: none;
     }
 }
