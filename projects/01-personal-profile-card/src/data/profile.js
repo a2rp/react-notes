@@ -30,9 +30,4 @@ export const websiteUrl = "https://www.ashishranjan.net/";
 
 export const profileLinks = [
     { label: "Explore my website", href: websiteUrl, primary: true },
-    {
-        label: "View source code",
-        href: projectRepository,
-        primary: false,
-    },
 ];
