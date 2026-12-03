@@ -128,7 +128,6 @@
     width: 82%;
     height: auto;
     aspect-ratio: 16 / 9;
-    filter: grayscale(1);
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 0.8rem;
     background: #040404;
@@ -244,7 +243,7 @@
     }
 
     .emblemStage:hover .profileEmblem {
-        filter: grayscale(0.72) brightness(1.08);
+        filter: brightness(1.08);
         transform: rotate(3deg) scale(1.025);
         box-shadow: 0 0 2rem rgba(190, 190, 190, 0.28);
     }
