@@ -26,9 +26,10 @@ export const buildFocus = [
 
 export const projectRepository =
     "https://github.com/a2rp/reactjs/tree/main/projects/01-personal-profile-card";
+export const websiteUrl = "https://www.ashishranjan.net/";
 
 export const profileLinks = [
-    { label: "Explore my website", href: "https://www.ashishranjan.net/", primary: true },
+    { label: "Explore my website", href: websiteUrl, primary: true },
     {
         label: "View source code",
         href: projectRepository,

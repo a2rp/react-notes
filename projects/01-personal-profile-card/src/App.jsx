@@ -1,7 +1,7 @@
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
 import ProfileCard from "./components/profile/ProfileCard";
-import { player, projectRepository } from "./data/profile";
+import { player, projectRepository, websiteUrl } from "./data/profile";
 import styles from "./App.module.css";
 
 const App = () => {
@@ -15,7 +15,7 @@ const App = () => {
             <main className={styles.main}>
                 <ProfileCard />
             </main>
-            <Footer name={player.name} />
+            <Footer name={player.name} websiteUrl={websiteUrl} />
         </div>
     );
 };
