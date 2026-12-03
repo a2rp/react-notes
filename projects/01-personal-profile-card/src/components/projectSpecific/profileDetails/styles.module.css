@@ -41,12 +41,14 @@
     font-size: 1.2rem;
     font-weight: 720;
     letter-spacing: -0.025em;
+    transition: color 180ms ease;
 }
 
 .sectionSigil {
     color: #A9A9A9;
     font-size: 1.4rem;
     text-shadow: 0 0 1.2rem rgba(141, 141, 141, 0.75);
+    transition: color 200ms ease, transform 220ms ease, text-shadow 200ms ease;
 }
 
 .bioText {
@@ -55,6 +57,7 @@
     color: #BABABA;
     font-size: 0.94rem;
     line-height: 1.8;
+    transition: color 180ms ease;
 }
 
 .disciplineList {
@@ -68,6 +71,8 @@
     align-items: center;
     gap: 0.75rem;
     padding-block: 0.8rem;
+    border-radius: 0.65rem;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
 .disciplineRow + .disciplineRow {
@@ -85,6 +90,11 @@
     color: #ADADAD;
     font-family: var(--font-mono);
     font-size: 0.65rem;
+    transition:
+        border-color 180ms ease,
+        background-color 180ms ease,
+        color 180ms ease,
+        transform 180ms ease;
 }
 
 .disciplineName {
@@ -137,6 +147,12 @@
     border: 1px solid rgba(162, 162, 162, 0.2);
     border-radius: 0.8rem;
     background: linear-gradient(145deg, rgba(35, 35, 35, 0.64), rgba(16, 16, 16, 0.72));
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        background 200ms ease,
+        box-shadow 200ms ease;
 }
 
 .focusNumber {
@@ -146,6 +162,7 @@
     font-family: var(--font-mono);
     font-size: 0.7rem;
     font-weight: 700;
+    transition: color 180ms ease;
 }
 
 .focusTitle {
@@ -159,6 +176,49 @@
     color: #A5A5A5;
     font-size: 0.69rem;
     line-height: 1.55;
+    transition: color 180ms ease;
+}
+
+@media (hover: hover) {
+    .bioSection:hover .sectionTitle,
+    .disciplinesSection:hover .sectionTitle,
+    .focusSection:hover .sectionTitle {
+        color: #FFFFFF;
+    }
+
+    .bioSection:hover .sectionSigil {
+        transform: rotate(18deg) scale(1.08);
+        color: #E3E3E3;
+        text-shadow: 0 0 1.5rem rgba(210, 210, 210, 0.8);
+    }
+
+    .bioSection:hover .bioText {
+        color: #D1D1D1;
+    }
+
+    .disciplineRow:hover {
+        transform: translateX(0.25rem);
+        background: rgba(255, 255, 255, 0.045);
+    }
+
+    .disciplineRow:hover .disciplineNumber {
+        transform: scale(1.04);
+        border-color: rgba(210, 210, 210, 0.62);
+        background: rgba(210, 210, 210, 0.12);
+        color: #F0F0F0;
+    }
+
+    .focusItem:hover {
+        transform: translateY(-0.2rem);
+        border-color: rgba(210, 210, 210, 0.48);
+        background: linear-gradient(145deg, rgba(58, 58, 58, 0.76), rgba(24, 24, 24, 0.88));
+        box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.26);
+    }
+
+    .focusItem:hover .focusNumber,
+    .focusItem:hover .focusDescription {
+        color: #D1D1D1;
+    }
 }
 
 @media (max-width: 60rem) {
@@ -201,7 +261,15 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .tool {
+    .tool,
+    .sectionTitle,
+    .sectionSigil,
+    .bioText,
+    .disciplineRow,
+    .disciplineNumber,
+    .focusItem,
+    .focusNumber,
+    .focusDescription {
         transition: none;
     }
 }
