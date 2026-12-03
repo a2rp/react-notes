@@ -31,3 +31,69 @@ export const websiteUrl = "https://www.ashishranjan.net/";
 export const profileLinks = [
     { label: "Explore my website", href: websiteUrl, primary: true },
 ];
+
+export const onlineLinks = [
+    {
+        label: "GitHub",
+        detail: "@a2rp",
+        href: "https://github.com/a2rp",
+        icon: "github",
+    },
+    {
+        label: "Public repositories",
+        detail: "Browse my projects",
+        href: "https://github.com/a2rp?tab=repositories",
+        icon: "repositories",
+    },
+    {
+        label: "LinkedIn",
+        detail: "Connect professionally",
+        href: "https://www.linkedin.com/in/aashishranjan",
+        icon: "linkedin",
+    },
+    {
+        label: "Facebook",
+        detail: "Follow along",
+        href: "https://www.facebook.com/theash.ashish/",
+        icon: "facebook",
+    },
+    {
+        label: "YouTube",
+        detail: "@ashishranjan-ashz",
+        href: "https://www.youtube.com/@ashishranjan-ashz",
+        icon: "youtube",
+    },
+    {
+        label: "CodePen",
+        detail: "@ash1198",
+        href: "https://codepen.io/ash1198",
+        icon: "codepen",
+    },
+    {
+        label: "Email",
+        detail: "ash.ranjan09@gmail.com",
+        href: "mailto:ash.ranjan09@gmail.com",
+        icon: "email",
+    },
+];
+
+export const supportLinks = [
+    {
+        label: "Support page",
+        detail: "Visit my support page",
+        href: "https://a2rp-donation-page.netlify.app/",
+        icon: "support",
+    },
+    {
+        label: "Buy Me a Coffee",
+        detail: "@a2rp",
+        href: "https://buymeacoffee.com/a2rp",
+        icon: "coffee",
+    },
+    {
+        label: "Patreon",
+        detail: "@a2rp",
+        href: "https://www.patreon.com/a2rp",
+        icon: "patreon",
+    },
+];

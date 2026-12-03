@@ -34,9 +34,11 @@
 
 .main {
     display: grid;
+    align-content: center;
     width: min(100%, 78rem);
     flex: 1;
-    place-items: center;
+    justify-items: center;
+    gap: clamp(1.25rem, 3vw, 2rem);
     margin-inline: auto;
     padding: clamp(1.25rem, 5vw, 4rem) var(--page-gutter);
 }
