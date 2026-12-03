@@ -146,7 +146,7 @@ const ProfileMenu = ({
 
                 <div className={styles.drawerBody}>
                     <section className={styles.profileCard} aria-label="Profile information">
-                        <img src="/profile.png" alt="" width="56" height="56" />
+                        <img src="/logo.png" alt="" width="56" height="56" />
                         <div>
                             <h3>{profile.name}</h3>
                             <p>{profile.title} <span aria-hidden="true">·</span> {profile.location}</p>
