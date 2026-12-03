@@ -15,6 +15,7 @@ A personal profile website presented as a monochrome, game-inspired player dossi
 - A short bio, developer disciplines, technologies, and work focus.
 - A dedicated profile-links area for social accounts, repositories, and email.
 - A support area with the support page, Buy Me a Coffee, and Patreon links.
+- An accessible slide-out menu with profile information, the portfolio and project source, and external social and support links.
 - React Icons for recognizable link symbols.
 - Reusable general components for the header and footer, with profile-specific components grouped separately.
 - CSS Modules for component-level styling, plus shared page styles.
@@ -32,6 +33,13 @@ This section records the visible copy used on the live page.
 
 - Project name: **Personal Profile Card**
 - Code link: **Code**
+
+### Slide-out menu
+
+- Menu heading: **Explore and connect**
+- Profile information: **Ashish Ranjan**, **Full-stack Developer**, **Bengaluru, India**
+- A short bio, portfolio website, and project source link.
+- The external links listed in **Profile and contact links** and **Support links**.
 
 ### Profile hero
 
@@ -141,7 +149,7 @@ npm.cmd run build
 ## Project structure
 
 ```text
-01-personal-profileCard/
+01-personal-profile-card/
 |-- index.html
 |-- public/
 |   |-- favicon.ico
@@ -158,7 +166,8 @@ npm.cmd run build
 |   |       |-- profileCard/
 |   |       |-- profileConnections/
 |   |       |-- profileDetails/
-|   |       `-- profileHero/
+|   |       |-- profileHero/
+|   |       `-- profileMenu/
 |   |-- data/
 |   |   `-- profile.js
 |   |-- App.jsx
@@ -177,6 +186,7 @@ npm.cmd run build
 - **Hero artwork and identity:** `src/components/projectSpecific/profileHero/`
 - **Bio, disciplines, and work focus:** `src/components/projectSpecific/profileDetails/`
 - **Social, contact, and support links:** `src/components/projectSpecific/profileConnections/`
+- **Slide-out menu content and behavior:** `src/components/projectSpecific/profileMenu/`
 - **Reusable site header and footer:** `src/components/general/header/` and `src/components/general/footer/`
 - **Global reset and design tokens:** `src/index.css`
 - **Page layout:** `src/App.module.css`

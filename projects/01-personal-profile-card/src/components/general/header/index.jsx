@@ -1,13 +1,16 @@
-import { useState } from "react";
 import styles from "./styled.module.css";
 import { FaGithub } from "react-icons/fa";
 import { FiMenu, FiX } from "react-icons/fi";
 
-const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
+const Header = ({
+    name = "Personal Profile",
+    logoSrc,
+    repositoryUrl,
+    isMenuOpen = false,
+    menuButtonRef,
+    onMenuToggle,
+}) => {
     const brandMark = name.trim().charAt(0).toUpperCase() || "P";
-    const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-    const closeMenu = () => setIsMenuOpen(false);
 
     return (
         <header className={styles.header} id="top">
@@ -29,14 +32,8 @@ const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
                     <span className={styles.brandName}>{name}</span>
                 </a>
 
-                {repositoryUrl && (
-                    <nav
-                        className={styles.navigation}
-                        aria-label="Project links"
-                        onKeyDown={(event) => {
-                            if (event.key === "Escape") closeMenu();
-                        }}
-                    >
+                <nav className={styles.navigation} aria-label="Project actions">
+                    {repositoryUrl && (
                         <a
                             className={styles.navLink}
                             href={repositoryUrl}
@@ -47,32 +44,23 @@ const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
                             <FaGithub className={styles.githubIcon} aria-hidden="true" />
                             <span>Code</span>
                         </a>
-                        <div className={styles.menuWrapper}>
-                            <button
-                                className={styles.menuButton}
-                                type="button"
-                                aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-                                aria-expanded={isMenuOpen}
-                                aria-controls="site-navigation-menu"
-                                onClick={() => setIsMenuOpen((open) => !open)}
-                            >
-                                {isMenuOpen ? (
-                                    <FiX aria-hidden="true" />
-                                ) : (
-                                    <FiMenu aria-hidden="true" />
-                                )}
-                            </button>
-                            {isMenuOpen && (
-                                <div className={styles.menuPanel} id="site-navigation-menu">
-                                    <p className={styles.menuEyebrow}>NAVIGATE</p>
-                                    <a href="#about" onClick={closeMenu}>About</a>
-                                    <a href="#skills" onClick={closeMenu}>Skills</a>
-                                    <a href="#connections-title" onClick={closeMenu}>Find me online</a>
-                                </div>
-                            )}
-                        </div>
-                    </nav>
-                )}
+                    )}
+                    <button
+                        ref={menuButtonRef}
+                        className={styles.menuButton}
+                        type="button"
+                        aria-label={isMenuOpen ? "Close profile menu" : "Open profile menu"}
+                        aria-expanded={isMenuOpen}
+                        aria-controls="profile-menu-drawer"
+                        onClick={onMenuToggle}
+                    >
+                        {isMenuOpen ? (
+                            <FiX aria-hidden="true" />
+                        ) : (
+                            <FiMenu aria-hidden="true" />
+                        )}
+                    </button>
+                </nav>
             </div>
         </header>
     );
