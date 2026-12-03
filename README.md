@@ -102,7 +102,7 @@ This setup is for learning the basics. For a production application, React recom
 
 ## How the lessons are designed
 
-Each lesson will focus on a practical outcome and include the context needed to understand that lesson. A lesson should:
+Each lesson focuses on a practical outcome and includes the context needed to understand it. A lesson should:
 
 - State the problem and explain why the React idea is useful.
 - Define new words before depending on them.
@@ -125,6 +125,6 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 ## Repository structure and current status
 
 - README.md explains the course, its learning path, and how to study it.
-- chapters/ contains one folder per lesson. Each chapter keeps its notes.md and related hands-on work together in a projects/ folder.
+- chapters/ contains one folder per lesson. Each chapter has a notes.md file and a projects/ folder reserved for related hands-on work.
 
-The first fifty-seven chapters are ready. For example, `chapters/001-react-introduction-and-first-app/` contains that lesson's `notes.md` and `projects/` folder. Add future lessons in learning order using the same structure, and keep each lesson's practice projects inside its own `projects/` folder.
+Fifty-seven lesson notes are currently included. For example, `chapters/001-react-introduction-and-first-app/` contains that lesson's `notes.md` and a `projects/` folder for its practice work. Add future chapters in learning order using the same structure, and place each lesson's projects inside its own folder.
