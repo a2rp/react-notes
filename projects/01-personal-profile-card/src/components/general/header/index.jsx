@@ -1,12 +1,6 @@
 import styles from "./styled.module.css";
 
-const navigationLinks = [
-    { label: "About", href: "#about" },
-    { label: "Skills", href: "#skills" },
-    { label: "Contact", href: "#contact" },
-];
-
-const Header = ({ name = "Personal Profile", logoSrc }) => {
+const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
     const brandMark = name.trim().charAt(0).toUpperCase() || "P";
 
     return (
@@ -29,13 +23,18 @@ const Header = ({ name = "Personal Profile", logoSrc }) => {
                     <span className={styles.brandName}>{name}</span>
                 </a>
 
-                <nav className={styles.navigation} aria-label="Main navigation">
-                    {navigationLinks.map(({ label, href }) => (
-                        <a className={styles.navLink} href={href} key={href}>
-                            {label}
+                {repositoryUrl && (
+                    <nav className={styles.navigation} aria-label="Project links">
+                        <a
+                            className={styles.navLink}
+                            href={repositoryUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            GitHub repository <span aria-hidden="true">{"\u2197"}</span>
                         </a>
-                    ))}
-                </nav>
+                    </nav>
+                )}
             </div>
         </header>
     );
