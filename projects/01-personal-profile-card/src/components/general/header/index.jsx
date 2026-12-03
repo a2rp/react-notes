@@ -35,9 +35,6 @@ const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
                         >
                             <FaGithub className={styles.githubIcon} aria-hidden="true" />
                             <span>Code</span>
-                            <span className={styles.externalIcon} aria-hidden="true">
-                                {"\u2197"}
-                            </span>
                         </a>
                     </nav>
                 )}
