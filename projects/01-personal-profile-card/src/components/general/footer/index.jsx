@@ -7,7 +7,7 @@ const Footer = ({ name = "Your Name" }) => {
         <footer className={styles.footer} id="contact">
             <div className={styles.inner}>
                 <p className={styles.copyright}>
-                    © {currentYear} {name}. Built with React.
+                    © {currentYear} {name}. All rights reserved.
                 </p>
                 <a className={styles.backToTop} href="#top">
                     Back to top <span aria-hidden="true">↑</span>
