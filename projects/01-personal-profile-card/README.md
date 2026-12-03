@@ -1,121 +1,206 @@
 # 01 - Personal Profile Card
 
-Build a simple, responsive profile page with React. The page introduces one person through an avatar, name, role, short bio, skills, and useful links.
+A personal profile website presented as a monochrome, game-inspired player dossier. It introduces Ashish Ranjan, summarizes his work and skills, and brings portfolio, social, contact, and support links together in one responsive React page.
 
-This project gives you a small first feature to build while you learn how a React app starts, how a component returns JSX, and how JSX values become visible in the browser.
+**Live website:** [01-personal-profile-card.vercel.app](https://01-personal-profile-card.vercel.app/)
 
-## Project goal
+**Project source:** [View this project on GitHub](https://github.com/a2rp/reactjs/tree/main/projects/01-personal-profile-card)
 
-Replace the starter screen with one clear profile card. Keep the first version focused on presenting information. It does not need an API, routing, or interactive state.
+**Portfolio:** [ashishranjan.net](https://www.ashishranjan.net/)
 
-The finished page should include:
+## What the project includes
 
-- A person's name and role.
-- A short introduction and location.
-- An avatar with meaningful alternative text.
-- A small list of skills or interests.
-- Working links to relevant profiles or contact details.
-- A layout that remains readable on a phone and a desktop.
+- A responsive profile page with a dark black, white, and gray visual theme.
+- A game-inspired hero panel with profile artwork, name, role, and location.
+- A short bio, developer disciplines, technologies, and work focus.
+- A dedicated profile-links area for social accounts, repositories, and email.
+- A support area with the support page, Buy Me a Coffee, and Patreon links.
+- React Icons for recognizable link symbols.
+- Reusable general components for the header and footer, with profile-specific components grouped separately.
+- CSS Modules for component-level styling, plus shared page styles.
+- Keyboard-visible focus styling, semantic sections, descriptive link names, and reduced-motion support.
+- Favicon, logo, profile artwork, background scene, and social-sharing preview image in `public/`.
+- Page title, description, Open Graph metadata, and Twitter card metadata for browser tabs and link previews.
 
-Use sample details or your own details. Do not publish private contact information unless you intend to share it.
+The page is a frontend-only profile. It does not need a server, database, API, sign-in, or React Router. External profile and support links open their destinations in a new tab. The email link opens the visitor's email app.
 
-## What you will practice
+## Website content
 
-- Trace how `index.html`, `src/main.jsx`, and `src/App.jsx` connect.
-- Write a function component and return its UI.
-- Use JSX to combine headings, text, images, and links.
-- Insert JavaScript values into JSX with braces.
-- Set common JSX attributes such as `className`, `src`, `alt`, and `href`.
-- Group sibling elements with a React Fragment when needed.
-- Use semantic HTML and CSS to create a responsive layout.
+This section records the visible copy used on the live page.
 
-## Requirements
+### Header
 
-- Node.js and npm installed on your computer.
-- Basic familiarity with JavaScript, HTML, and CSS.
-- A terminal and a code editor.
+- Project name: **Personal Profile Card**
+- Code link: **Code**
 
-## Run the project
+### Profile hero
 
-Open a terminal in this folder and install the dependencies:
+- **A2RP / PLAYER FILE**
+- **NO. 001**
+- **CRAFT / BUILD / REPEAT**
+- **WEB SYSTEMS / FULL-STACK**
+- **Ashish Ranjan**
+- **Full-stack Developer**
+- **Bengaluru, India**
+- Main action: **Explore my website**
+
+### Profile details
+
+**01 / FIELD NOTES - Player bio**
+
+> I build practical web experiences with React and create secure APIs with Node.js, Express, and MongoDB.
+
+**02 / EQUIPPED SKILLS - Developer disciplines**
+
+| Discipline | Technologies |
+| --- | --- |
+| Frontend | React, JavaScript |
+| Backend | Node.js, Express |
+| Data | MongoDB |
+
+**03 / ACTIVE QUESTS - What I build**
+
+- **Web experiences:** Responsive React interfaces designed for real people and screens.
+- **Reliable APIs:** Useful backend services with clear routes and secure data flows.
+
+### Profile and contact links
+
+Section heading: **BEYOND THE PROFILE - Find me online**
+
+Supporting text: **Follow my work, get in touch, or support what I build.**
+
+| Link | Supporting text | Destination |
+| --- | --- | --- |
+| GitHub | @a2rp | [github.com/a2rp](https://github.com/a2rp) |
+| Public repositories | Browse my projects | [Browse repositories](https://github.com/a2rp?tab=repositories) |
+| LinkedIn | Connect professionally | [linkedin.com/in/aashishranjan](https://www.linkedin.com/in/aashishranjan) |
+| Facebook | Follow along | [facebook.com/theash.ashish](https://www.facebook.com/theash.ashish/) |
+| YouTube | @ashishranjan-ashz | [youtube.com/@ashishranjan-ashz](https://www.youtube.com/@ashishranjan-ashz) |
+| CodePen | @ash1198 | [codepen.io/ash1198](https://codepen.io/ash1198) |
+| Email | ash.ranjan09@gmail.com | [Send an email](mailto:ash.ranjan09@gmail.com) |
+
+### Support links
+
+Section heading: **Support my work**
+
+Supporting text: **Every bit of encouragement helps me keep creating.**
+
+| Option | Supporting text | Destination |
+| --- | --- | --- |
+| Support page | Visit my support page | [a2rp-donation-page.netlify.app](https://a2rp-donation-page.netlify.app/) |
+| Buy Me a Coffee | @a2rp | [buymeacoffee.com/a2rp](https://buymeacoffee.com/a2rp) |
+| Patreon | @a2rp | [patreon.com/a2rp](https://www.patreon.com/a2rp) |
+
+### Footer
+
+- **&copy; [current year] Ashish Ranjan. All rights reserved.**
+- **Developed by Ashish Ranjan**, linked to [ashishranjan.net](https://www.ashishranjan.net/).
+
+## Technology
+
+- [React](https://react.dev/) for the user interface.
+- [Vite](https://vite.dev/) for local development and production builds.
+- JavaScript with JSX for components and page data.
+- CSS Modules for isolated component styles.
+- [React Icons](https://react-icons.github.io/react-icons/) for social and support icons.
+
+## Run locally
+
+You need Node.js and npm installed. Open a terminal in this project folder and install the dependencies:
 
 ```powershell
 npm.cmd install
 ```
 
-Start the development server:
+Start the Vite development server:
 
 ```powershell
 npm.cmd run dev
 ```
 
-Open the local address printed in the terminal. Keep the server running while you work. When you save a file, Vite refreshes the page so you can check your changes. Press `Ctrl+C` in the terminal to stop the server.
+Open the local URL printed in the terminal. Vite updates the page when you save changes. Stop the server with `Ctrl+C`.
 
-If your terminal accepts `npm` directly, you can use `npm` instead of `npm.cmd` in these commands.
+If your shell supports `npm` directly, you can use `npm` instead of `npm.cmd`.
 
-## Project files
+## Available commands
 
-```text
-index.html              Browser page and mount element
-src/
-  main.jsx              Connects React to the browser page
-  App.jsx               Main profile page component
-  App.css               Styles for the profile page
-  index.css             Page-wide styles and defaults
-  assets/               Images and other imported assets
-vite.config.js          Vite development and build settings
-```
+| Command | Purpose |
+| --- | --- |
+| `npm.cmd run dev` | Start the local development server. |
+| `npm.cmd run lint` | Check the source with ESLint. |
+| `npm.cmd run build` | Create the optimized production build in `dist/`. |
+| `npm.cmd run preview` | Serve the production build locally for a final check. Run the build first. |
 
-Start with `src/main.jsx` to see where React renders the app. Build the profile in `src/App.jsx`, add component-specific styling in `src/App.css`, and use `src/index.css` for page-wide defaults.
-
-## Build it step by step
-
-1. Run the starter app and identify the browser mount element in `index.html`.
-2. Follow the imports in `src/main.jsx` to find the `App` component.
-3. Remove the starter screen and create a meaningful page heading.
-4. Add the avatar, name, role, bio, location, skills, and links.
-5. Give the image useful `alt` text. Use link text that explains where each link goes.
-6. Style the content as a profile card. Start with a narrow screen, then add wider-screen layout rules if they improve the page.
-7. Resize the browser and use the keyboard to check the finished page.
-
-Keep each step small. Save the file and confirm the result before adding the next part.
-
-## Check your work
-
-- The browser shows the profile instead of the Vite starter content.
-- The page has one clear main heading and a sensible reading order.
-- The avatar loads and has appropriate alternative text.
-- Each link opens the intended destination.
-- You can reach links by keyboard and see which one has focus.
-- Text and controls remain readable at a narrow screen width.
-- The browser console has no errors.
-
-Run the project checks from this folder:
+Before publishing changes, run:
 
 ```powershell
 npm.cmd run lint
 npm.cmd run build
 ```
 
-The build command should finish successfully and create production files in `dist/`.
+## Project structure
 
-## Practice ideas
+```text
+01-personal-profile-card/
+|-- index.html
+|-- public/
+|   |-- favicon.ico
+|   |-- game-scene.svg
+|   |-- logo.png
+|   |-- preview.png
+|   `-- profile.png
+|-- src/
+|   |-- components/
+|   |   |-- general/
+|   |   |   |-- footer/
+|   |   |   `-- header/
+|   |   `-- project-specific/
+|   |       `-- profile/
+|   |           |-- profile-card/
+|   |           |-- profile-connections/
+|   |           |-- profile-details/
+|   |           `-- profile-hero/
+|   |-- data/
+|   |   `-- profile.js
+|   |-- App.jsx
+|   |-- App.module.css
+|   |-- index.css
+|   `-- main.jsx
+|-- package.json
+`-- vite.config.js
+```
 
-- Change the profile details and avatar without changing the layout.
-- Add one more skill or interest using another list item.
-- Try a different card alignment or color palette.
-- Make the links look like buttons while keeping them as links.
-- Temporarily remove the image or a link and decide what fallback would keep the page understandable.
+### Where to make changes
 
-## Completion checklist
+- **Profile copy, skills, and destinations:** `src/data/profile.js`
+- **Page composition:** `src/App.jsx`
+- **Profile card composition:** `src/components/project-specific/profile/profile-card/`
+- **Hero artwork and identity:** `src/components/project-specific/profile/profile-hero/`
+- **Bio, disciplines, and work focus:** `src/components/project-specific/profile/profile-details/`
+- **Social, contact, and support links:** `src/components/project-specific/profile/profile-connections/`
+- **Reusable site header and footer:** `src/components/general/header/` and `src/components/general/footer/`
+- **Global reset and design tokens:** `src/index.css`
+- **Page layout:** `src/App.module.css`
+- **Browser title, description, favicon, and sharing metadata:** `index.html`
+- **Images and static artwork:** `public/`
 
-- [ ] The starter screen has been replaced with the profile page.
-- [ ] The page includes all of the required profile details.
-- [ ] JSX attributes and JavaScript expressions are used correctly.
-- [ ] The layout works on a phone and a desktop.
-- [ ] Images and links have been checked for accessibility and usability.
-- [ ] Lint and production build both pass.
+Each component folder keeps its JSX entry point and, when needed, its CSS Module together. General site components stay separate from components created specifically for this profile project.
 
-## Next project
+## Accessibility and responsive behavior
 
-After this page works, continue with **02 - Recipe Card Gallery**. That project builds on this start by creating reusable components and passing data through props.
+- The page uses semantic landmarks and headings to give its content a clear reading order.
+- Interactive links remain real anchors, work with the keyboard, and show a visible focus state.
+- Icons are decorative because each link already has a readable text label.
+- External links use safe `rel` attributes when opened in a new tab.
+- Layouts adapt to narrow and wide screens, and non-essential motion respects the reduced-motion setting.
+- The profile artwork has alternative text. Update it if the image changes.
+
+## Customizing the profile
+
+1. Edit the person, location, and bio in `src/data/profile.js`.
+2. Update the `disciplines` and `buildFocus` arrays to reflect the skills and work to present.
+3. Change the profile and support URLs in `onlineLinks` and `supportLinks` in the same file.
+4. Replace the files in `public/` if you want different profile artwork, logo, favicon, or social preview image. Keep the filenames in sync with the references in the app and `index.html`.
+5. Run the app locally and check every link, image, and responsive layout before publishing.
+
+Only publish contact details and profile links that are intended to be public.
