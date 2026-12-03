@@ -14,8 +14,7 @@ A personal profile website presented as a monochrome, game-inspired player dossi
 - A game-inspired hero panel with profile artwork, name, role, and location.
 - Subtle hover feedback for the profile artwork, identity details, skills, and focus cards.
 - A short bio, developer disciplines, technologies, and work focus.
-- A dedicated profile-links area for social accounts, repositories, and email.
-- A support area with the support page, Buy Me a Coffee, and Patreon links.
+- A compact, icon-only row of portfolio, social, contact, and support links at the lower-left of the hero.
 - An accessible slide-out menu with profile information, the portfolio and project source, and external social and support links.
 - React Icons for recognizable link symbols.
 - Reusable general components for the header and footer, with profile-specific components grouped separately.
@@ -44,14 +43,14 @@ This section records the visible copy used on the live page.
 
 ### Profile hero
 
-- **A2RP / PLAYER FILE**
+- **Ashish Ranjan**
 - **NO. 001**
 - **CRAFT / BUILD / REPEAT**
 - **WEB SYSTEMS / FULL-STACK**
 - **Ashish Ranjan**
 - **Full-stack Developer**
 - **Bengaluru, India**
-- Main action: **Explore my website**
+- Icon-only links: portfolio, GitHub, public repositories, LinkedIn, Facebook, YouTube, CodePen, email, support page, Buy Me a Coffee, and Patreon.
 
 ### Profile details
 
@@ -74,14 +73,11 @@ This section records the visible copy used on the live page.
 
 ### Profile and contact links
 
-Section heading: **BEYOND THE PROFILE - Find me online**
-
-Supporting text: **Follow my work, get in touch, or support what I build.**
+These destinations appear as icon-only links at the lower-left of the hero and as labeled links in the slide-out menu.
 
 | Link | Supporting text | Destination |
 | --- | --- | --- |
 | GitHub | @a2rp | [github.com/a2rp](https://github.com/a2rp) |
-| Public repositories | Browse my projects | [Browse repositories](https://github.com/a2rp?tab=repositories) |
 | LinkedIn | Connect professionally | [linkedin.com/in/aashishranjan](https://www.linkedin.com/in/aashishranjan) |
 | Facebook | Follow along | [facebook.com/theash.ashish](https://www.facebook.com/theash.ashish/) |
 | YouTube | @ashishranjan-ashz | [youtube.com/@ashishranjan-ashz](https://www.youtube.com/@ashishranjan-ashz) |
@@ -90,9 +86,7 @@ Supporting text: **Follow my work, get in touch, or support what I build.**
 
 ### Support links
 
-Section heading: **Support my work**
-
-Supporting text: **Every bit of encouragement helps me keep creating.**
+These destinations appear as icon-only links in the hero and as labeled links under **Support my work** in the slide-out menu.
 
 | Option | Supporting text | Destination |
 | --- | --- | --- |
@@ -165,7 +159,6 @@ npm.cmd run build
 |   |   |   `-- header/
 |   |   `-- projectSpecific/
 |   |       |-- profileCard/
-|   |       |-- profileConnections/
 |   |       |-- profileDetails/
 |   |       |-- profileHero/
 |   |       `-- profileMenu/
@@ -186,7 +179,7 @@ npm.cmd run build
 - **Profile card composition:** `src/components/projectSpecific/profileCard/`
 - **Hero artwork and identity:** `src/components/projectSpecific/profileHero/`
 - **Bio, disciplines, and work focus:** `src/components/projectSpecific/profileDetails/`
-- **Social, contact, and support links:** `src/components/projectSpecific/profileConnections/`
+- **Profile and support links:** `src/data/profile.js` and `src/components/projectSpecific/profileHero/`
 - **Slide-out menu content and behavior:** `src/components/projectSpecific/profileMenu/`
 - **Reusable site header and footer:** `src/components/general/header/` and `src/components/general/footer/`
 - **Global reset and design tokens:** `src/index.css`
@@ -200,7 +193,7 @@ Each component folder keeps its JSX entry point and, when needed, its CSS Module
 
 - The page uses semantic landmarks and headings to give its content a clear reading order.
 - Interactive links remain real anchors, work with the keyboard, and show a visible focus state.
-- Icons are decorative because each link already has a readable text label.
+- Icon-only links have descriptive accessible names and visible keyboard focus; their icon glyphs are hidden from assistive technology.
 - External links use safe `rel` attributes when opened in a new tab.
 - Layouts adapt to narrow and wide screens, and non-essential motion respects the reduced-motion setting.
 - The profile artwork has alternative text. Update it if the image changes.

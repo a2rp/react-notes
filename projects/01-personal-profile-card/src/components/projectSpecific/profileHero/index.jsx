@@ -1,4 +1,28 @@
 import styles from "./styles.module.css";
+import {
+    FaCodepen,
+    FaEnvelope,
+    FaFacebookF,
+    FaGithub,
+    FaGlobe,
+    FaHeart,
+    FaLinkedinIn,
+    FaYoutube,
+} from "react-icons/fa";
+import { SiBuymeacoffee, SiPatreon } from "react-icons/si";
+
+const linkIcons = {
+    website: FaGlobe,
+    github: FaGithub,
+    linkedin: FaLinkedinIn,
+    facebook: FaFacebookF,
+    youtube: FaYoutube,
+    codepen: FaCodepen,
+    email: FaEnvelope,
+    support: FaHeart,
+    coffee: SiBuymeacoffee,
+    patreon: SiPatreon,
+};
 
 const ProfileHero = ({ player, links }) => {
     return (
@@ -38,19 +62,25 @@ const ProfileHero = ({ player, links }) => {
                 </p>
             </div>
 
-            <nav className={styles.profileLinks} aria-label="Profile links">
-                {links.map(({ label, href, primary }) => (
-                    <a
-                        className={primary ? styles.primaryLink : styles.secondaryLink}
-                        href={href}
-                        key={href}
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        <span>{label}</span>
-                        <span aria-hidden="true">{"\u2197"}</span>
-                    </a>
-                ))}
+            <nav className={styles.socialLinks} aria-label="Profile and support links">
+                {links.map(({ label, detail, href, icon }) => {
+                    const Icon = linkIcons[icon];
+                    const isEmail = href.startsWith("mailto:");
+
+                    return (
+                        <a
+                            className={styles.socialLink}
+                            href={href}
+                            key={href}
+                            aria-label={`${label}${detail ? `, ${detail}` : ""}`}
+                            title={label}
+                            target={isEmail ? undefined : "_blank"}
+                            rel={isEmail ? undefined : "noreferrer"}
+                        >
+                            <Icon aria-hidden="true" focusable="false" />
+                        </a>
+                    );
+                })}
             </nav>
         </section>
     );

@@ -2,7 +2,6 @@ import { useCallback, useRef, useState } from "react";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
 import ProfileCard from "./components/projectSpecific/profileCard";
-import ProfileConnections from "./components/projectSpecific/profileConnections";
 import ProfileMenu from "./components/projectSpecific/profileMenu";
 import {
     onlineLinks,
@@ -41,7 +40,6 @@ const App = () => {
             />
             <main className={styles.main}>
                 <ProfileCard />
-                <ProfileConnections />
             </main>
             <Footer name={player.name} websiteUrl={websiteUrl} />
         </div>
