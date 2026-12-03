@@ -1,4 +1,4 @@
-import { buildFocus, disciplines, player, profileLinks } from "../../data/profile";
+import { buildFocus, disciplines, player, profileLinks } from "../../../data/profile";
 import styles from "./Profile.module.css";
 import ProfileDetails from "./ProfileDetails";
 import ProfileHero from "./ProfileHero";
