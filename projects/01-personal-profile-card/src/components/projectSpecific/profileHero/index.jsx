@@ -7,7 +7,7 @@ const ProfileHero = ({ player, links }) => {
             <div className={styles.sceneVeil} aria-hidden="true" />
 
             <div className={styles.sceneTopline}>
-                <span className={styles.fileLabel}>A2RP / PLAYER FILE</span>
+                <span className={styles.fileLabel}>Ashish Ranjan</span>
                 <span className={styles.fileNumber}>NO. 001</span>
             </div>
 
