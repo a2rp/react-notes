@@ -1,7 +1,7 @@
-import { buildFocus, disciplines, player, profileLinks } from "../../../../data/profile";
+import { buildFocus, disciplines, player, profileLinks } from "../../../data/profile";
 import styles from "./styles.module.css";
-import ProfileDetails from "../profile-details";
-import ProfileHero from "../profile-hero";
+import ProfileDetails from "../profileDetails";
+import ProfileHero from "../profileHero";
 
 const ProfileCard = () => {
     return (

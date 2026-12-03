@@ -141,7 +141,7 @@ npm.cmd run build
 ## Project structure
 
 ```text
-01-personal-profile-card/
+01-personal-profileCard/
 |-- index.html
 |-- public/
 |   |-- favicon.ico
@@ -154,12 +154,11 @@ npm.cmd run build
 |   |   |-- general/
 |   |   |   |-- footer/
 |   |   |   `-- header/
-|   |   `-- project-specific/
-|   |       `-- profile/
-|   |           |-- profile-card/
-|   |           |-- profile-connections/
-|   |           |-- profile-details/
-|   |           `-- profile-hero/
+|   |   `-- projectSpecific/
+|   |       |-- profileCard/
+|   |       |-- profileConnections/
+|   |       |-- profileDetails/
+|   |       `-- profileHero/
 |   |-- data/
 |   |   `-- profile.js
 |   |-- App.jsx
@@ -174,10 +173,10 @@ npm.cmd run build
 
 - **Profile copy, skills, and destinations:** `src/data/profile.js`
 - **Page composition:** `src/App.jsx`
-- **Profile card composition:** `src/components/project-specific/profile/profile-card/`
-- **Hero artwork and identity:** `src/components/project-specific/profile/profile-hero/`
-- **Bio, disciplines, and work focus:** `src/components/project-specific/profile/profile-details/`
-- **Social, contact, and support links:** `src/components/project-specific/profile/profile-connections/`
+- **Profile card composition:** `src/components/projectSpecific/profileCard/`
+- **Hero artwork and identity:** `src/components/projectSpecific/profileHero/`
+- **Bio, disciplines, and work focus:** `src/components/projectSpecific/profileDetails/`
+- **Social, contact, and support links:** `src/components/projectSpecific/profileConnections/`
 - **Reusable site header and footer:** `src/components/general/header/` and `src/components/general/footer/`
 - **Global reset and design tokens:** `src/index.css`
 - **Page layout:** `src/App.module.css`

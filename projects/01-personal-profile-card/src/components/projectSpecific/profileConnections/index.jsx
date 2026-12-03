@@ -9,7 +9,7 @@ import {
     FaYoutube,
 } from "react-icons/fa";
 import { SiBuymeacoffee, SiPatreon } from "react-icons/si";
-import { onlineLinks, supportLinks } from "../../../../data/profile";
+import { onlineLinks, supportLinks } from "../../../data/profile";
 import styles from "./styles.module.css";
 
 const icons = {
