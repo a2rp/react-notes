@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
   <defs>
     <linearGradient id="sky" x1="450" y1="0" x2="450" y2="1200" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#10111E"/>
-      <stop offset=".38" stop-color="#24203E"/>
-      <stop offset=".72" stop-color="#211532"/>
-      <stop offset="1" stop-color="#090A11"/>
+      <stop stop-color="#121212"/>
+      <stop offset=".38" stop-color="#232323"/>
+      <stop offset=".72" stop-color="#1A1A1A"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
     </linearGradient>
     <radialGradient id="moonlight" cx="0" cy="0" r="1" gradientTransform="matrix(0 424 -376 0 624 388)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#A966E8" stop-opacity=".55"/>
-      <stop offset=".47" stop-color="#604082" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#261A39" stop-opacity="0"/>
+      <stop stop-color="#7E7E7E" stop-opacity=".55"/>
+      <stop offset=".47" stop-color="#4C4C4C" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1F1F1F" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="moon" x1="564" y1="169" x2="751" y2="431" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#E6CBFF" stop-opacity=".94"/>
-      <stop offset="1" stop-color="#916BC1" stop-opacity=".36"/>
+      <stop stop-color="#D4D4D4" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#797979" stop-opacity=".36"/>
     </linearGradient>
     <linearGradient id="mountainFar" x1="450" y1="480" x2="450" y2="875" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#44365D"/>
-      <stop offset="1" stop-color="#161323"/>
+      <stop stop-color="#3C3C3C"/>
+      <stop offset="1" stop-color="#151515"/>
     </linearGradient>
     <linearGradient id="mountainNear" x1="450" y1="674" x2="450" y2="1154" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#282035"/>
-      <stop offset="1" stop-color="#0B0C13"/>
+      <stop stop-color="#232323"/>
+      <stop offset="1" stop-color="#0C0C0C"/>
     </linearGradient>
     <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#E8B5FF"/>
-      <stop offset="1" stop-color="#9B51D4" stop-opacity=".25"/>
+      <stop stop-color="#C5C5C5"/>
+      <stop offset="1" stop-color="#6A6A6A" stop-opacity=".25"/>
     </linearGradient>
   </defs>
   <path fill="url(#sky)" d="M0 0h900v1200H0z"/>
   <path fill="url(#moonlight)" d="M0 0h900v1200H0z"/>
 
-  <g fill="#E5D8FF">
+  <g fill="#DEDEDE">
     <circle cx="105" cy="112" r="1.6" opacity=".8"/><circle cx="221" cy="202" r="1.2" opacity=".65"/>
     <circle cx="334" cy="94" r="1.8" opacity=".8"/><circle cx="445" cy="158" r="1.1" opacity=".7"/>
     <circle cx="793" cy="122" r="1.5" opacity=".75"/><circle cx="738" cy="221" r="1.2" opacity=".65"/>
@@ -39,15 +39,15 @@
     <circle cx="838" cy="358" r="1.7" opacity=".7"/><circle cx="770" cy="490" r="1.2" opacity=".75"/>
     <circle cx="117" cy="548" r="1.4" opacity=".55"/><circle cx="291" cy="472" r="1" opacity=".65"/>
   </g>
-  <path stroke="#C89BFA" stroke-opacity=".18" d="m105 112 116 90 113-108 111 64 169-20 124-16"/>
+  <path stroke="#ABABAB" stroke-opacity=".18" d="m105 112 116 90 113-108 111 64 169-20 124-16"/>
   <circle cx="624" cy="330" r="141" fill="url(#moon)" opacity=".72"/>
-  <circle cx="624" cy="330" r="155" stroke="#DFC4FF" stroke-opacity=".15"/>
-  <circle cx="624" cy="330" r="174" stroke="#D38AFF" stroke-opacity=".1" stroke-dasharray="3 12"/>
+  <circle cx="624" cy="330" r="155" stroke="#CECECE" stroke-opacity=".15"/>
+  <circle cx="624" cy="330" r="174" stroke="#A2A2A2" stroke-opacity=".1" stroke-dasharray="3 12"/>
 
   <path fill="url(#mountainFar)" d="m0 600 105-117 54 62 107-156 64 97 116-137 84 106 90-127 75 93 77-83 128 143v419H0V600Z"/>
-  <path fill="#211B32" d="m0 638 115-78 60 47 97-104 57 58 113-91 69 82 94-99 62 64 93-64 140 89v319H0V638Z" opacity=".8"/>
+  <path fill="#1E1E1E" d="m0 638 115-78 60 47 97-104 57 58 113-91 69 82 94-99 62 64 93-64 140 89v319H0V638Z" opacity=".8"/>
 
-  <g fill="#100F1B" stroke="#85719F" stroke-opacity=".42" stroke-width="3">
+  <g fill="#101010" stroke="#797979" stroke-opacity=".42" stroke-width="3">
     <path d="M642 577V424l33-48 34 48v153h-67Z"/>
     <path d="M687 575V339l43-68 44 68v236h-87Z"/>
     <path d="M758 578V409l35-54 36 54v169h-71Z"/>
@@ -59,16 +59,16 @@
   </g>
 
   <path fill="url(#mountainNear)" d="m0 762 87-54 51 34 111-144 55 83 81-52 82 91 69-91 43 47 75-74 69 64 77-29v563H0V762Z"/>
-  <path stroke="#B477DC" stroke-opacity=".3" stroke-width="2" d="m0 762 87-54 51 34 111-144 55 83 81-52 82 91 69-91 43 47 75-74 69 64 77-29"/>
-  <path fill="#0B0C13" d="m0 963 119-51 58 38 100-83 61 55 103-61 97 75 108-105 68 48 90-24 96 47v298H0V963Z"/>
-  <path stroke="#7F5E9F" stroke-opacity=".24" d="m0 963 119-51 58 38 100-83 61 55 103-61 97 75 108-105 68 48 90-24 96 47"/>
+  <path stroke="#8B8B8B" stroke-opacity=".3" stroke-width="2" d="m0 762 87-54 51 34 111-144 55 83 81-52 82 91 69-91 43 47 75-74 69 64 77-29"/>
+  <path fill="#0C0C0C" d="m0 963 119-51 58 38 100-83 61 55 103-61 97 75 108-105 68 48 90-24 96 47v298H0V963Z"/>
+  <path stroke="#6A6A6A" stroke-opacity=".24" d="m0 963 119-51 58 38 100-83 61 55 103-61 97 75 108-105 68 48 90-24 96 47"/>
 
-  <g stroke="#B27BE1" stroke-opacity=".23">
+  <g stroke="#8E8E8E" stroke-opacity=".23">
     <path d="M68 818v118M80 810v109M92 803v99M104 798v98"/>
     <path d="M817 763v98M829 760v106M841 756v92"/>
     <path d="M0 1052h170M730 1084h170"/>
   </g>
-  <g fill="#EDB578" opacity=".75">
+  <g fill="#BDBDBD" opacity=".75">
     <circle cx="130" cy="889" r="2"/><circle cx="143" cy="894" r="1.5"/><circle cx="763" cy="918" r="2"/>
     <circle cx="779" cy="924" r="1.5"/><circle cx="284" cy="1043" r="1.5"/><circle cx="605" cy="1001" r="1.7"/>
   </g>

@@ -8,17 +8,17 @@
     overflow: hidden;
     padding: clamp(1.25rem, 5vw, 4rem) var(--page-gutter);
     background:
-        radial-gradient(ellipse at 16% 18%, rgba(168, 68, 255, 0.12), transparent 34%),
-        radial-gradient(ellipse at 86% 84%, rgba(75, 105, 187, 0.14), transparent 38%),
-        #080910;
+        radial-gradient(ellipse at 16% 18%, rgba(103, 103, 103, 0.12), transparent 34%),
+        radial-gradient(ellipse at 86% 84%, rgba(105, 105, 105, 0.14), transparent 38%),
+        #090909;
 }
 
 .page::before {
     position: absolute;
     inset: 0;
     background-image:
-        radial-gradient(circle, rgba(235, 221, 255, 0.62) 1px, transparent 1.7px),
-        radial-gradient(circle, rgba(154, 132, 255, 0.45) 1px, transparent 1.8px);
+        radial-gradient(circle, rgba(226, 226, 226, 0.62) 1px, transparent 1.7px),
+        radial-gradient(circle, rgba(146, 146, 146, 0.45) 1px, transparent 1.8px);
     background-position: 0 0, 31px 44px;
     background-size: 83px 83px, 127px 127px;
     content: "";
@@ -38,12 +38,12 @@
     display: grid;
     overflow: hidden;
     grid-template-columns: minmax(19rem, 0.9fr) minmax(0, 1.1fr);
-    border: 1px solid rgba(180, 160, 226, 0.38);
+    border: 1px solid rgba(169, 169, 169, 0.38);
     border-radius: 1.6rem;
-    background: #10111c;
+    background: #121212;
     box-shadow:
         0 2rem 6rem rgba(0, 0, 0, 0.52),
-        0 0 4rem rgba(116, 62, 197, 0.13),
+        0 0 4rem rgba(83, 83, 83, 0.13),
         inset 0 1px rgba(255, 255, 255, 0.08);
 }
 
@@ -76,15 +76,15 @@
 .sceneVeil {
     z-index: -1;
     background:
-        linear-gradient(180deg, rgba(8, 8, 16, 0.56), transparent 28%, rgba(8, 8, 16, 0.46) 62%, #0a0b13 100%),
-        linear-gradient(90deg, rgba(12, 8, 25, 0.34), transparent 55%, rgba(16, 9, 32, 0.16));
+        linear-gradient(180deg, rgba(9, 9, 9, 0.56), transparent 28%, rgba(9, 9, 9, 0.46) 62%, #0B0B0B 100%),
+        linear-gradient(90deg, rgba(10, 10, 10, 0.34), transparent 55%, rgba(12, 12, 12, 0.16));
 }
 
 .scenePanel::after {
     position: absolute;
     z-index: -1;
     inset: 0.65rem;
-    border: 1px solid rgba(220, 205, 255, 0.16);
+    border: 1px solid rgba(212, 212, 212, 0.16);
     border-radius: 1.1rem;
     content: "";
     pointer-events: none;
@@ -99,7 +99,7 @@
 
 .fileLabel,
 .fileNumber {
-    color: rgba(236, 226, 255, 0.78);
+    color: rgba(230, 230, 230, 0.78);
     font-family: var(--font-mono);
     font-size: 0.65rem;
     font-weight: 700;
@@ -107,14 +107,14 @@
 }
 
 .fileLabel {
-    color: #e0b5ff;
+    color: #C3C3C3;
 }
 
 .fileNumber {
     padding: 0.5rem 0.65rem;
-    border: 1px solid rgba(219, 195, 255, 0.27);
+    border: 1px solid rgba(204, 204, 204, 0.27);
     border-radius: var(--radius-full);
-    background: rgba(10, 8, 20, 0.46);
+    background: rgba(9, 9, 9, 0.46);
 }
 
 .emblemStage {
@@ -133,19 +133,19 @@
 .emblemRingInner {
     position: absolute;
     z-index: -1;
-    border: 1px solid rgba(218, 190, 255, 0.3);
+    border: 1px solid rgba(201, 201, 201, 0.3);
     border-radius: 50%;
     transform: rotate(-28deg) scaleY(0.82);
 }
 
 .emblemRing {
     inset: 0.5rem -0.5rem;
-    box-shadow: 0 0 2.2rem rgba(154, 69, 255, 0.12);
+    box-shadow: 0 0 2.2rem rgba(101, 101, 101, 0.12);
 }
 
 .emblemRingInner {
     inset: 1.6rem -1rem;
-    border-color: rgba(255, 119, 79, 0.33);
+    border-color: rgba(145, 145, 145, 0.33);
     transform: rotate(34deg) scaleY(0.72);
 }
 
@@ -154,14 +154,14 @@
     width: min(100%, 16rem);
     aspect-ratio: 1;
     place-items: center;
-    border: 1px solid rgba(234, 218, 255, 0.42);
+    border: 1px solid rgba(224, 224, 224, 0.42);
     border-radius: 2.4rem;
     background:
-        radial-gradient(circle at 50% 0%, rgba(182, 89, 255, 0.26), transparent 64%),
-        linear-gradient(145deg, rgba(33, 25, 57, 0.91), rgba(10, 10, 18, 0.94));
+        radial-gradient(circle at 50% 0%, rgba(121, 121, 121, 0.26), transparent 64%),
+        linear-gradient(145deg, rgba(29, 29, 29, 0.91), rgba(11, 11, 11, 0.94));
     box-shadow:
         0 1.5rem 4rem rgba(0, 0, 0, 0.48),
-        0 0 2.5rem rgba(160, 75, 255, 0.22),
+        0 0 2.5rem rgba(106, 106, 106, 0.22),
         inset 0 1px rgba(255, 255, 255, 0.14);
     transform: rotate(-3deg);
 }
@@ -170,10 +170,11 @@
     width: 82%;
     height: auto;
     aspect-ratio: 16 / 9;
+    filter: grayscale(1);
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 0.8rem;
-    background: #030407;
-    box-shadow: 0 0 1.5rem rgba(255, 92, 38, 0.18);
+    background: #040404;
+    box-shadow: 0 0 1.5rem rgba(123, 123, 123, 0.18);
     object-fit: contain;
     transform: rotate(3deg);
 }
@@ -183,7 +184,7 @@
     right: 0;
     bottom: -0.15rem;
     left: 0;
-    color: rgba(232, 219, 255, 0.75);
+    color: rgba(224, 224, 224, 0.75);
     font-family: var(--font-mono);
     font-size: 0.6rem;
     font-weight: 700;
@@ -202,12 +203,12 @@
     left: 0;
     width: 4.25rem;
     height: 2px;
-    background: linear-gradient(90deg, #ff7b4c, #bd5dff);
+    background: linear-gradient(90deg, #949494, #7D7D7D);
     content: "";
 }
 
 .playerClass {
-    color: #dcb2ff;
+    color: #C0C0C0;
     font-family: var(--font-mono);
     font-size: 0.65rem;
     font-weight: 700;
@@ -224,7 +225,7 @@
 
 .playerTitle {
     margin-top: 0.7rem;
-    color: #e5d7fb;
+    color: #DDDDDD;
     font-size: 1.05rem;
     font-weight: 650;
 }
@@ -234,17 +235,17 @@
     align-items: center;
     gap: 0.6rem;
     margin-top: 0.85rem;
-    color: rgba(231, 226, 242, 0.78);
+    color: rgba(228, 228, 228, 0.78);
     font-size: 0.85rem;
 }
 
 .locationMark {
     width: 0.55rem;
     height: 0.55rem;
-    border: 1px solid #d391ff;
+    border: 1px solid #A7A7A7;
     border-radius: 50%;
-    background: #a342e9;
-    box-shadow: 0 0 0 0.22rem rgba(163, 66, 233, 0.18), 0 0 0.85rem #b651ff;
+    background: #636363;
+    box-shadow: 0 0 0 0.22rem rgba(99, 99, 99, 0.18), 0 0 0.85rem #737373;
 }
 
 .profileLinks {
@@ -276,27 +277,27 @@
 }
 
 .primaryLink {
-    background: linear-gradient(110deg, #ff784a, #ff5a2c);
-    box-shadow: 0 0.4rem 1.5rem rgba(255, 90, 44, 0.18);
-    color: #1b0f12;
+    background: linear-gradient(110deg, #919191, #7A7A7A);
+    box-shadow: 0 0.4rem 1.5rem rgba(122, 122, 122, 0.18);
+    color: #121212;
 }
 
 .primaryLink:hover {
     transform: translateY(-2px);
-    background: linear-gradient(110deg, #ff916b, #ff7042);
-    color: #1b0f12;
+    background: linear-gradient(110deg, #A6A6A6, #8B8B8B);
+    color: #121212;
 }
 
 .secondaryLink {
-    border-color: rgba(200, 175, 240, 0.34);
-    background: rgba(14, 12, 25, 0.64);
-    color: #f1eaff;
+    border-color: rgba(185, 185, 185, 0.34);
+    background: rgba(13, 13, 13, 0.64);
+    color: #EDEDED;
 }
 
 .secondaryLink:hover {
     transform: translateY(-2px);
-    border-color: rgba(210, 160, 255, 0.8);
-    background: rgba(89, 50, 128, 0.42);
+    border-color: rgba(177, 177, 177, 0.8);
+    background: rgba(64, 64, 64, 0.42);
     color: #fff;
 }
 
@@ -307,14 +308,14 @@
     justify-content: center;
     padding: clamp(2rem, 5vw, 3.5rem);
     background:
-        radial-gradient(ellipse at 90% 0%, rgba(129, 76, 195, 0.16), transparent 38%),
-        linear-gradient(155deg, #171522, #10111c 70%);
+        radial-gradient(ellipse at 90% 0%, rgba(96, 96, 96, 0.16), transparent 38%),
+        linear-gradient(155deg, #161616, #121212 70%);
 }
 
 .bioSection,
 .disciplinesSection {
     padding-bottom: 1.6rem;
-    border-bottom: 1px solid rgba(173, 157, 205, 0.2);
+    border-bottom: 1px solid rgba(164, 164, 164, 0.2);
 }
 
 .disciplinesSection,
@@ -331,7 +332,7 @@
 
 .sectionKicker {
     margin-bottom: 0.4rem;
-    color: #c579ff;
+    color: #939393;
     font-family: var(--font-mono);
     font-size: 0.62rem;
     font-weight: 700;
@@ -339,22 +340,22 @@
 }
 
 .sectionTitle {
-    color: #f7f1ff;
+    color: #F3F3F3;
     font-size: 1.2rem;
     font-weight: 720;
     letter-spacing: -0.025em;
 }
 
 .sectionSigil {
-    color: #d493ff;
+    color: #A9A9A9;
     font-size: 1.4rem;
-    text-shadow: 0 0 1.2rem rgba(196, 113, 255, 0.75);
+    text-shadow: 0 0 1.2rem rgba(141, 141, 141, 0.75);
 }
 
 .bioText {
     max-width: 34rem;
     margin-top: 0.9rem;
-    color: #bdb7ca;
+    color: #BABABA;
     font-size: 0.94rem;
     line-height: 1.8;
 }
@@ -373,7 +374,7 @@
 }
 
 .disciplineRow + .disciplineRow {
-    border-top: 1px solid rgba(173, 157, 205, 0.12);
+    border-top: 1px solid rgba(164, 164, 164, 0.12);
 }
 
 .disciplineNumber {
@@ -381,16 +382,16 @@
     width: 2rem;
     aspect-ratio: 1;
     place-items: center;
-    border: 1px solid rgba(188, 131, 242, 0.36);
+    border: 1px solid rgba(151, 151, 151, 0.36);
     border-radius: 0.65rem;
-    background: rgba(113, 68, 158, 0.17);
-    color: #ce9bff;
+    background: rgba(84, 84, 84, 0.17);
+    color: #ADADAD;
     font-family: var(--font-mono);
     font-size: 0.65rem;
 }
 
 .disciplineName {
-    color: #e9e3f2;
+    color: #E5E5E5;
     font-size: 0.82rem;
     font-weight: 700;
 }
@@ -405,10 +406,10 @@
 
 .tool {
     padding: 0.35rem 0.6rem;
-    border: 1px solid rgba(176, 153, 215, 0.22);
+    border: 1px solid rgba(162, 162, 162, 0.22);
     border-radius: var(--radius-full);
-    background: rgba(10, 10, 19, 0.58);
-    color: #c9c0d9;
+    background: rgba(11, 11, 11, 0.58);
+    color: #C4C4C4;
     font-size: 0.69rem;
     font-weight: 600;
     transition:
@@ -419,8 +420,8 @@
 
 .tool:hover {
     transform: translateY(-2px);
-    border-color: rgba(205, 153, 255, 0.7);
-    color: #f1ddff;
+    border-color: rgba(171, 171, 171, 0.7);
+    color: #E4E4E4;
 }
 
 .focusList {
@@ -436,29 +437,29 @@
     min-width: 0;
     gap: 0.7rem;
     padding: 0.85rem;
-    border: 1px solid rgba(176, 153, 215, 0.2);
+    border: 1px solid rgba(162, 162, 162, 0.2);
     border-radius: 0.8rem;
-    background: linear-gradient(145deg, rgba(40, 31, 58, 0.64), rgba(15, 15, 25, 0.72));
+    background: linear-gradient(145deg, rgba(35, 35, 35, 0.64), rgba(16, 16, 16, 0.72));
 }
 
 .focusNumber {
     flex: 0 0 auto;
     padding-top: 0.08rem;
-    color: #d18cff;
+    color: #A3A3A3;
     font-family: var(--font-mono);
     font-size: 0.7rem;
     font-weight: 700;
 }
 
 .focusTitle {
-    color: #eee8f7;
+    color: #EAEAEA;
     font-size: 0.76rem;
     font-weight: 700;
 }
 
 .focusDescription {
     margin-top: 0.3rem;
-    color: #a9a2b8;
+    color: #A5A5A5;
     font-size: 0.69rem;
     line-height: 1.55;
 }

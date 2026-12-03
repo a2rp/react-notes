@@ -28,7 +28,11 @@ const buildFocus = [
 
 const profileLinks = [
     { label: "Explore my website", href: "https://www.ashishranjan.net/", primary: true },
-    { label: "View GitHub", href: "https://github.com/a2rp", primary: false },
+    {
+        label: "View source code",
+        href: "https://github.com/a2rp/reactjs/tree/main/projects/01-personal-profile-card",
+        primary: false,
+    },
 ];
 
 const App = () => {
