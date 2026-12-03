@@ -14,7 +14,7 @@ A personal profile website presented as a monochrome, game-inspired player dossi
 - A game-inspired hero panel with profile artwork, name, role, and location.
 - Subtle hover feedback for the profile artwork, identity details, skills, and focus cards.
 - A short bio, developer disciplines, technologies, and work focus.
-- A compact, icon-only row of portfolio, social, contact, and support links at the lower-left of the hero.
+- Two icon-only link groups at the lower-left of the hero: **Around the web** for the portfolio, social profiles, and email; **Support my work** for the three support destinations.
 - An accessible slide-out menu with profile information, the portfolio and project source, and external social and support links.
 - React Icons for recognizable link symbols.
 - Reusable general components for the header and footer, with profile-specific components grouped separately.
@@ -50,7 +50,8 @@ This section records the visible copy used on the live page.
 - **Ashish Ranjan**
 - **Full-stack Developer**
 - **Bengaluru, India**
-- Icon-only links: portfolio, GitHub, public repositories, LinkedIn, Facebook, YouTube, CodePen, email, support page, Buy Me a Coffee, and Patreon.
+- **Around the web:** portfolio, GitHub, LinkedIn, Facebook, YouTube, CodePen, and email icons.
+- **Support my work:** support page, Buy Me a Coffee, and Patreon icons.
 
 ### Profile details
 
@@ -73,7 +74,7 @@ This section records the visible copy used on the live page.
 
 ### Profile and contact links
 
-These destinations appear as icon-only links at the lower-left of the hero and as labeled links in the slide-out menu.
+These destinations appear as icon-only links under **Around the web** at the lower-left of the hero and as labeled links in the slide-out menu.
 
 | Link | Supporting text | Destination |
 | --- | --- | --- |
@@ -86,7 +87,7 @@ These destinations appear as icon-only links at the lower-left of the hero and a
 
 ### Support links
 
-These destinations appear as icon-only links in the hero and as labeled links under **Support my work** in the slide-out menu.
+These destinations appear as icon-only links under **Support my work** at the lower-left of the hero and as labeled links under the same heading in the slide-out menu.
 
 | Option | Supporting text | Destination |
 | --- | --- | --- |

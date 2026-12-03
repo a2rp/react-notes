@@ -24,7 +24,25 @@ const linkIcons = {
     patreon: SiPatreon,
 };
 
-const ProfileHero = ({ player, links }) => {
+const IconLink = ({ label, detail, href, icon }) => {
+    const Icon = linkIcons[icon];
+    const isEmail = href.startsWith("mailto:");
+
+    return (
+        <a
+            className={styles.socialLink}
+            href={href}
+            aria-label={`${label}${detail ? `, ${detail}` : ""}`}
+            title={label}
+            target={isEmail ? undefined : "_blank"}
+            rel={isEmail ? undefined : "noreferrer"}
+        >
+            <Icon aria-hidden="true" focusable="false" />
+        </a>
+    );
+};
+
+const ProfileHero = ({ player, profileLinks, supportLinks }) => {
     return (
         <section className={styles.scenePanel} aria-label="Developer profile">
             <div className={styles.sceneImage} aria-hidden="true" />
@@ -62,26 +80,29 @@ const ProfileHero = ({ player, links }) => {
                 </p>
             </div>
 
-            <nav className={styles.socialLinks} aria-label="Profile and support links">
-                {links.map(({ label, detail, href, icon }) => {
-                    const Icon = linkIcons[icon];
-                    const isEmail = href.startsWith("mailto:");
+            <div className={styles.linkGroups}>
+                <section className={styles.linkGroup} aria-labelledby="profile-links-heading">
+                    <h2 className={styles.linkGroupTitle} id="profile-links-heading">
+                        Around the web
+                    </h2>
+                    <nav className={styles.socialLinks} aria-label="Profile and contact links">
+                        {profileLinks.map((link) => (
+                            <IconLink key={link.href} {...link} />
+                        ))}
+                    </nav>
+                </section>
 
-                    return (
-                        <a
-                            className={styles.socialLink}
-                            href={href}
-                            key={href}
-                            aria-label={`${label}${detail ? `, ${detail}` : ""}`}
-                            title={label}
-                            target={isEmail ? undefined : "_blank"}
-                            rel={isEmail ? undefined : "noreferrer"}
-                        >
-                            <Icon aria-hidden="true" focusable="false" />
-                        </a>
-                    );
-                })}
-            </nav>
+                <section className={styles.linkGroup} aria-labelledby="support-links-heading">
+                    <h2 className={styles.linkGroupTitle} id="support-links-heading">
+                        Support my work
+                    </h2>
+                    <nav className={styles.socialLinks} aria-label="Support links">
+                        {supportLinks.map((link) => (
+                            <IconLink key={link.href} {...link} />
+                        ))}
+                    </nav>
+                </section>
+            </div>
         </section>
     );
 };

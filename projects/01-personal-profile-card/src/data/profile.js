@@ -88,7 +88,7 @@ export const supportLinks = [
     },
 ];
 
-export const heroLinks = [
+export const profileLinks = [
     {
         label: "Portfolio website",
         detail: "ashishranjan.net",
@@ -96,5 +96,4 @@ export const heroLinks = [
         icon: "website",
     },
     ...onlineLinks,
-    ...supportLinks,
 ];

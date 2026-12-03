@@ -271,13 +271,34 @@
     }
 }
 
+.linkGroups {
+    display: grid;
+    width: 100%;
+    align-self: flex-start;
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+.linkGroup + .linkGroup {
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(190, 190, 190, 0.2);
+}
+
+.linkGroupTitle {
+    margin-bottom: 0.5rem;
+    color: rgba(230, 230, 230, 0.78);
+    font-family: var(--font-mono);
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
 .socialLinks {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.55rem;
-    align-self: flex-start;
-    margin-top: 1.5rem;
 }
 
 .socialLink {
