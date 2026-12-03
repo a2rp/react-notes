@@ -58,8 +58,17 @@ const ProfileMenu = ({
 
         const menuTrigger = triggerRef?.current;
         const previousActiveElement = document.activeElement;
-        const previousOverflow = document.body.style.overflow;
-        document.body.style.overflow = "hidden";
+        const body = document.body;
+        const previousOverflow = body.style.overflow;
+        const previousPaddingRight = body.style.paddingRight;
+        const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+        const currentPaddingRight =
+            Number.parseFloat(window.getComputedStyle(body).paddingRight) || 0;
+
+        body.style.overflow = "hidden";
+        if (scrollbarWidth > 0) {
+            body.style.paddingRight = `${currentPaddingRight + scrollbarWidth}px`;
+        }
         closeButtonRef.current?.focus();
 
         const handleKeyDown = (event) => {
@@ -90,7 +99,8 @@ const ProfileMenu = ({
         window.addEventListener("keydown", handleKeyDown);
 
         return () => {
-            document.body.style.overflow = previousOverflow;
+            body.style.overflow = previousOverflow;
+            body.style.paddingRight = previousPaddingRight;
             window.removeEventListener("keydown", handleKeyDown);
             if (menuTrigger) {
                 menuTrigger.focus();
