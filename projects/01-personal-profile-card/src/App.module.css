@@ -5,9 +5,11 @@
     min-height: 100dvh;
     flex-direction: column;
     background:
-        radial-gradient(ellipse at 16% 18%, rgba(103, 103, 103, 0.12), transparent 34%),
-        radial-gradient(ellipse at 86% 84%, rgba(105, 105, 105, 0.14), transparent 38%),
-        #090909;
+        radial-gradient(ellipse 58% 38% at 50% -8%, rgba(255, 255, 255, 0.12), transparent 72%),
+        radial-gradient(ellipse 42% 48% at 0% 42%, rgba(160, 160, 160, 0.1), transparent 74%),
+        radial-gradient(ellipse 38% 44% at 100% 68%, rgba(205, 205, 205, 0.075), transparent 76%),
+        radial-gradient(ellipse 56% 42% at 48% 110%, rgba(132, 132, 132, 0.12), transparent 72%),
+        linear-gradient(138deg, #070707 0%, #121212 38%, #090909 70%, #151515 100%);
 }
 
 .page::before {
