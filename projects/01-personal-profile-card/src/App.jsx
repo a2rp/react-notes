@@ -8,7 +8,7 @@ const App = () => {
     return (
         <div className={styles.page}>
             <Header
-                name={player.name}
+                name="Personal Profile Card"
                 logoSrc="/logo.png"
                 repositoryUrl={projectRepository}
             />
