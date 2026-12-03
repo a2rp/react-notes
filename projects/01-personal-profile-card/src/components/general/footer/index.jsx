@@ -23,9 +23,6 @@ const Footer = ({ name = "Your Name", websiteUrl }) => {
                             </a>
                         </p>
                     )}
-                    <a className={styles.backToTop} href="#top">
-                        Back to top <span aria-hidden="true">{"\u2191"}</span>
-                    </a>
                 </div>
             </div>
         </footer>
