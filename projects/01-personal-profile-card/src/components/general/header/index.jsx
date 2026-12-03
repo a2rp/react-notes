@@ -1,4 +1,5 @@
 import styles from "./styled.module.css";
+import { FaGithub } from "react-icons/fa";
 
 const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
     const brandMark = name.trim().charAt(0).toUpperCase() || "P";
@@ -30,8 +31,13 @@ const Header = ({ name = "Personal Profile", logoSrc, repositoryUrl }) => {
                             href={repositoryUrl}
                             target="_blank"
                             rel="noreferrer"
+                            aria-label="View project code on GitHub"
                         >
-                            GitHub repository <span aria-hidden="true">{"\u2197"}</span>
+                            <FaGithub className={styles.githubIcon} aria-hidden="true" />
+                            <span>code</span>
+                            <span className={styles.externalIcon} aria-hidden="true">
+                                {"\u2197"}
+                            </span>
                         </a>
                     </nav>
                 )}

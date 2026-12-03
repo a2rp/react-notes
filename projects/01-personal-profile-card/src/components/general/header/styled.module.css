@@ -68,11 +68,23 @@
 }
 
 .navLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
     color: var(--color-text-muted);
     font-size: 0.9375rem;
     font-weight: 600;
     text-decoration: none;
     transition: color 160ms ease;
+}
+
+.githubIcon {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+.externalIcon {
+    font-size: 0.8em;
 }
 
 .navLink:hover {
