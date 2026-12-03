@@ -6,16 +6,26 @@ const navigationLinks = [
     { label: "Contact", href: "#contact" },
 ];
 
-const Header = ({ name = "Personal Profile" }) => {
+const Header = ({ name = "Personal Profile", logoSrc }) => {
     const brandMark = name.trim().charAt(0).toUpperCase() || "P";
 
     return (
         <header className={styles.header} id="top">
             <div className={styles.inner}>
                 <a className={styles.brand} href="#top" aria-label={`${name} home`}>
-                    <span className={styles.mark} aria-hidden="true">
-                        {brandMark}
-                    </span>
+                    {logoSrc ? (
+                        <img
+                            className={styles.logo}
+                            src={logoSrc}
+                            alt=""
+                            width="40"
+                            height="40"
+                        />
+                    ) : (
+                        <span className={styles.mark} aria-hidden="true">
+                            {brandMark}
+                        </span>
+                    )}
                     <span className={styles.brandName}>{name}</span>
                 </a>
 
