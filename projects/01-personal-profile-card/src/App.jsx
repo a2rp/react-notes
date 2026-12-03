@@ -1,118 +1,160 @@
 import styles from "./App.module.css";
 
-const profile = {
+const player = {
     name: "Ashish Ranjan",
-    role: "Full-stack Developer",
+    title: "Full-stack Developer",
     location: "Bengaluru, India",
     bio: "I build practical web experiences with React and create secure APIs with Node.js, Express, and MongoDB.",
 };
 
-const skills = ["React", "JavaScript", "Node.js", "Express", "MongoDB"];
+const disciplines = [
+    { number: "01", name: "Frontend", tools: ["React", "JavaScript"] },
+    { number: "02", name: "Backend", tools: ["Node.js", "Express"] },
+    { number: "03", name: "Data", tools: ["MongoDB"] },
+];
 
-const links = [
+const buildFocus = [
     {
-        label: "Personal website",
-        href: "https://www.ashishranjan.net/",
-        variant: "primary",
+        number: "I",
+        title: "Web experiences",
+        description: "Responsive React interfaces designed for real people and screens.",
     },
     {
-        label: "GitHub profile",
-        href: "https://github.com/a2rp",
-        variant: "secondary",
+        number: "II",
+        title: "Reliable APIs",
+        description: "Useful backend services with clear routes and secure data flows.",
     },
+];
+
+const profileLinks = [
+    { label: "Explore my website", href: "https://www.ashishranjan.net/", primary: true },
+    { label: "View GitHub", href: "https://github.com/a2rp", primary: false },
 ];
 
 const App = () => {
     return (
         <div className={styles.page}>
             <main className={styles.main}>
-                <section
-                    className={styles.profileSection}
-                    id="about"
-                    aria-labelledby="profile-name"
-                >
-                    <article className={styles.card} aria-labelledby="profile-name">
-                        <div className={styles.visualPanel}>
-                            <div className={styles.visualPattern} aria-hidden="true" />
-                            <div className={styles.visualHeader}>
-                                <span>PERSONAL PROFILE</span>
-                                <span className={styles.cardNumber}>01 / 01</span>
-                            </div>
+                <article className={styles.playerCard} aria-labelledby="player-name">
+                    <section className={styles.scenePanel} aria-label="Developer profile">
+                        <div className={styles.sceneImage} aria-hidden="true" />
+                        <div className={styles.sceneVeil} aria-hidden="true" />
 
-                            <div className={styles.brandArt}>
-                                <span className={styles.orbit} aria-hidden="true" />
+                        <div className={styles.sceneTopline}>
+                            <span className={styles.fileLabel}>A2RP / PLAYER FILE</span>
+                            <span className={styles.fileNumber}>NO. 001</span>
+                        </div>
+
+                        <div className={styles.emblemStage}>
+                            <span className={styles.emblemRing} aria-hidden="true" />
+                            <span className={styles.emblemRingInner} aria-hidden="true" />
+                            <div className={styles.emblemFrame}>
                                 <img
-                                    className={styles.brandLogo}
-                                    src="/logo.png"
-                                    alt="A2RP brand logo"
-                                    width="160"
-                                    height="160"
+                                    className={styles.profileEmblem}
+                                    src="/profile.png"
+                                    alt="A2RP emblem"
+                                    width="640"
+                                    height="360"
                                 />
                             </div>
-
-                            <div className={styles.locationBlock}>
-                                <span className={styles.locationLabel}>BASED IN</span>
-                                <p className={styles.location}>
-                                    <span className={styles.locationDot} aria-hidden="true" />
-                                    {profile.location}
-                                </p>
-                            </div>
+                            <span className={styles.emblemCaption}>CRAFT / BUILD / REPEAT</span>
                         </div>
 
-                        <div className={styles.contentPanel}>
-                            <div className={styles.contentEyebrow}>
-                                <p className={styles.eyebrow}>The developer</p>
-                                <span className={styles.roleTag}>{profile.role}</span>
-                            </div>
+                        <div className={styles.playerIdentity}>
+                            <p className={styles.playerClass}>WEB SYSTEMS / FULL-STACK</p>
+                            <h1 className={styles.playerName} id="player-name">
+                                {player.name}
+                            </h1>
+                            <p className={styles.playerTitle}>{player.title}</p>
+                            <p className={styles.playerLocation}>
+                                <span className={styles.locationMark} aria-hidden="true" />
+                                {player.location}
+                            </p>
+                        </div>
 
-                            <h2 className={styles.name} id="profile-name">
-                                {profile.name}
-                            </h2>
-                            <p className={styles.bio}>{profile.bio}</p>
+                        <nav className={styles.profileLinks} aria-label="Profile links">
+                            {profileLinks.map(({ label, href, primary }) => (
+                                <a
+                                    className={primary ? styles.primaryLink : styles.secondaryLink}
+                                    href={href}
+                                    key={href}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    <span>{label}</span>
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            ))}
+                        </nav>
+                    </section>
 
-                            <section
-                                className={styles.skillsSection}
-                                id="skills"
-                                aria-labelledby="skills-title"
-                            >
-                                <div className={styles.skillsHeading}>
-                                    <h3 className={styles.sectionTitle} id="skills-title">
-                                        Tools I work with
-                                    </h3>
-                                    <span className={styles.skillsCount}>
-                                        {String(skills.length).padStart(2, "0")}
-                                    </span>
+                    <div className={styles.dossierPanel}>
+                        <section className={styles.bioSection} aria-labelledby="bio-title">
+                            <div className={styles.sectionHeading}>
+                                <div>
+                                    <p className={styles.sectionKicker}>01 / FIELD NOTES</p>
+                                    <h2 className={styles.sectionTitle} id="bio-title">
+                                        Player bio
+                                    </h2>
                                 </div>
-                                <ul className={styles.skillList}>
-                                    {skills.map((skill) => (
-                                        <li className={styles.skill} key={skill}>
-                                            {skill}
-                                        </li>
-                                    ))}
-                                </ul>
-                            </section>
+                                <span className={styles.sectionSigil} aria-hidden="true">
+                                    ✳
+                                </span>
+                            </div>
+                            <p className={styles.bioText}>{player.bio}</p>
+                        </section>
 
-                            <nav className={styles.links} aria-label="Profile links">
-                                {links.map(({ label, href, variant }) => (
-                                    <a
-                                        className={
-                                            variant === "primary"
-                                                ? styles.primaryLink
-                                                : styles.secondaryLink
-                                        }
-                                        href={href}
-                                        key={href}
-                                        target="_blank"
-                                        rel="noreferrer"
-                                    >
-                                        {label}
-                                        <span aria-hidden="true">↗</span>
-                                    </a>
+                        <section className={styles.disciplinesSection} aria-labelledby="disciplines-title">
+                            <div className={styles.sectionHeading}>
+                                <div>
+                                    <p className={styles.sectionKicker}>02 / EQUIPPED SKILLS</p>
+                                    <h2 className={styles.sectionTitle} id="disciplines-title">
+                                        Developer disciplines
+                                    </h2>
+                                </div>
+                            </div>
+
+                            <ul className={styles.disciplineList}>
+                                {disciplines.map(({ number, name, tools }) => (
+                                    <li className={styles.disciplineRow} key={name}>
+                                        <span className={styles.disciplineNumber}>{number}</span>
+                                        <h3 className={styles.disciplineName}>{name}</h3>
+                                        <ul className={styles.toolList} aria-label={`${name} tools`}>
+                                            {tools.map((tool) => (
+                                                <li className={styles.tool} key={tool}>
+                                                    {tool}
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </li>
                                 ))}
-                            </nav>
-                        </div>
-                    </article>
-                </section>
+                            </ul>
+                        </section>
+
+                        <section className={styles.focusSection} aria-labelledby="focus-title">
+                            <div className={styles.sectionHeading}>
+                                <div>
+                                    <p className={styles.sectionKicker}>03 / ACTIVE QUESTS</p>
+                                    <h2 className={styles.sectionTitle} id="focus-title">
+                                        What I build
+                                    </h2>
+                                </div>
+                            </div>
+
+                            <ul className={styles.focusList}>
+                                {buildFocus.map(({ number, title, description }) => (
+                                    <li className={styles.focusItem} key={number}>
+                                        <span className={styles.focusNumber}>{number}</span>
+                                        <div>
+                                            <h3 className={styles.focusTitle}>{title}</h3>
+                                            <p className={styles.focusDescription}>{description}</p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
+                    </div>
+                </article>
             </main>
         </div>
     );
