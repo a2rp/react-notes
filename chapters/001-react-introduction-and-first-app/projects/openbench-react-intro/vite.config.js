@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
     plugins: [react()],
     build: {
-        target: "es2018",
+        target: "es2019",
         sourcemap: false,
     },
 });
