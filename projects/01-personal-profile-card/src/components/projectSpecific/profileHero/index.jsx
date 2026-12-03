@@ -42,15 +42,15 @@ const IconLink = ({ label, detail, href, icon }) => {
     );
 };
 
-const ProfileHero = ({ player, profileLinks, supportLinks }) => {
+const ProfileHero = ({ profile, profileLinks, supportLinks }) => {
     return (
         <section className={styles.scenePanel} aria-label="Developer profile">
             <div className={styles.sceneImage} aria-hidden="true" />
             <div className={styles.sceneVeil} aria-hidden="true" />
 
             <div className={styles.sceneTopline}>
-                <span className={styles.fileLabel}>Ashish Ranjan</span>
-                <span className={styles.fileNumber}>NO. 001</span>
+                <span className={styles.heroLabel}>Ashish Ranjan</span>
+                <span className={styles.profileIndex}>PROFILE / 01</span>
             </div>
 
             <div className={styles.emblemStage}>
@@ -65,18 +65,18 @@ const ProfileHero = ({ player, profileLinks, supportLinks }) => {
                         height="360"
                     />
                 </div>
-                <span className={styles.emblemCaption}>CRAFT / BUILD / REPEAT</span>
+                <span className={styles.emblemCaption}>DESIGN / DEVELOP / DELIVER</span>
             </div>
 
-            <div className={styles.playerIdentity}>
-                <p className={styles.playerClass}>WEB SYSTEMS / FULL-STACK</p>
-                <h1 className={styles.playerName} id="player-name">
-                    {player.name}
+            <div className={styles.profileIdentity}>
+                <p className={styles.profileEyebrow}>WEB SYSTEMS / FULL-STACK</p>
+                <h1 className={styles.profileName} id="profile-name">
+                    {profile.name}
                 </h1>
-                <p className={styles.playerTitle}>{player.title}</p>
-                <p className={styles.playerLocation}>
+                <p className={styles.profileRole}>{profile.title}</p>
+                <p className={styles.profileLocation}>
                     <span className={styles.locationMark} aria-hidden="true" />
-                    {player.location}
+                    {profile.location}
                 </p>
             </div>
 

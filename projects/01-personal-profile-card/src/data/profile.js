@@ -1,4 +1,4 @@
-export const player = {
+export const profile = {
     name: "Ashish Ranjan",
     title: "Full-stack Developer",
     location: "Bengaluru, India",

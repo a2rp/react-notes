@@ -5,7 +5,7 @@ import ProfileCard from "./components/projectSpecific/profileCard";
 import ProfileMenu from "./components/projectSpecific/profileMenu";
 import {
     onlineLinks,
-    player,
+    profile,
     projectRepository,
     supportLinks,
     websiteUrl,
@@ -32,7 +32,7 @@ const App = () => {
                 isOpen={isMenuOpen}
                 onClose={closeMenu}
                 triggerRef={menuButtonRef}
-                player={player}
+                profile={profile}
                 websiteUrl={websiteUrl}
                 repositoryUrl={projectRepository}
                 onlineLinks={onlineLinks}
@@ -41,7 +41,7 @@ const App = () => {
             <main className={styles.main}>
                 <ProfileCard />
             </main>
-            <Footer name={player.name} websiteUrl={websiteUrl} />
+            <Footer name={profile.name} websiteUrl={websiteUrl} />
         </div>
     );
 };

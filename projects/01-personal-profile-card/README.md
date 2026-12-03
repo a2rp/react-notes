@@ -1,6 +1,6 @@
 # 01 - Personal Profile Card
 
-A personal profile website presented as a monochrome, game-inspired player dossier. It introduces Ashish Ranjan, summarizes his work and skills, and brings portfolio, social, contact, and support links together in one responsive React page.
+A personal profile website with a monochrome, developer-focused design. It introduces Ashish Ranjan, summarizes his work and skills, and brings portfolio, social, contact, and support links together in one responsive React page.
 
 **Live website:** [01-personal-profile-card.vercel.app](https://01-personal-profile-card.vercel.app/)
 
@@ -11,7 +11,7 @@ A personal profile website presented as a monochrome, game-inspired player dossi
 ## What the project includes
 
 - A responsive profile page with a dark black, white, and gray visual theme.
-- A game-inspired hero panel with profile artwork, name, role, and location.
+- A developer-focused hero panel with profile artwork, name, role, and location.
 - Subtle hover feedback for the profile artwork, identity details, skills, and focus cards.
 - A short bio, developer disciplines, technologies, and work focus.
 - Two icon-only link groups at the lower-left of the hero: **Around the web** for the portfolio, social profiles, and email; **Support my work** for the three support destinations.
@@ -44,8 +44,8 @@ This section records the visible copy used on the live page.
 ### Profile hero
 
 - **Ashish Ranjan**
-- **NO. 001**
-- **CRAFT / BUILD / REPEAT**
+- **PROFILE / 01**
+- **DESIGN / DEVELOP / DELIVER**
 - **WEB SYSTEMS / FULL-STACK**
 - **Ashish Ranjan**
 - **Full-stack Developer**
@@ -55,11 +55,11 @@ This section records the visible copy used on the live page.
 
 ### Profile details
 
-**01 / FIELD NOTES - Player bio**
+**01 / ABOUT ME - Developer bio**
 
 > I build practical web experiences with React and create secure APIs with Node.js, Express, and MongoDB.
 
-**02 / EQUIPPED SKILLS - Developer disciplines**
+**02 / TECH STACK - Technical skills**
 
 | Discipline | Technologies |
 | --- | --- |
@@ -67,7 +67,7 @@ This section records the visible copy used on the live page.
 | Backend | Node.js, Express |
 | Data | MongoDB |
 
-**03 / ACTIVE QUESTS - What I build**
+**03 / FOCUS AREAS - What I build**
 
 - **Web experiences:** Responsive React interfaces designed for real people and screens.
 - **Reliable APIs:** Useful backend services with clear routes and secure data flows.
@@ -149,7 +149,7 @@ npm.cmd run build
 |-- index.html
 |-- public/
 |   |-- favicon.ico
-|   |-- game-scene.svg
+|   |-- developer-scene.svg
 |   |-- logo.png
 |   |-- preview.png
 |   `-- profile.png

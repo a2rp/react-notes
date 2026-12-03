@@ -18,7 +18,7 @@
 }
 
 .sceneImage {
-    background-image: url("/game-scene.svg");
+    background-image: url("/developer-scene.svg");
     background-position: center;
     background-size: cover;
     transform: scale(1.015);
@@ -49,8 +49,8 @@
     gap: 1rem;
 }
 
-.fileLabel,
-.fileNumber {
+.heroLabel,
+.profileIndex {
     color: rgba(230, 230, 230, 0.78);
     font-family: var(--font-mono);
     font-size: 0.65rem;
@@ -58,11 +58,11 @@
     letter-spacing: 0.13em;
 }
 
-.fileLabel {
+.heroLabel {
     color: #C3C3C3;
 }
 
-.fileNumber {
+.profileIndex {
     padding: 0.5rem 0.65rem;
     border: 1px solid rgba(204, 204, 204, 0.27);
     border-radius: var(--radius-full);
@@ -73,12 +73,12 @@
 .emblemStage {
     position: relative;
     display: grid;
-    width: min(100%, 18rem);
+    width: min(100%, 15.5rem);
     aspect-ratio: 1;
     flex: 0 0 auto;
     place-items: center;
     align-self: center;
-    margin-block: 2rem;
+    margin-block: 1.25rem;
     isolation: isolate;
 }
 
@@ -105,7 +105,7 @@
 
 .emblemFrame {
     display: grid;
-    width: min(100%, 16rem);
+    width: min(100%, 14rem);
     aspect-ratio: 1;
     place-items: center;
     border: 1px solid rgba(224, 224, 224, 0.42);
@@ -150,12 +150,12 @@
     text-align: center;
 }
 
-.playerIdentity {
+.profileIdentity {
     position: relative;
     padding-top: 1.35rem;
 }
 
-.playerIdentity::before {
+.profileIdentity::before {
     position: absolute;
     top: 0;
     left: 0;
@@ -166,7 +166,7 @@
     transition: width 220ms ease, background 220ms ease;
 }
 
-.playerClass {
+.profileEyebrow {
     color: #C0C0C0;
     font-family: var(--font-mono);
     font-size: 0.65rem;
@@ -174,7 +174,7 @@
     letter-spacing: 0.13em;
 }
 
-.playerName {
+.profileName {
     margin-top: 0.55rem;
     font-size: clamp(2.2rem, 5vw, 3.3rem);
     letter-spacing: -0.055em;
@@ -183,7 +183,7 @@
     transition: color 200ms ease, text-shadow 200ms ease, transform 200ms ease;
 }
 
-.playerTitle {
+.profileRole {
     margin-top: 0.7rem;
     color: #DDDDDD;
     font-size: 1.05rem;
@@ -191,7 +191,7 @@
     transition: color 200ms ease;
 }
 
-.playerLocation {
+.profileLocation {
     display: inline-flex;
     align-items: center;
     gap: 0.6rem;
@@ -217,7 +217,7 @@
         transform: scale(1.055);
     }
 
-    .scenePanel:hover .fileNumber {
+    .scenePanel:hover .profileIndex {
         border-color: rgba(235, 235, 235, 0.58);
         background: rgba(24, 24, 24, 0.72);
         color: #FFFFFF;
@@ -248,23 +248,23 @@
         box-shadow: 0 0 2rem rgba(190, 190, 190, 0.28);
     }
 
-    .playerIdentity:hover::before {
+    .profileIdentity:hover::before {
         width: 6rem;
         background: linear-gradient(90deg, #E0E0E0, #777777);
     }
 
-    .playerIdentity:hover .playerName {
+    .profileIdentity:hover .profileName {
         transform: translateX(0.15rem);
         color: #FFFFFF;
         text-shadow: 0 0.25rem 1.7rem rgba(205, 205, 205, 0.22);
     }
 
-    .playerIdentity:hover .playerTitle,
-    .playerIdentity:hover .playerLocation {
+    .profileIdentity:hover .profileRole,
+    .profileIdentity:hover .profileLocation {
         color: #F0F0F0;
     }
 
-    .playerLocation:hover .locationMark {
+    .profileLocation:hover .locationMark {
         transform: scale(1.14);
         background: #C7C7C7;
         box-shadow: 0 0 0 0.25rem rgba(190, 190, 190, 0.2), 0 0 1rem #B0B0B0;
@@ -342,8 +342,12 @@
     }
 
     .emblemStage {
-        width: min(100%, 15rem);
-        margin-block: 1.5rem;
+        width: min(100%, 13rem);
+        margin-block: 1rem;
+    }
+
+    .emblemFrame {
+        width: min(100%, 11.75rem);
     }
 }
 
@@ -353,22 +357,22 @@
         padding: 1.25rem;
     }
 
-    .playerName {
+    .profileName {
         font-size: 2.4rem;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .sceneImage,
-    .fileNumber,
+    .profileIndex,
     .emblemRing,
     .emblemRingInner,
     .emblemFrame,
     .profileEmblem,
-    .playerIdentity::before,
-    .playerName,
-    .playerTitle,
-    .playerLocation,
+    .profileIdentity::before,
+    .profileName,
+    .profileRole,
+    .profileLocation,
     .locationMark,
     .socialLink {
         transition: none;
@@ -391,8 +395,8 @@
     }
 
     .emblemStage:hover .profileEmblem,
-    .playerIdentity:hover .playerName,
-    .playerLocation:hover .locationMark {
+    .profileIdentity:hover .profileName,
+    .profileLocation:hover .locationMark {
         transform: none;
     }
 }

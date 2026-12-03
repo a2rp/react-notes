@@ -1,7 +1,7 @@
 import {
     buildFocus,
     disciplines,
-    player,
+    profile,
     profileLinks,
     supportLinks,
 } from "../../../data/profile";
@@ -11,14 +11,14 @@ import ProfileHero from "../profileHero";
 
 const ProfileCard = () => {
     return (
-        <article className={styles.playerCard} aria-labelledby="player-name">
+        <article className={styles.profileCard} aria-labelledby="profile-name">
             <ProfileHero
-                player={player}
+                profile={profile}
                 profileLinks={profileLinks}
                 supportLinks={supportLinks}
             />
             <ProfileDetails
-                player={player}
+                profile={profile}
                 disciplines={disciplines}
                 buildFocus={buildFocus}
             />

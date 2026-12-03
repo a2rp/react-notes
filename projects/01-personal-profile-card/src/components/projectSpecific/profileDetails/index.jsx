@@ -16,25 +16,25 @@ const SectionHeading = ({ number, label, title, titleId, sigil }) => (
     </div>
 );
 
-const ProfileDetails = ({ player, disciplines, buildFocus }) => {
+const ProfileDetails = ({ profile, disciplines, buildFocus }) => {
     return (
-        <div className={styles.dossierPanel}>
+        <div className={styles.detailsPanel}>
             <section className={styles.bioSection} id="about" aria-labelledby="bio-title">
                 <SectionHeading
                     number="01"
-                    label="FIELD NOTES"
-                    title="Player bio"
+                    label="ABOUT ME"
+                    title="Developer bio"
                     titleId="bio-title"
                     sigil={"\u2733"}
                 />
-                <p className={styles.bioText}>{player.bio}</p>
+                <p className={styles.bioText}>{profile.bio}</p>
             </section>
 
             <section className={styles.disciplinesSection} id="skills" aria-labelledby="disciplines-title">
                 <SectionHeading
                     number="02"
-                    label="EQUIPPED SKILLS"
-                    title="Developer disciplines"
+                    label="TECH STACK"
+                    title="Technical skills"
                     titleId="disciplines-title"
                 />
 
@@ -58,7 +58,7 @@ const ProfileDetails = ({ player, disciplines, buildFocus }) => {
             <section className={styles.focusSection} aria-labelledby="focus-title">
                 <SectionHeading
                     number="03"
-                    label="ACTIVE QUESTS"
+                    label="FOCUS AREAS"
                     title="What I build"
                     titleId="focus-title"
                 />

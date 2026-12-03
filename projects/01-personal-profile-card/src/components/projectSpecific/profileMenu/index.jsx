@@ -44,7 +44,7 @@ const ProfileMenu = ({
     isOpen,
     onClose,
     triggerRef,
-    player,
+    profile,
     websiteUrl,
     repositoryUrl,
     onlineLinks,
@@ -148,10 +148,10 @@ const ProfileMenu = ({
                     <section className={styles.profileCard} aria-label="Profile information">
                         <img src="/profile.png" alt="" width="56" height="56" />
                         <div>
-                            <h3>{player.name}</h3>
-                            <p>{player.title} <span aria-hidden="true">·</span> {player.location}</p>
+                            <h3>{profile.name}</h3>
+                            <p>{profile.title} <span aria-hidden="true">·</span> {profile.location}</p>
                         </div>
-                        <p className={styles.bio}>{player.bio}</p>
+                        <p className={styles.bio}>{profile.bio}</p>
                     </section>
 
                     <section className={styles.quickLinks} aria-label="Featured links">

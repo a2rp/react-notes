@@ -1,4 +1,4 @@
-.playerCard {
+.profileCard {
     display: grid;
     overflow: hidden;
     grid-template-columns: minmax(19rem, 0.9fr) minmax(0, 1.1fr);
@@ -12,13 +12,13 @@
 }
 
 @media (max-width: 60rem) {
-    .playerCard {
+    .profileCard {
         grid-template-columns: minmax(17rem, 0.85fr) minmax(0, 1.15fr);
     }
 }
 
 @media (max-width: 45rem) {
-    .playerCard {
+    .profileCard {
         grid-template-columns: 1fr;
         border-radius: 1.25rem;
     }
