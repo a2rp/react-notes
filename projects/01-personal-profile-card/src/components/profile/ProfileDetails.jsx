@@ -25,7 +25,7 @@ const ProfileDetails = ({ player, disciplines, buildFocus }) => {
                     label="FIELD NOTES"
                     title="Player bio"
                     titleId="bio-title"
-                    sigil="\u2733"
+                    sigil={"\u2733"}
                 />
                 <p className={styles.bioText}>{player.bio}</p>
             </section>
