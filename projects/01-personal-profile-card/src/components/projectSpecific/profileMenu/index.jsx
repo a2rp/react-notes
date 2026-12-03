@@ -1,9 +1,32 @@
 import { useEffect, useRef } from "react";
-import { FiX } from "react-icons/fi";
+import {
+    FaCodepen,
+    FaFacebookF,
+    FaGithub,
+    FaLinkedinIn,
+    FaMugHot,
+    FaPatreon,
+    FaYoutube,
+} from "react-icons/fa6";
+import { FiArrowUpRight, FiExternalLink, FiGlobe, FiHeart, FiMail, FiX } from "react-icons/fi";
 import styles from "./styles.module.css";
 
-const ExternalLink = ({ label, detail, href, onNavigate }) => {
+const linkIcons = {
+    github: FaGithub,
+    linkedin: FaLinkedinIn,
+    facebook: FaFacebookF,
+    youtube: FaYoutube,
+    codepen: FaCodepen,
+    email: FiMail,
+    support: FiHeart,
+    coffee: FaMugHot,
+    patreon: FaPatreon,
+    website: FiGlobe,
+};
+
+const ExternalLink = ({ label, detail, href, icon, onNavigate }) => {
     const isEmail = href.startsWith("mailto:");
+    const Icon = linkIcons[icon] ?? FiExternalLink;
 
     return (
         <a
@@ -13,11 +36,17 @@ const ExternalLink = ({ label, detail, href, onNavigate }) => {
             rel={isEmail ? undefined : "noreferrer"}
             onClick={onNavigate}
         >
+            <span className={styles.linkIcon} aria-hidden="true">
+                <Icon />
+            </span>
             <span className={styles.linkCopy}>
                 <span className={styles.linkLabel}>{label}</span>
                 <span className={styles.linkDetail}>{detail}</span>
             </span>
-            <span className={styles.externalLabel}>OPEN</span>
+            <span className={styles.externalLabel}>
+                <span>OPEN</span>
+                <FiArrowUpRight aria-hidden="true" />
+            </span>
         </a>
     );
 };
@@ -26,12 +55,13 @@ const LinkGroup = ({ title, links, onNavigate }) => (
     <section className={styles.linkGroup} aria-label={title}>
         <h3>{title}</h3>
         <ul>
-            {links.map(({ label, detail, href }) => (
+            {links.map(({ label, detail, href, icon }) => (
                 <li key={href}>
                     <ExternalLink
                         label={label}
                         detail={detail}
                         href={href}
+                        icon={icon}
                         onNavigate={onNavigate}
                     />
                 </li>
@@ -156,12 +186,20 @@ const ProfileMenu = ({
 
                     <section className={styles.quickLinks} aria-label="Featured links">
                         <a href={websiteUrl} target="_blank" rel="noreferrer" onClick={onClose}>
-                            <span>Portfolio website</span>
-                            <span>{websiteUrl.replace(/^https:\/\//, "").replace(/\/$/, "")}</span>
+                            <span className={styles.quickLinkIcon} aria-hidden="true"><FiGlobe /></span>
+                            <span className={styles.quickLinkCopy}>
+                                <span>Portfolio website</span>
+                                <span>{websiteUrl.replace(/^https:\/\//, "").replace(/\/$/, "")}</span>
+                            </span>
+                            <FiArrowUpRight className={styles.quickLinkArrow} aria-hidden="true" />
                         </a>
                         <a href={repositoryUrl} target="_blank" rel="noreferrer" onClick={onClose}>
-                            <span>Project source</span>
-                            <span>GitHub repository</span>
+                            <span className={styles.quickLinkIcon} aria-hidden="true"><FaGithub /></span>
+                            <span className={styles.quickLinkCopy}>
+                                <span>Project source</span>
+                                <span>GitHub repository</span>
+                            </span>
+                            <FiArrowUpRight className={styles.quickLinkArrow} aria-hidden="true" />
                         </a>
                     </section>
 
