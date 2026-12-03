@@ -9,6 +9,7 @@ const Header = ({
     isMenuOpen = false,
     menuButtonRef,
     onMenuToggle,
+    showMenuButton = true,
 }) => {
     const brandMark = name.trim().charAt(0).toUpperCase() || "P";
 
@@ -32,35 +33,39 @@ const Header = ({
                     <span className={styles.brandName}>{name}</span>
                 </a>
 
-                <nav className={styles.navigation} aria-label="Project actions">
-                    {repositoryUrl && (
-                        <a
-                            className={styles.navLink}
-                            href={repositoryUrl}
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="View project code on GitHub"
-                        >
-                            <FaGithub className={styles.githubIcon} aria-hidden="true" />
-                            <span>Code</span>
-                        </a>
-                    )}
-                    <button
-                        ref={menuButtonRef}
-                        className={styles.menuButton}
-                        type="button"
-                        aria-label={isMenuOpen ? "Close profile menu" : "Open profile menu"}
-                        aria-expanded={isMenuOpen}
-                        aria-controls="profile-menu-drawer"
-                        onClick={onMenuToggle}
-                    >
-                        {isMenuOpen ? (
-                            <FiX aria-hidden="true" />
-                        ) : (
-                            <FiMenu aria-hidden="true" />
+                {(repositoryUrl || showMenuButton) && (
+                    <nav className={styles.navigation} aria-label="Project actions">
+                        {repositoryUrl && (
+                            <a
+                                className={styles.navLink}
+                                href={repositoryUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label="View project code on GitHub"
+                            >
+                                <FaGithub className={styles.githubIcon} aria-hidden="true" />
+                                <span>Code</span>
+                            </a>
                         )}
-                    </button>
-                </nav>
+                        {showMenuButton && (
+                            <button
+                                ref={menuButtonRef}
+                                className={styles.menuButton}
+                                type="button"
+                                aria-label={isMenuOpen ? "Close profile menu" : "Open profile menu"}
+                                aria-expanded={isMenuOpen}
+                                aria-controls="profile-menu-drawer"
+                                onClick={onMenuToggle}
+                            >
+                                {isMenuOpen ? (
+                                    <FiX aria-hidden="true" />
+                                ) : (
+                                    <FiMenu aria-hidden="true" />
+                                )}
+                            </button>
+                        )}
+                    </nav>
+                )}
             </div>
         </header>
     );
