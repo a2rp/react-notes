@@ -67,6 +67,83 @@
     gap: clamp(0.75rem, 3vw, 1.5rem);
 }
 
+.menuWrapper {
+    position: relative;
+}
+
+.menuButton {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-full);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.025));
+    box-shadow: var(--shadow-sm);
+    color: var(--color-text);
+    cursor: pointer;
+    transition:
+        background-color 160ms ease,
+        border-color 160ms ease,
+        color 160ms ease,
+        transform 160ms ease;
+}
+
+.menuButton svg {
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+.menuButton:hover {
+    transform: translateY(-1px);
+    border-color: #686868;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-link-hover);
+}
+
+.menuButton:focus-visible,
+.menuPanel a:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.menuPanel {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 0.75rem);
+    right: 0;
+    display: grid;
+    width: min(15rem, calc(100vw - 2 * var(--page-gutter)));
+    gap: 0.25rem;
+    padding: 0.65rem;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background: #121212;
+    box-shadow: var(--shadow-md);
+}
+
+.menuEyebrow {
+    padding: 0.45rem 0.65rem 0.35rem;
+    color: var(--color-text-subtle);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.menuPanel a {
+    padding: 0.65rem;
+    border-radius: var(--radius-sm);
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+.menuPanel a:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--color-text);
+}
+
 .navLink {
     display: inline-flex;
     min-height: 2.5rem;
@@ -109,6 +186,7 @@
 
     .navigation {
         flex: 0 0 auto;
+        gap: 0.5rem;
     }
 
     .navLink {
