@@ -1,4 +1,4 @@
-import styles from "./Profile.module.css";
+import styles from "./styles.module.css";
 
 const ProfileHero = ({ player, links }) => {
     return (

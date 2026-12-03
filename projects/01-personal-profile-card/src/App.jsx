@@ -1,6 +1,6 @@
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
-import ProfileCard from "./components/project-specific/profile/ProfileCard";
+import ProfileCard from "./components/project-specific/profile/profile-card";
 import { player, projectRepository, websiteUrl } from "./data/profile";
 import styles from "./App.module.css";
 

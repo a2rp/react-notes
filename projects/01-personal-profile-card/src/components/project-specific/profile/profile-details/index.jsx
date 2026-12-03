@@ -1,4 +1,4 @@
-import styles from "./Profile.module.css";
+import styles from "./styles.module.css";
 
 const SectionHeading = ({ number, label, title, titleId, sigil }) => (
     <div className={styles.sectionHeading}>
