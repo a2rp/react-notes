@@ -7,7 +7,7 @@ const App = () => {
         <div className={styles.page}>
             <Header
                 name="OpenBench React Intro"
-                shortName="OpenBench"
+                shortName="ORI"
                 logoSrc="/logo.png"
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/chapters/001-react-introduction-and-first-app/projects/openbench-react-intro"
                 showMenuButton={false}
