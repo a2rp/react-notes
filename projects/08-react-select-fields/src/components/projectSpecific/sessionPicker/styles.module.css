@@ -1,0 +1,248 @@
+﻿.sessionPicker {
+    display: grid;
+    width: min(100%, 58rem);
+    gap: 1rem;
+}
+
+.card {
+    overflow: hidden;
+    border: 1px solid rgba(158, 190, 255, 0.2);
+    border-radius: 1.5rem;
+    background: linear-gradient(150deg, rgba(21, 34, 57, 0.98), rgba(13, 20, 34, 0.98));
+    box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.32);
+}
+
+.cardHeading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: clamp(1.25rem, 4vw, 2.25rem);
+    border-bottom: 1px solid rgba(158, 190, 255, 0.15);
+}
+
+.eyebrow {
+    margin-bottom: 0.55rem;
+    color: #9fc5ff;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    letter-spacing: -0.045em;
+}
+
+.introText {
+    max-width: 19rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(13rem, 0.9fr);
+    gap: clamp(1.25rem, 4vw, 2rem);
+    padding: clamp(1.25rem, 4vw, 2.25rem);
+}
+
+.form {
+    display: grid;
+    align-content: start;
+    gap: 0.6rem;
+}
+
+.label {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.selectWrap {
+    position: relative;
+}
+
+.select {
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.75rem 2.75rem 0.75rem 0.9rem;
+    border: 1px solid rgba(158, 190, 255, 0.27);
+    border-radius: var(--radius-md);
+    appearance: none;
+    background: rgba(5, 11, 21, 0.66);
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+.select:focus-visible {
+    border-color: #9fc5ff;
+    outline-color: #9fc5ff;
+}
+
+.select option {
+    background: #101a2b;
+    color: var(--color-text);
+}
+
+.selectIcon {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    color: #9fc5ff;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.helpText {
+    color: var(--color-text-subtle);
+    font-size: 0.78rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    margin-top: 0.75rem;
+}
+
+.submitButton,
+.clearButton {
+    min-height: 2.75rem;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition:
+        background-color 160ms ease,
+        border-color 160ms ease,
+        color 160ms ease,
+        transform 160ms ease;
+}
+
+.submitButton {
+    background: #9fc5ff;
+    color: #0b1525;
+}
+
+.submitButton:hover {
+    background: #c0d8ff;
+    transform: translateY(-1px);
+}
+
+.clearButton {
+    border-color: rgba(158, 190, 255, 0.24);
+    background: transparent;
+    color: var(--color-text-muted);
+}
+
+.clearButton:hover {
+    border-color: rgba(158, 190, 255, 0.5);
+    background: rgba(158, 190, 255, 0.08);
+    color: var(--color-text);
+}
+
+.details {
+    min-width: 0;
+    min-height: 100%;
+    padding: 1.15rem;
+    border: 1px solid rgba(158, 190, 255, 0.18);
+    border-radius: var(--radius-lg);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(87, 133, 203, 0.16), transparent 65%),
+        rgba(6, 13, 24, 0.56);
+}
+
+.detailsTitle {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.sessionName {
+    margin-bottom: 1rem;
+    color: #d8e7ff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.facts {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.facts div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid rgba(158, 190, 255, 0.14);
+    font-size: 0.82rem;
+}
+
+.facts dt {
+    color: var(--color-text-subtle);
+}
+
+.facts dd {
+    color: var(--color-text);
+    font-weight: 600;
+    text-align: right;
+}
+
+.emptyDetails {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+}
+
+.status,
+.confirmation {
+    min-height: 3.5rem;
+    padding: 1rem clamp(1.25rem, 4vw, 2.25rem);
+    border-top: 1px solid rgba(158, 190, 255, 0.15);
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+}
+
+.confirmation {
+    background: rgba(109, 169, 255, 0.08);
+    color: #c4dcff;
+}
+
+.note {
+    padding-inline: 0.25rem;
+    color: var(--color-text-subtle);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+@media (max-width: 42rem) {
+    .cardHeading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 24rem) {
+    .actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .submitButton,
+    .clearButton {
+        transition: none;
+    }
+}
