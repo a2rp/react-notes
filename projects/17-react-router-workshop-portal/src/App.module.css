@@ -1,0 +1,22 @@
+.page {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+    flex-direction: column;
+    background: var(--color-page);
+}
+
+.page > header,
+.page > footer,
+.main {
+    position: relative;
+    z-index: 1;
+}
+
+.main {
+    width: min(100%, 78rem);
+    flex: 1;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 4vw, 3rem) var(--page-gutter);
+}
