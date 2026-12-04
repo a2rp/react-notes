@@ -18,6 +18,8 @@
     display: grid;
     align-content: center;
     width: min(100%, 82rem);
+    min-height: 100vh;
+    min-height: 100dvh;
     flex: 1;
     justify-items: center;
     gap: clamp(1.5rem, 4vw, 3rem);
