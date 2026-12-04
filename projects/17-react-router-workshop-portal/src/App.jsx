@@ -5,7 +5,7 @@ import styles from "./App.module.css";
 const App = () => {
     return (
         <div id="top" className={styles.page}>
-            <Header name="React Router Workshop Portal" logoSrc="/logo.png" showMenuButton={false} />
+            <Header name="React Router Workshop Portal" logoSrc="/logo.png" repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/17-react-router-workshop-portal" showMenuButton={false} />
             <main className={styles.main} />
             <Footer name="React Router Workshop Portal" />
         </div>
