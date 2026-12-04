@@ -5,7 +5,7 @@ import styles from "./App.module.css";
 const App = () => {
     return (
         <div className={styles.page} id="top">
-            <Header name="React Styled Components Picker" />
+            <Header name="React Styled Components Picker" logoSrc="/logo.png" />
             <main className={styles.main} />
             <Footer name="React Styled Components Picker" />
         </div>
@@ -13,3 +13,4 @@ const App = () => {
 };
 
 export default App;
+
