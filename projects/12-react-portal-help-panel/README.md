@@ -33,10 +33,13 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Page eyebrow: React practice / 12
 - Page heading: Let help escape the card.
 - Introduction: The schedule card clips its contents. Open the help panel to see a portal render outside that boundary.
+- Card label: OpenBench schedule
 - Card heading: OpenBench workshop schedule
-- Card description: Open the help panel to see how a portal can render outside this boundary.
+- Card description: This card clips its contents. Open the help panel to see how a portal can render outside this boundary.
 - Help toggle button: Show help panel or Hide help panel
 - Card click count: Clicks handled by the card: [count]
+- Event hint: The help panel is outside this card in the DOM. Its clicks still reach this React click handler.
+- Portal eyebrow: OpenBench support
 - Portal label: Workshop help
 - Help text: Pick a session from the schedule, then use the registration form to reserve your place.
 - Close button: Close help panel
