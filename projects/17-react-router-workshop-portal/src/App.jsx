@@ -1,5 +1,3 @@
-﻿import "./App.css";
-
-const App = () => <main />;
+﻿const App = () => <main />;
 
 export default App;
