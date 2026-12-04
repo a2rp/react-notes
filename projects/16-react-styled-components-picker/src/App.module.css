@@ -1,0 +1,26 @@
+.page {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+    flex-direction: column;
+    background: var(--color-page);
+}
+
+.page > header,
+.page > footer,
+.main {
+    position: relative;
+    z-index: 1;
+}
+
+.main {
+    display: grid;
+    align-content: center;
+    width: min(100%, 82rem);
+    flex: 1;
+    justify-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    margin-inline: auto;
+    padding: clamp(1.5rem, 5vw, 4rem) var(--page-gutter);
+}
