@@ -1,16 +1,48 @@
-# React + Vite
+# React Radio Choice
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly workshop time picker for practicing controlled radio groups. Choose one session, see the selected time, and save a local confirmation. The project does not send a booking to a server.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website URL will be added after manual deployment. The project source is available in the [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/11-react-radio-choice).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root, run:
 
-## Expanding the Oxlint configuration
+~~~bash
+cd projects/11-react-radio-choice
+npm install
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Open the local address printed by Vite. To create and preview a production build, run:
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+The project also includes npm run lint for Oxlint. The production build targets ES2019 and does not generate source maps.
+
+## Page text
+
+- Header: React Radio Choice
+- Short header title: RRC
+- Header link: Code
+- Page eyebrow: React practice / 11
+- Page heading: Choose a workshop time
+- Introduction: Select the session that works best for you.
+- Form heading: Available sessions
+- Session options: Morning session at 9:30 AM, Afternoon session at 1:30 PM, Evening session at 5:30 PM
+- Submit button: Save session
+- Summary heading: Your selection
+- Initial summary: No session selected yet.
+- Saved message: Your choice of [session label in lowercase] was saved in this page.
+- Local data note: Session choices are displayed and confirmed in this page only.
+- Footer section: Find me online
+- Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
+- Footer section: Support my work
+- Support links: Support page, Buy Me a Coffee, Patreon
+- Copyright: © [current year] React Radio Choice. All rights reserved.
+- Developer credit: Developed by Ashish Ranjan
