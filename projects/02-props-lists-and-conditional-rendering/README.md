@@ -1,16 +1,54 @@
-# React + Vite
+# Props, Lists and Conditional Rendering
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly React page for exploring how props, arrays, and conditions work together. The page displays a small workshop list from static data and uses one reusable component to present each item.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website URL will be added after manual deployment. The project source is available in the [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/02-props-lists-and-conditional-rendering).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root, run:
 
-## Expanding the Oxlint configuration
+```bash
+cd projects/02-props-lists-and-conditional-rendering
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Open the local address printed by Vite. To create and preview a production build, run:
+
+```bash
+npm run build
+npm run preview
+```
+
+The project also includes `npm run lint` for Oxlint.
+
+## Page text
+
+The page displays the following text:
+
+- Header: Props, Lists and Conditional Rendering
+- Header link: Code
+- Page heading: Learn with a simple workshop list
+- Introduction: Each workshop card receives its details as props, appears from a list, and shows availability only when it applies.
+- Workshop: Pass details as props
+- Workshop description: Give a reusable component a title, description, and topic list.
+- Workshop topics: Props, Reusable components
+- Workshop availability: Open
+- Workshop: Render items from a list
+- Workshop description: Use an array of workshop details to render each card.
+- Workshop topics: Arrays, map()
+- Workshop availability: Open
+- Workshop: Show content conditionally
+- Workshop description: Display an availability message only for workshops that have spaces.
+- Workshop topics: Conditions, JSX
+- Next section heading: What to notice
+- Next section text: The same component receives different props for each workshop, and the list is rendered from an array.
+- Footer section: Find me online
+- Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
+- Footer section: Support my work
+- Support links: Support page, Buy Me a Coffee, Patreon
+- Copyright: © [current year] Ashish Ranjan. All rights reserved.
+- Developer credit: Developed by Ashish Ranjan
