@@ -5,11 +5,25 @@
     min-height: 100dvh;
     flex-direction: column;
     background:
-        radial-gradient(ellipse 58% 38% at 50% -8%, rgba(255, 255, 255, 0.12), transparent 72%),
-        radial-gradient(ellipse 42% 48% at 0% 42%, rgba(160, 160, 160, 0.1), transparent 74%),
-        radial-gradient(ellipse 38% 44% at 100% 68%, rgba(205, 205, 205, 0.075), transparent 76%),
-        radial-gradient(ellipse 56% 42% at 48% 110%, rgba(132, 132, 132, 0.12), transparent 72%),
-        linear-gradient(138deg, #070707 0%, #121212 38%, #090909 70%, #151515 100%);
+        linear-gradient(
+            128deg,
+            transparent 0 29%,
+            rgba(255, 255, 255, 0.055) 29.1% 29.3%,
+            transparent 29.4% 100%
+        ),
+        linear-gradient(
+            32deg,
+            transparent 0 62%,
+            rgba(255, 255, 255, 0.04) 62.1% 62.25%,
+            transparent 62.35% 100%
+        ),
+        linear-gradient(
+            154deg,
+            #171819 0%,
+            #060607 40%,
+            #111213 70%,
+            #050506 100%
+        );
 }
 
 .page::before {
@@ -17,13 +31,27 @@
     z-index: 0;
     inset: 0;
     background-image:
-        radial-gradient(circle, rgba(226, 226, 226, 0.62) 1px, transparent 1.7px),
-        radial-gradient(circle, rgba(146, 146, 146, 0.45) 1px, transparent 1.8px);
-    background-position: 0 0, 31px 44px;
-    background-size: 83px 83px, 127px 127px;
+        repeating-linear-gradient(
+            151deg,
+            transparent 0 53px,
+            rgba(255, 255, 255, 0.035) 53px 54px,
+            transparent 55px 107px
+        ),
+        repeating-linear-gradient(
+            61deg,
+            transparent 0 161px,
+            rgba(255, 255, 255, 0.025) 162px 163px,
+            transparent 164px 326px
+        );
+    background-position: 17px -40px, 96px 23px;
     content: "";
-    mask-image: linear-gradient(180deg, transparent 3%, #000 36%, #000 78%, transparent);
-    opacity: 0.22;
+    mask-image: linear-gradient(
+        125deg,
+        transparent 4%,
+        #000 24% 78%,
+        transparent
+    );
+    opacity: 0.5;
     pointer-events: none;
 }
 
