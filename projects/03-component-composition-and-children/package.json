@@ -2,6 +2,7 @@
   "name": "03-component-composition-and-children",
   "private": true,
   "version": "0.0.0",
+  "description": "A beginner React page demonstrating component composition and the children prop.",
   "type": "module",
   "scripts": {
     "dev": "vite",
