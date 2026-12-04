@@ -1,5 +1,6 @@
 {
   "name": "openbench-react-intro",
+  "description": "A beginner React page introducing JSX and component structure through a static workshop screen.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
