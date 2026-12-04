@@ -33,17 +33,22 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Page eyebrow: React practice / 10
 - Page heading: Choose what you want to learn.
 - Introduction: Pick the topics that interest you, accept the workshop terms, and review your choices.
-- Form heading: OpenBench workshop preferences
+- Form eyebrow: OpenBench workshop preferences
+- Form heading: Make this workshop yours.
 - Form description: Choose the sessions you are interested in.
 - Checkbox group heading: Workshop topics
-- Topic choices: Reusable components, Accessible forms, State and user interactions
+- Topic 1: Reusable components. Build a page from small, understandable interface pieces.
+- Topic 2: Accessible forms. Give inputs clear labels and helpful structure.
+- Topic 3: State and user interactions. Keep the screen in sync when a person makes a choice.
 - Consent checkbox: I agree to the workshop participation terms.
 - Submit button: Save preferences
 - Reset button: Reset choices
-- Preview heading: Your current choices
-- Empty preview: No workshop topics selected yet.
+- Summary eyebrow: Your selection
+- Summary heading: Your current choices
+- Empty summary: No workshop topics selected yet.
 - Consent status: Terms accepted: Yes or No
-- Saved status: Preferences saved in this page.
+- Saved status: Preferences saved in this page. Submitted topic IDs: [selected IDs or none]. Consent: [yes or no].
+- Local data note: Your choices stay in this page. No information is sent to a server.
 - Footer section: Find me online
 - Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
 - Footer section: Support my work
