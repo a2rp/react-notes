@@ -52,6 +52,10 @@
     object-fit: contain;
 }
 
+.brandNameShort {
+    display: none;
+}
+
 .brandName {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -137,6 +141,13 @@
 }
 
 @media (max-width: 30rem) {
+    .brandNameFull {
+        display: none;
+    }
+
+    .brandNameShort {
+        display: inline;
+    }
     .inner {
         gap: 0.75rem;
     }

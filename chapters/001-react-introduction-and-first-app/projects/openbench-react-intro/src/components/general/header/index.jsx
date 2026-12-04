@@ -4,6 +4,7 @@ import { FiMenu, FiX } from "react-icons/fi";
 
 const Header = ({
     name = "Personal Profile",
+    shortName,
     logoSrc,
     repositoryUrl,
     isMenuOpen = false,
@@ -30,7 +31,16 @@ const Header = ({
                             {brandMark}
                         </span>
                     )}
-                    <span className={styles.brandName}>{name}</span>
+                    <span className={styles.brandName}>
+                        {shortName ? (
+                            <>
+                                <span className={styles.brandNameFull}>{name}</span>
+                                <span className={styles.brandNameShort}>{shortName}</span>
+                            </>
+                        ) : (
+                            name
+                        )}
+                    </span>
                 </a>
 
                 {(repositoryUrl || showMenuButton) && (
