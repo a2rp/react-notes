@@ -3,6 +3,7 @@ import { OverlayScrollbars } from "overlayscrollbars";
 import "overlayscrollbars/overlayscrollbars.css";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
+import WorkshopSchedule from "./components/projectSpecific/workshopSchedule";
 import styles from "./App.module.css";
 
 const App = () => {
@@ -26,7 +27,9 @@ const App = () => {
                 logoSrc="/logo.png"
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/14-react-component-styling"
             />
-            <main className={styles.main} />
+            <main className={styles.main}>
+                <WorkshopSchedule />
+            </main>
             <Footer
                 name="React Component Styling"
                 developerName="Ashish Ranjan"
