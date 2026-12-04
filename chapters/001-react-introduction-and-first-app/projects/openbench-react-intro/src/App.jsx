@@ -1,8 +1,24 @@
+import { useEffect } from "react";
+import { useOverlayScrollbars } from "overlayscrollbars-react";
+import "overlayscrollbars/overlayscrollbars.css";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
 import styles from "./App.module.css";
 
 const App = () => {
+    const [initializeOverlayScrollbars] = useOverlayScrollbars({
+        options: {
+            scrollbars: {
+                autoHide: "move",
+                theme: "os-theme-light",
+            },
+        },
+    });
+
+    useEffect(() => {
+        initializeOverlayScrollbars(document.body);
+    }, [initializeOverlayScrollbars]);
+
     return (
         <div className={styles.page}>
             <Header
