@@ -1,21 +1,26 @@
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
 import RadioChoice from "./components/projectSpecific/radioChoice";
+import styles from "./App.module.css";
 
 const App = () => {
     return (
-        <div id="top">
+        <div className={styles.page} id="top">
             <Header
                 name="React Radio Choice"
                 shortName="RRC"
                 logoSrc="/logo.png"
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/11-react-radio-choice"
             />
-            <main>
-                <section aria-labelledby="page-title">
-                    <p>React practice / 11</p>
-                    <h1 id="page-title">Choose a workshop time</h1>
-                    <p>Select the session that works best for you.</p>
+            <main className={styles.main}>
+                <section className={styles.intro} aria-labelledby="page-title">
+                    <p className={styles.eyebrow}>React practice / 11</p>
+                    <h1 className={styles.title} id="page-title">
+                        Choose a workshop time
+                    </h1>
+                    <p className={styles.description}>
+                        Select the session that works best for you.
+                    </p>
                 </section>
                 <RadioChoice />
             </main>
