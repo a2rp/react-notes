@@ -1,0 +1,245 @@
+.layout {
+    width: 100%;
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+    border: 1px solid rgba(32, 55, 49, 0.18);
+    border-radius: 2rem;
+    background: rgba(255, 255, 255, 0.58);
+    box-shadow: 0 1.5rem 5rem rgba(61, 67, 51, 0.12);
+    backdrop-filter: blur(14px);
+}
+
+.kickerRow,
+.liveStatus,
+.contentGrid,
+.navLink {
+    display: flex;
+}
+
+.kickerRow {
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(32, 55, 49, 0.16);
+}
+
+.kicker,
+.overline,
+.sidebarLabel {
+    color: #596d60;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.liveStatus {
+    align-items: center;
+    gap: 0.5rem;
+    color: #345c4c;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.statusDot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #d06d48;
+    box-shadow: 0 0 0 0.25rem rgba(208, 109, 72, 0.16);
+}
+
+.intro {
+    max-width: 44rem;
+    padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+.overline {
+    margin-bottom: 0.9rem;
+    color: #a34e38;
+}
+
+.intro h1 {
+    max-width: 13ch;
+    color: #203731;
+    font-size: clamp(2.5rem, 5.5vw, 5rem);
+    font-weight: 750;
+    letter-spacing: -0.065em;
+    line-height: 0.98;
+}
+
+.introCopy {
+    max-width: 37rem;
+    margin-top: 1.25rem;
+    color: #586a60;
+    font-size: clamp(1rem, 1.7vw, 1.15rem);
+    line-height: 1.75;
+}
+
+.contentGrid {
+    align-items: stretch;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    padding-top: clamp(1.25rem, 3vw, 2rem);
+    border-top: 1px solid rgba(32, 55, 49, 0.16);
+}
+
+.sidebar {
+    display: flex;
+    width: min(100%, 15rem);
+    flex: 0 0 15rem;
+    flex-direction: column;
+}
+
+.sidebarLabel {
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+}
+
+.navigation {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 0.9rem;
+}
+
+.navLink {
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+    padding: 0.8rem 0.75rem;
+    border: 1px solid transparent;
+    border-radius: 0.85rem;
+    color: #314a3d;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+        background-color 180ms ease,
+        border-color 180ms ease,
+        color 180ms ease,
+        transform 180ms ease;
+}
+
+.navLink:hover {
+    transform: translateX(0.2rem);
+    color: #873e2c;
+}
+
+.navLinkActive {
+    border-color: rgba(34, 97, 74, 0.18);
+    background: #244f40;
+    color: #fffaf0;
+}
+
+.navLinkActive:hover {
+    color: #fffaf0;
+}
+
+.navNumber {
+    color: #bd6849;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+}
+
+.navLinkActive .navNumber {
+    color: #f3c19b;
+}
+
+.navArrow {
+    margin-left: auto;
+    opacity: 0.65;
+}
+
+.routeNote {
+    margin-top: auto;
+    padding: 1rem;
+    border: 1px solid rgba(32, 55, 49, 0.14);
+    border-radius: 1rem;
+    background: rgba(244, 238, 223, 0.76);
+}
+
+.routeNoteTitle {
+    margin-top: 0.75rem;
+    color: #203731;
+    font-size: 0.92rem;
+    font-weight: 750;
+}
+
+.routeNoteCopy {
+    margin-top: 0.4rem;
+    color: #66766c;
+    font-size: 0.77rem;
+    line-height: 1.6;
+}
+
+.outlet {
+    min-width: 0;
+    flex: 1;
+}
+
+@media (max-width: 52rem) {
+    .contentGrid {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-basis: auto;
+    }
+
+    .navigation {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .navLink {
+        justify-content: center;
+        gap: 0.4rem;
+        padding-inline: 0.45rem;
+        font-size: 0.75rem;
+    }
+
+    .navArrow {
+        display: none;
+    }
+
+    .routeNote {
+        display: none;
+    }
+}
+
+@media (max-width: 34rem) {
+    .layout {
+        padding: 1rem;
+        border-radius: 1.25rem;
+    }
+
+    .kickerRow {
+        align-items: flex-start;
+    }
+
+    .kicker {
+        max-width: 13rem;
+        font-size: 0.58rem;
+    }
+
+    .liveStatus {
+        flex-shrink: 0;
+        font-size: 0.68rem;
+    }
+
+    .navigation {
+        gap: 0.25rem;
+    }
+
+    .navLink {
+        flex-direction: column;
+        gap: 0.2rem;
+        min-height: 3.7rem;
+        font-size: 0.68rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navLink {
+        transition: none;
+    }
+}

@@ -1,0 +1,114 @@
+.page {
+    min-width: 0;
+    color: #203731;
+}
+
+.kicker {
+    color: #a34e38;
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 1.5rem;
+    color: #546b5e;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.backLink:hover {
+    color: #a34e38;
+}
+
+.backLink svg {
+    width: 0.9rem;
+    height: 0.9rem;
+}
+
+.page h2 {
+    max-width: 18ch;
+    margin-top: 0.75rem;
+    color: #203731;
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+}
+
+.lead {
+    max-width: 38rem;
+    margin-top: 0.8rem;
+    color: #637369;
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.sessionMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+
+.sessionMeta span {
+    padding: 0.45rem 0.7rem;
+    border: 1px solid rgba(32, 55, 49, 0.16);
+    border-radius: 999px;
+    background: rgba(255, 253, 246, 0.65);
+    color: #4e6558;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.takeaway {
+    margin-top: 1.75rem;
+    padding: 1.15rem;
+    border: 1px solid rgba(32, 55, 49, 0.16);
+    border-radius: 1rem;
+    background: rgba(255, 253, 246, 0.76);
+}
+
+.takeaway h3,
+.agenda h3 {
+    margin-top: 0.55rem;
+    color: #203731;
+    font-size: 1rem;
+}
+
+.takeaway > p:last-child {
+    margin-top: 0.45rem;
+    color: #637369;
+    font-size: 0.8rem;
+    line-height: 1.65;
+}
+
+.agenda {
+    margin-top: 1.5rem;
+}
+
+.agenda ol {
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 0.8rem;
+    list-style: none;
+}
+
+.agenda li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    color: #4d6256;
+    font-size: 0.8rem;
+}
+
+.agenda li svg {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    color: #438568;
+}
