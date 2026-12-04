@@ -1,16 +1,25 @@
-# React + Vite
+# React CSS Modules Picker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive workshop session picker that demonstrates how CSS Modules keep component class names local. Select an available session to see its selected style, and compare it with a full session that cannot be chosen.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website URL will be added after manual deployment. Source code: [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/15-react-css-modules-picker).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root:
 
-## Expanding the Oxlint configuration
+~~~bash
+cd projects/15-react-css-modules-picker
+npm install
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Build and preview the production version with `npm run build` and `npm run preview`. The production build targets ES2019 and does not generate source maps.
+
+## React concepts
+
+- Import local CSS class mappings from `.module.css` files.
+- Combine mapped classes to represent selection and availability states.
+- Keep shared page defaults in the global stylesheet and component styling in its own module.
