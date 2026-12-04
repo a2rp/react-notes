@@ -1,16 +1,33 @@
-# React + Vite
+# React Component Styling
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small interactive workshop schedule that demonstrates how React class names connect JSX to CSS. Choose a workshop to see the selected card update, and compare each session's filled-seat bar.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website will be added after manual deployment. The source code is available in the [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/14-react-component-styling).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root, run:
 
-## Expanding the Oxlint configuration
+~~~bash
+cd projects/14-react-component-styling
+npm install
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Create and preview a production build with:
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+Run the project lint check with `npm run lint`. The production build targets ES2019 and does not generate source maps.
+
+## React concepts
+
+- Use `className` in JSX to connect rendered elements to CSS rules.
+- Choose a visual class from component state to show which workshop is selected.
+- Use an inline style for the data-driven seat meter width.
+- Keep hover, focus, and responsive rules in stylesheets.
