@@ -1,4 +1,4 @@
-/* Global design tokens */
+﻿/* Global design tokens */
 :root {
     color-scheme: dark;
     font-family:
@@ -60,7 +60,6 @@
 }
 
 html {
-    min-width: 320px;
     min-height: 100%;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
@@ -68,7 +67,6 @@ html {
 }
 
 body {
-    min-width: 320px;
     min-height: 100vh;
     min-height: 100dvh;
     background: var(--color-page);
