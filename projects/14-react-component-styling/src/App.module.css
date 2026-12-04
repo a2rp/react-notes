@@ -1,9 +1,32 @@
 .page {
+    position: relative;
+    isolation: isolate;
     display: flex;
     min-height: 100vh;
     min-height: 100dvh;
     flex-direction: column;
-    background: var(--color-page);
+    overflow: clip;
+    background:
+        radial-gradient(ellipse 27rem 21rem at 7% 16%, rgba(226, 144, 69, 0.24), transparent 74%),
+        radial-gradient(ellipse 32rem 24rem at 94% 76%, rgba(63, 111, 164, 0.2), transparent 76%),
+        linear-gradient(132deg, #f3eee2 0%, #e4dfd2 48%, #eee8d9 100%);
+}
+
+.page::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(30, 67, 111, 0.085) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 67, 111, 0.085) 1px, transparent 1px),
+        linear-gradient(rgba(30, 67, 111, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 67, 111, 0.035) 1px, transparent 1px);
+    background-position: center center, center center, center center, center center;
+    background-size: 88px 88px, 88px 88px, 11px 11px, 11px 11px;
+    content: "";
+    mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+    opacity: 0.62;
+    pointer-events: none;
 }
 
 .page > header,
@@ -27,8 +50,7 @@
 }
 
 :global(.os-theme-light) {
-    --os-handle-bg: rgba(45, 55, 72, 0.48);
-    --os-handle-bg-hover: rgba(45, 55, 72, 0.76);
+    --os-handle-bg: rgba(36, 54, 78, 0.48);
+    --os-handle-bg-hover: rgba(36, 54, 78, 0.76);
     --os-handle-bg-active: #244c9d;
 }
-
