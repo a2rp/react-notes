@@ -22,3 +22,9 @@
     margin-inline: auto;
     padding: clamp(1.25rem, 4vw, 3rem) var(--page-gutter);
 }
+
+:global(.os-theme-light) {
+    --os-handle-bg: rgba(210, 230, 255, 0.82);
+    --os-handle-bg-hover: #ffd1a8;
+    --os-handle-bg-active: #ffffff;
+}
