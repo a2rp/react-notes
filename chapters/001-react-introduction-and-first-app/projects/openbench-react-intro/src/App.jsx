@@ -3,6 +3,9 @@ import { useOverlayScrollbars } from "overlayscrollbars-react";
 import "overlayscrollbars/overlayscrollbars.css";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
+import NextSteps from "./components/projectSpecific/nextSteps";
+import PageHeading from "./components/projectSpecific/pageHeading";
+import WelcomePanel from "./components/projectSpecific/welcomePanel";
 import styles from "./App.module.css";
 
 const App = () => {
@@ -28,7 +31,11 @@ const App = () => {
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/chapters/001-react-introduction-and-first-app/projects/openbench-react-intro"
                 showMenuButton={false}
             />
-            <main className={styles.main} />
+            <main className={styles.main}>
+                <PageHeading />
+                <WelcomePanel />
+                <NextSteps />
+            </main>
             <Footer
                 name="OpenBench React Intro"
                 developerName="Ashish Ranjan"
