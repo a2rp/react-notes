@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "An interactive workspace mood picker demonstrating styled-components and dynamic CSS-in-JS styling.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
