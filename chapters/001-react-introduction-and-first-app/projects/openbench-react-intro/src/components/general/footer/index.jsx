@@ -1,6 +1,6 @@
 import styles from "./styles.module.css";
 
-const Footer = ({ name = "Your Name", websiteUrl }) => {
+const Footer = ({ name = "Your Name", developerName = name, websiteUrl }) => {
     const currentYear = new Date().getFullYear();
 
     return (
@@ -19,7 +19,7 @@ const Footer = ({ name = "Your Name", websiteUrl }) => {
                                 target="_blank"
                                 rel="noreferrer"
                             >
-                                {name}
+                                {developerName}
                             </a>
                         </p>
                     )}

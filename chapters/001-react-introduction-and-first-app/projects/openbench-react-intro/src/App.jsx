@@ -13,7 +13,11 @@ const App = () => {
                 showMenuButton={false}
             />
             <main className={styles.main} />
-            <Footer name="OpenBench React Intro" />
+            <Footer
+                name="OpenBench React Intro"
+                developerName="Ashish Ranjan"
+                websiteUrl="https://www.ashishranjan.net"
+            />
         </div>
     );
 };
