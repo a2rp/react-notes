@@ -39,7 +39,7 @@ The page displays the following text:
 - Name label: Your name
 - Email label: Email address
 - Submit button: Send request
-- Empty name error: Please enter a name.
+- Whitespace-only name error: Please enter a name.
 - Successful submission: Thanks, [name]. Your request was handled locally. No message was sent.
 - Next section heading: What to notice
 - Next section text: Each input reads from React state. Typing updates that state, and form submission displays a local confirmation without reloading the page.
@@ -47,5 +47,5 @@ The page displays the following text:
 - Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
 - Footer section: Support my work
 - Support links: Support page, Buy Me a Coffee, Patreon
-- Copyright: © [current year] React Forms. All rights reserved.
+- Copyright: Â© [current year] React Forms. All rights reserved.
 - Developer credit: Developed by Ashish Ranjan
