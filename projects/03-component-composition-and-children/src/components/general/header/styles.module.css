@@ -1,0 +1,97 @@
+.header {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    border-bottom: 1px solid var(--color-border);
+    background: rgba(9, 9, 9, 0.84);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    min-height: 4.5rem;
+    padding-inline: var(--page-gutter);
+}
+
+.brand {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    min-width: 0;
+    gap: 0.75rem;
+    color: var(--color-text);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo {
+    flex: 0 0 auto;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background: #000000;
+    object-fit: contain;
+}
+
+.brandName {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.fullName {
+    display: inline;
+}
+
+.shortName {
+    display: none;
+}
+
+.codeLink {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0.5rem 0.875rem;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-full);
+    color: var(--color-text);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        background-color 160ms ease,
+        border-color 160ms ease;
+}
+
+.codeLink:hover {
+    border-color: var(--color-text-subtle);
+    background: var(--color-primary-soft);
+}
+
+.githubIcon {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+@media (max-width: 30rem) {
+    .fullName {
+        display: none;
+    }
+
+    .shortName {
+        display: inline;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .codeLink {
+        transition: none;
+    }
+}
