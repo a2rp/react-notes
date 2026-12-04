@@ -7,12 +7,13 @@ const App = () => {
         <div className={styles.page} id="top">
             <Header name="React Styled Components Picker" shortName="RSCP" logoSrc="/logo.png" repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/16-react-styled-components-picker" />
             <main className={styles.main} />
-            <Footer name="React Styled Components Picker" />
+            <Footer name="React Styled Components Picker" developerName="Ashish Ranjan" websiteUrl="https://www.ashishranjan.net" />
         </div>
     );
 };
 
 export default App;
+
 
 
 
