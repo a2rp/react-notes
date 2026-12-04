@@ -53,3 +53,6 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Support links: Support page, Buy Me a Coffee, Patreon
 - Copyright: © [current year] React Multi-Field Form. All rights reserved.
 - Developer credit: Developed by Ashish Ranjan
+- Validation message: Complete each required field before reviewing your request.
+- Review status: Request reviewed in this page.
+- Editing behavior: Changing a field clears the previous request preview.
