@@ -42,13 +42,18 @@ The project also includes `npm run lint` for Oxlint. The production build target
 - Helper text: Choose one session before making a request.
 - Submit button: Request a place
 - Clear button: Clear selection
+- Details eyebrow: Your choice
 - Details heading: Session details
 - Initial details: Choose a session to see its details.
 - Selected details: [session title] is on [session time]. There are [open seat count] open seats.
 - Initial status: No session request has been saved.
 - Confirmation: Your request is saved for [session title].
-- Learning section heading: What this example shows
-- Learning points: A controlled select reads its selected value from state; each option has a meaningful value; the selected session drives its details and confirmation.
+- Local data note: This demo saves a session request in the page only. It does not contact a booking service.
+- Learning section eyebrow: What you can learn
+- Learning section heading: One choice keeps the page in sync.
+- Learning card 1: Control the value. React state keeps the selected option and the menu aligned.
+- Learning card 2: Give options meaning. A short session ID connects each menu option to its details.
+- Learning card 3: Respond to a choice. Selection changes update the details and clear an old request.
 - Footer section: Find me online
 - Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
 - Footer section: Support my work
