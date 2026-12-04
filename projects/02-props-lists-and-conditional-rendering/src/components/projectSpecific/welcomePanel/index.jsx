@@ -5,7 +5,7 @@ const WelcomePanel = ({ title, description, topics = [], spotsAvailable = false 
         <article className={styles.card}>
             <div className={styles.cardHeader}>
                 <p className={styles.label}>Workshop</p>
-                {spotsAvailable && <span className={styles.availability}>Spaces available</span>}
+                {spotsAvailable && <span className={styles.availability}>Open</span>}
             </div>
 
             <h3 className={styles.title}>{title}</h3>
