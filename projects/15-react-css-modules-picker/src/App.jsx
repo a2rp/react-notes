@@ -3,6 +3,7 @@ import { OverlayScrollbars } from "overlayscrollbars";
 import "overlayscrollbars/overlayscrollbars.css";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
+import SessionPicker from "./components/projectSpecific/sessionPicker";
 import styles from "./App.module.css";
 
 const App = () => {
@@ -26,7 +27,9 @@ const App = () => {
                 logoSrc="/logo.png"
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/15-react-css-modules-picker"
             />
-            <main className={styles.main} />
+            <main className={styles.main}>
+                <SessionPicker />
+            </main>
             <Footer
                 name="React CSS Modules Picker"
                 developerName="Ashish Ranjan"
