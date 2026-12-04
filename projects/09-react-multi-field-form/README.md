@@ -1,16 +1,55 @@
-# React + Vite
+# React Multi-Field Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly React form that keeps related contact request fields together in one state object. Edit your name, email, topic, or message, then review a local snapshot of the request. The app does not send an email or contact a server.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website URL will be added after manual deployment. The project source is available in the [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/09-react-multi-field-form).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root, run:
 
-## Expanding the Oxlint configuration
+~~~bash
+cd projects/09-react-multi-field-form
+npm install
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Open the local address printed by Vite. To create and preview a production build, run:
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+The project also includes npm run lint for Oxlint. The production build targets ES2019 and does not generate source maps.
+
+## Page text
+
+- Header: React Multi-Field Form
+- Short header title: MFF
+- Header link: Code
+- Page eyebrow: React practice / 09
+- Page heading: Keep every request field in sync.
+- Introduction: Fill in each field, then review the details together before saving your request.
+- Form section label: Send a question
+- Form heading: Contact the workshop team
+- Form description: Share a question about an upcoming workshop.
+- Full name field: Full name
+- Email field: Email address
+- Topic field: What is your question about?
+- Topic options: Workshop schedule, Materials to bring, Accessibility
+- Message field: Message
+- Submit button: Review request
+- Reset button: Reset form
+- Preview heading: Request preview
+- Empty preview: Your completed request will appear here after you review it.
+- Saved preview fields: Name, Email, Topic, Message
+- Local data note: This preview stays in your browser. No email or API request is sent.
+- Footer section: Find me online
+- Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
+- Footer section: Support my work
+- Support links: Support page, Buy Me a Coffee, Patreon
+- Copyright: © [current year] React Multi-Field Form. All rights reserved.
+- Developer credit: Developed by Ashish Ranjan
