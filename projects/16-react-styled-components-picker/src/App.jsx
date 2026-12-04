@@ -3,6 +3,7 @@ import { OverlayScrollbars } from "overlayscrollbars";
 import "overlayscrollbars/overlayscrollbars.css";
 import Footer from "./components/general/footer";
 import Header from "./components/general/header";
+import WorkspaceMoodPicker from "./components/projectSpecific/workspaceMoodPicker";
 import styles from "./App.module.css";
 
 const App = () => {
@@ -26,7 +27,9 @@ const App = () => {
                 logoSrc="/logo.png"
                 repositoryUrl="https://github.com/a2rp/reactjs/tree/main/projects/16-react-styled-components-picker"
             />
-            <main className={styles.main} />
+            <main className={styles.main}>
+                <WorkspaceMoodPicker />
+            </main>
             <Footer
                 name="React Styled Components Picker"
                 developerName="Ashish Ranjan"
