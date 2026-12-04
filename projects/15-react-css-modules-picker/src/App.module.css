@@ -1,10 +1,28 @@
 .page {
     position: relative;
+    isolation: isolate;
     display: flex;
     min-height: 100vh;
     min-height: 100dvh;
     flex-direction: column;
-    background: var(--color-page);
+    overflow: clip;
+    background:
+        radial-gradient(ellipse 31rem 25rem at 8% 12%, rgba(224, 92, 116, 0.31), transparent 73%),
+        radial-gradient(ellipse 34rem 29rem at 92% 72%, rgba(123, 78, 166, 0.24), transparent 76%),
+        linear-gradient(138deg, #f7e6e7 0%, #eee0ec 52%, #f5e4da 100%);
+}
+
+.page::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(81, 47, 80, 0.27) 1px, transparent 1.8px);
+    background-position: 0 0;
+    background-size: 34px 34px;
+    content: "";
+    mask-image: radial-gradient(ellipse 90% 80% at 48% 48%, #000 18%, transparent 100%);
+    opacity: 0.34;
+    pointer-events: none;
 }
 
 .page > header,
@@ -28,7 +46,7 @@
 }
 
 :global(.os-theme-light) {
-    --os-handle-bg: rgba(45, 55, 72, 0.48);
-    --os-handle-bg-hover: rgba(45, 55, 72, 0.76);
-    --os-handle-bg-active: #244c9d;
+    --os-handle-bg: rgba(67, 43, 69, 0.45);
+    --os-handle-bg-hover: rgba(67, 43, 69, 0.76);
+    --os-handle-bg-active: #8a426e;
 }
