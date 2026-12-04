@@ -125,6 +125,7 @@ Examples will be original to this course. A recurring fictional project, OpenBen
 ## Repository structure and current status
 
 - README.md explains the course, its learning path, and how to study it.
-- chapters/ contains one folder per lesson. Each chapter has a notes.md file and a projects/ folder reserved for related hands-on work.
+- chapters/ contains one Markdown file per lesson, named with its lesson number and topic.
+- Keep examples and small exercises in the relevant lesson notes. Do not create per-lesson projects/ folders for small examples.
 
-Fifty-seven lesson notes are currently included. For example, `chapters/001-react-introduction-and-first-app/` contains that lesson's `notes.md` and a `projects/` folder for its practice work. Add future chapters in learning order using the same structure, and place each lesson's projects inside its own folder.
+Fifty-seven lesson notes are currently included. For example, `chapters/001-react-introduction-and-first-app.md` contains the first lesson. Add future lessons directly under `chapters/` as `<number>-<topic>.md` files.

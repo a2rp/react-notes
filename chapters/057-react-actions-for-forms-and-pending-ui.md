@@ -7,7 +7,7 @@
 <hr>
 
 <p align="left"><a href="056-accessibility-essentials-for-react.md">Previous: Accessibility essentials for React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="./">More chapters</a></p>
 
 <hr clear="all">
 
@@ -447,6 +447,6 @@ You are ready to continue when you can use an Action for a form, show its pendin
 <hr>
 
 <p align="left"><a href="056-accessibility-essentials-for-react.md">Previous: Accessibility essentials for React</a></p>
-<p align="right"><a href="../README.md#start-here">More chapters</a></p>
+<p align="right"><a href="./">More chapters</a></p>
 
 <hr clear="all">

@@ -6,7 +6,7 @@
 
 <hr>
 
-<p align="left"><a href="../README.md#start-here">All chapters</a></p>
+<p align="left"><a href="./">All chapters</a></p>
 <p align="right"><a href="002-set-up-a-react-development-environment.md">Next: Set Up a React Development Environment</a></p>
 
 <hr clear="all">
@@ -567,7 +567,7 @@ The next chapter will set up a local React development environment and explain t
 
 <hr>
 
-<p align="left"><a href="../README.md#start-here">All chapters</a></p>
+<p align="left"><a href="./">All chapters</a></p>
 <p align="right"><a href="002-set-up-a-react-development-environment.md">Next: Set Up a React Development Environment</a></p>
 
 <hr clear="all">
