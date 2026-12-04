@@ -1,16 +1,54 @@
-# React + Vite
+# React Textareas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly workshop update form with a controlled textarea, live character count, message validation, and a saved preview. The example keeps its data in the browser and does not contact a server.
 
-Currently, two official plugins are available:
+## Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The live website URL will be added after manual deployment. The project source is available in the [ReactJS repository](https://github.com/a2rp/reactjs/tree/main/projects/06-react-textareas).
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From the ReactJS repository root, run:
 
-## Expanding the Oxlint configuration
+```bash
+cd projects/06-react-textareas
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Open the local address printed by Vite. To create and preview a production build, run:
+
+```bash
+npm run build
+npm run preview
+```
+
+The project also includes `npm run lint` for Oxlint.
+
+## Page text
+
+The page displays the following text:
+
+- Header: React Textareas
+- Short header title: RT
+- Header link: Code
+- Page heading: Share a workshop update
+- Introduction: Write a short update for the people attending your workshop.
+- Textarea label: Your update
+- Placeholder: Share what people should know...
+- Helper text: Keep the update under 300 characters.
+- Initial character count: 300 characters remaining
+- Empty message error: Write a message before saving your update.
+- Save button: Save update
+- Clear button: Clear
+- Preview heading: Saved update
+- Empty preview: Your saved update will appear here.
+- Saved preview: The trimmed message entered in the textarea
+- Next section heading: What to notice
+- Next section text: The textarea value comes from React state. Typing updates the state and character count. Saving trims the message and displays a preview.
+- Footer section: Find me online
+- Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
+- Footer section: Support my work
+- Support links: Support page, Buy Me a Coffee, Patreon
+- Copyright: © [current year] React Textareas. All rights reserved.
+- Developer credit: Developed by Ashish Ranjan
