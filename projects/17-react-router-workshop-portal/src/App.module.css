@@ -16,6 +16,8 @@
 
 .main {
     width: min(100%, 78rem);
+    min-height: 100vh;
+    min-height: 100dvh;
     flex: 1;
     margin-inline: auto;
     padding: clamp(1.25rem, 4vw, 3rem) var(--page-gutter);
