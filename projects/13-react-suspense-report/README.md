@@ -35,6 +35,7 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Introduction: The page remains ready while React loads the workshop report on demand.
 - Report toggle button: Open report or Hide report
 - Loading fallback: Loading the workshop report...
+- Report eyebrow: Workshop data
 - Report heading: Workshop report
 - Report summary: 3 sessions are available.
 - Details toggle: Show sessions or Hide sessions
@@ -45,3 +46,11 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Support links: Support page, Buy Me a Coffee, Patreon
 - Copyright: © [current year] React Suspense Report. All rights reserved.
 - Developer credit: Developed by Ashish Ranjan
+
+## React concepts
+
+- The lazy API loads the report module only after the report is opened.
+- Suspense provides a loading fallback around the report while its code is being loaded.
+- The page heading and report button stay outside the Suspense boundary.
+- The report's session details use component state to show or hide the list.
+- No artificial delay is added to keep the loading fallback visible.
