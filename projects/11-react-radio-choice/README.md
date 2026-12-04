@@ -33,13 +33,21 @@ The project also includes npm run lint for Oxlint. The production build targets 
 - Page eyebrow: React practice / 11
 - Page heading: Choose a workshop time
 - Introduction: Select the session that works best for you.
+- Form eyebrow: Choose one session
 - Form heading: Available sessions
+- Form description: Each time has a different place in the day. Pick the one that suits you.
+- Radio group label: Workshop times
 - Session options: Morning session at 9:30 AM, Afternoon session at 1:30 PM, Evening session at 5:30 PM
+- Option indicator: Selected for the active choice, Choose for other choices
 - Submit button: Save session
+- Reset button: Reset choice
+- Summary eyebrow: Selected time
 - Summary heading: Your selection
 - Initial summary: No session selected yet.
+- Summary detail: [session time], [session label]
+- Initial status: Choose a time and save it to keep a local confirmation.
 - Saved message: Your choice of [session label in lowercase] was saved in this page.
-- Local data note: Session choices are displayed and confirmed in this page only.
+- Local data note: This is a local demonstration. It does not create a workshop booking.
 - Footer section: Find me online
 - Profile links: Portfolio, GitHub, Public repositories, LinkedIn, Facebook, YouTube, CodePen, Email
 - Footer section: Support my work
