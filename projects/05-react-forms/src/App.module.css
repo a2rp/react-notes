@@ -1,0 +1,101 @@
+.page {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+    flex-direction: column;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse 36% 28% at 14% 12%, rgba(255, 255, 255, 0.075), transparent 78%),
+        radial-gradient(ellipse 32% 42% at 88% 78%, rgba(168, 168, 168, 0.075), transparent 76%),
+        linear-gradient(145deg, #080808 0%, #151515 49%, #090909 100%);
+}
+
+.page::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background-image:
+        radial-gradient(circle, rgba(240, 240, 240, 0.38) 1px, transparent 1.7px),
+        radial-gradient(circle, rgba(180, 180, 180, 0.28) 0.8px, transparent 1.55px);
+    background-position: 0 0, 31px 47px;
+    background-size: 73px 73px, 127px 127px;
+    content: "";
+    mask-image: radial-gradient(ellipse 86% 76% at 50% 48%, #000000 8%, transparent 86%);
+    opacity: 0.32;
+    pointer-events: none;
+}
+
+.page > header,
+.page > footer,
+.main {
+    position: relative;
+    z-index: 1;
+}
+
+.main {
+    display: grid;
+    align-content: center;
+    justify-items: stretch;
+    gap: clamp(1.5rem, 4vw, 2.5rem);
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    flex: 1;
+    margin-inline: auto;
+    padding: clamp(2.5rem, 7vw, 5.5rem) var(--page-gutter);
+}
+
+.intro,
+.nextSteps {
+    width: min(100%, 54rem);
+    min-width: 0;
+    margin-inline: auto;
+}
+
+.intro {
+    display: grid;
+    justify-items: start;
+    gap: 1rem;
+}
+
+.title {
+    max-width: 16ch;
+    font-size: clamp(2.25rem, 6vw, 4.25rem);
+    letter-spacing: -0.055em;
+    line-height: 1.05;
+}
+
+.introduction {
+    max-width: 43rem;
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2.4vw, 1.125rem);
+    line-height: 1.75;
+    text-wrap: pretty;
+}
+
+.nextSteps {
+    display: grid;
+    gap: 0.75rem;
+    padding: clamp(1.125rem, 3vw, 1.5rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: rgba(13, 13, 13, 0.9);
+}
+
+.sectionTitle {
+    font-size: clamp(1.125rem, 3vw, 1.375rem);
+}
+
+.sectionText {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+@media (max-width: 38rem) {
+    .main {
+        gap: 1.5rem;
+        padding-block: 2.5rem;
+    }
+}
